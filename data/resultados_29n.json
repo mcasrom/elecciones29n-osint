@@ -2,31 +2,31 @@
   "meta": {
     "fuente": "comparaVoto (intermediario; datos del Ministerio del Interior)",
     "url": "https://comparavoto.es/api/resultados/",
-    "actualizado": "2026-11-29T22:48:00+01:00",
+    "actualizado": "2026-11-29T23:03:00+01:00",
     "tipo": "provisional",
-    "escrutado": 89.97
+    "escrutado": 93.96
   },
   "participacion": 79.59,
-  "escrutado": 89.97,
-  "voters": 25751125,
-  "blank": 325481,
-  "null": 273682,
+  "escrutado": 93.96,
+  "voters": 26891606,
+  "blank": 339355,
+  "null": 285365,
   "advances": [
     {"time": "14:00", "pct": 45.74, "diff2023": 5.26},
     {"time": "18:00", "pct": 68.15, "diff2023": 15.02}
   ],
   "diputados": {
-    "PP": 132,
-    "PSOE": 116,
+    "PP": 133,
+    "PSOE": 115,
     "VOX": 52,
-    "FA": 11,
     "ERC": 11,
+    "FA": 10,
     "EH Bildu": 7,
     "Junts": 5,
     "Adelante Andalucía": 4,
     "Compromís-EUPV-Podem-ERPV": 3,
+    "BNG": 3,
     "EAJ-PNV": 3,
-    "BNG": 2,
     "UPN-PP": 2,
     "CCA-1ºCAN": 2
   }
