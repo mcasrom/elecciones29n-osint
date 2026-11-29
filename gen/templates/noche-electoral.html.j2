@@ -43,7 +43,7 @@
     <div class="hemi-wrap" aria-label="Reparto provisional de escaños">
       {{ resultados_svg|safe }}
     </div>
-    <p class="muted small" style="text-align:center;margin:0 0 12px">Cada punto es un escaño. Reparto provisional con el escrutinio actual; no son 350 escaños ya contabilizados.</p>
+    <p class="muted small" style="text-align:center;margin:0 0 12px">Cada punto es un escaño. Reparto provisional con el escrutinio actual; no son 350 escaños ya contabilizados. Mayoría absoluta: <strong>176</strong>.</p>
     <div class="hemi-legend" aria-label="Leyenda de partidos">
       {% for p, n in resultados.diputados.items() %}<span><i style="background:{{ resultados_colors.get(p, '#8a867d') }}"></i>{{ p }} {{ n }}</span>{% endfor %}
     </div>

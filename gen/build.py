@@ -1051,7 +1051,7 @@ def build_hemicycle_svg(seats: list[dict]) -> str:
         f'{350 - right - left} otros">'
     ]
     parts.append('<line x1="180" y1="20" x2="180" y2="184" stroke="var(--muted)" stroke-width=".8" stroke-dasharray="3 4" opacity=".85"/>')
-    parts.append('<text x="180" y="14" text-anchor="middle" fill="var(--muted)" font-size="9">175 · mayoría</text>')
+    parts.append('<text x="180" y="14" text-anchor="middle" fill="var(--muted)" font-size="9">175 · referencia</text>')
     for row, block in zip(rows, alloc):
         sequence: list[str] = []
         for p in _hemi_order(counts):
