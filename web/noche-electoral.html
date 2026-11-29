@@ -12,7 +12,7 @@
 <link rel="canonical" href="https://elecciones29n.pruebapublica.com/noche-electoral.html">
 
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="stylesheet" href="/css/main.css?v=202611292148">
+<link rel="stylesheet" href="/css/main.css?v=202611292159">
 <script>(function(){try{var t=localStorage.getItem("e29n-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <script>
 document.addEventListener('DOMContentLoaded', function(){
@@ -128,17 +128,63 @@ document.addEventListener('DOMContentLoaded', function(){
 </header>
 <main class="container">
   <div class="alert" style="border-left:4px solid #ffb020;background:#fff7e6;color:#3d2b00;padding:12px 14px;margin:0 0 16px">
-    <strong>Escrutinio en directo:</strong> la web oficial del Ministerio está bloqueando el acceso desde algunas redes (CloudFront 403). Si puedes, consulta la app oficial Elecciones Generales 29N. Aquí publicaremos el resultado provisional el <strong>lunes por la mañana</strong>.
+    <strong>Dato provisional:</strong> 46,46 % de mesas escrutadas. Fuente intermediaria: <a href="https://comparavoto.es/api/resultados/" rel="noopener" target="_blank">comparaVoto</a>, que declara leer del Ministerio del Interior. Puede cambiar.
   </div>
   <h1 style="margin:18px 0 4px;font-size:30px;letter-spacing:-0.02em">La noche electoral del 29N</h1>
   <p class="muted" style="margin:0 0 14px">Jornada electoral: urnas cerradas y recuento oficial en curso. Solo se publican datos con fuente oficial.</p>
 
   
-  <div class="alert warn">
+  <div class="kpis">
+    <div class="kpi"><span class="kpi-name">Escrutado</span><b>46,46%</b><span class="kpi-range">provisional</span></div>
+    <div class="kpi"><span class="kpi-name">Participación</span><b>79,26%</b><span class="kpi-range">dato provisional</span></div>
     
-    <strong>Recuento en curso.</strong> No hay resultados oficiales cargados todavía. La página no usa sondeos a pie de urna como resultados; se actualizará solo cuando el Ministerio del Interior o la JEC publiquen datos validados.
+    <div class="kpi"><span class="kpi-name">Escaños</span><b>350</b><span class="kpi-range">asignación con el escrutinio actual</span></div>
     
   </div>
+
+  
+  <div class="card">
+    <div class="cardhead"><h2>Diputados · provisional</h2><span class="hint">asignación, no escaños contabilizados</span></div>
+    <div aria-label="Reparto provisional de escaños" style="display:flex;height:26px;border:1px solid #cbd5e1;overflow:hidden;margin:0 0 12px">
+      <span title="PP: 133" style="display:block;height:100%;width:38.0%;background:hsl(0,55%,45%)"></span><span title="PSOE: 118" style="display:block;height:100%;width:33.71%;background:hsl(47,55%,45%)"></span><span title="VOX: 50" style="display:block;height:100%;width:14.29%;background:hsl(94,55%,45%)"></span><span title="ERC: 11" style="display:block;height:100%;width:3.14%;background:hsl(141,55%,45%)"></span><span title="FA: 10" style="display:block;height:100%;width:2.86%;background:hsl(188,55%,45%)"></span><span title="EH Bildu: 7" style="display:block;height:100%;width:2.0%;background:hsl(235,55%,45%)"></span><span title="Junts: 5" style="display:block;height:100%;width:1.43%;background:hsl(282,55%,45%)"></span><span title="Adelante Andalucía: 4" style="display:block;height:100%;width:1.14%;background:hsl(329,55%,45%)"></span><span title="EAJ-PNV: 3" style="display:block;height:100%;width:0.86%;background:hsl(16,55%,45%)"></span><span title="Compromís-EUPV-Podem-ERPV: 3" style="display:block;height:100%;width:0.86%;background:hsl(63,55%,45%)"></span><span title="BNG: 2" style="display:block;height:100%;width:0.57%;background:hsl(110,55%,45%)"></span><span title="UPN-PP: 2" style="display:block;height:100%;width:0.57%;background:hsl(157,55%,45%)"></span><span title="CCA-1ºCAN: 2" style="display:block;height:100%;width:0.57%;background:hsl(204,55%,45%)"></span>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Partido</th><th>Escaños</th></tr></thead>
+        <tbody>
+        
+          <tr><td>PP</td><td class="num">133</td></tr>
+        
+          <tr><td>PSOE</td><td class="num">118</td></tr>
+        
+          <tr><td>VOX</td><td class="num">50</td></tr>
+        
+          <tr><td>ERC</td><td class="num">11</td></tr>
+        
+          <tr><td>FA</td><td class="num">10</td></tr>
+        
+          <tr><td>EH Bildu</td><td class="num">7</td></tr>
+        
+          <tr><td>Junts</td><td class="num">5</td></tr>
+        
+          <tr><td>Adelante Andalucía</td><td class="num">4</td></tr>
+        
+          <tr><td>EAJ-PNV</td><td class="num">3</td></tr>
+        
+          <tr><td>Compromís-EUPV-Podem-ERPV</td><td class="num">3</td></tr>
+        
+          <tr><td>BNG</td><td class="num">2</td></tr>
+        
+          <tr><td>UPN-PP</td><td class="num">2</td></tr>
+        
+          <tr><td>CCA-1ºCAN</td><td class="num">2</td></tr>
+        
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">Fuente: <a href="https://comparavoto.es/api/resultados/" rel="noopener" target="_blank">comparaVoto (intermediario; datos del Ministerio del Interior)</a>. Actualizado: 2026-11-29T21:48:00+01:00. <strong>Provisional</strong>; no es el escrutinio oficial.</p>
+  </div>
+  
   
 
   <div class="card">
@@ -275,11 +321,11 @@ document.addEventListener('DOMContentLoaded', function(){
 })();
 </script>
 
-<div class="swupdate" id="swupdate" data-build="202611292148" hidden>
+<div class="swupdate" id="swupdate" data-build="202611292159" hidden>
   <span><strong>Nueva versión disponible.</strong> Recarga para ver los últimos datos.</span>
   <button id="swupdate-btn" type="button">Recargar</button>
   <button id="swupdate-close" type="button" aria-label="Cerrar aviso"
-    onclick="var b=document.getElementById('swupdate');if(b){b.hidden=true;}try{sessionStorage.setItem('e29n_sw_hidden','202611292148');}catch(e){}">×</button>
+    onclick="var b=document.getElementById('swupdate');if(b){b.hidden=true;}try{sessionStorage.setItem('e29n_sw_hidden','202611292159');}catch(e){}">×</button>
 </div>
 <script>
 if ('serviceWorker' in navigator) {
