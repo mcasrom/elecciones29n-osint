@@ -51,8 +51,8 @@ un reparto real.
 
 ## Qué se publica y cuándo
 
-- 14:00/18:00: avances de participación (si hay dato oficial).
-- ~22:30: primeros resultados oficiales.
+- 14:30/18:30: avances de participación (cortes 14:00/18:00; solo con fuente oficial).
+- 21:00: inicio del recuento oficial provisional; 22:00–23:00 posible comparecencia, no garantizada.
 - Madrugada: escrutinio.
 - La web se regenera y valida; si el dato no cuadra, conserva la última versión.
 

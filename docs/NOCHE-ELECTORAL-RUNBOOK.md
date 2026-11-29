@@ -53,3 +53,5 @@ bash scripts/noche_electoral_run.sh
 ## Fuente automática
 
 `scripts/probe_resultados_oficiales.py` comprueba el acceso a las fuentes candidatas. No escribe datos ni publica. La ingesta automática solo se activará cuando una fuente primaria oficial responda de forma estable y su formato esté validado.
+
+> Runbook de la jornada: `docs/JORNADA-29N-20261129.md`.

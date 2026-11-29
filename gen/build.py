@@ -697,7 +697,7 @@ BLACKOUT_REMOVED_LINKS = (
     "en/limits.html", "en/data.html", "en/competitive.html", "en/majorities.html",
     "en/post-election.html", "embed/medias.html", "embed/robustez.html",
     "embed/hemiciclo.html", "mayorias.html", "postelectoral.html", "lideres.html",
-    "comportamiento.html", "escenarios.html",
+    "comportamiento.html", "escenarios.html", "data/latest.json",
 )
 
 
