@@ -2,12 +2,12 @@
   "meta": {
     "fuente": "comparaVoto (intermediario; datos del Ministerio del Interior)",
     "url": "https://comparavoto.es/api/resultados/",
-    "actualizado": "2026-11-29T22:03:00+01:00",
+    "actualizado": "2026-11-29T22:18:00+01:00",
     "tipo": "provisional",
-    "escrutado": 62.4
+    "escrutado": 74.92
   },
-  "participacion": 79.41,
-  "escrutado": 62.4,
+  "participacion": 79.52,
+  "escrutado": 74.92,
   "advances": [
     {"time": "14:00", "pct": 45.74, "diff2023": 5.26},
     {"time": "18:00", "pct": 68.15, "diff2023": 15.02}
