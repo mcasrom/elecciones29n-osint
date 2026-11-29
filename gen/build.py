@@ -2834,6 +2834,7 @@ def main(out: str = "web") -> None:
     context = {
         "build_ts": build_ts,
         "build_date": build_date,
+        "today": today,
         "version": version,
         "site_url": SITE_URL,
         "site_name": SITE_NAME,

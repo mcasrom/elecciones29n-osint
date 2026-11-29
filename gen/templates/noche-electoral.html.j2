@@ -11,11 +11,15 @@
 {% include "_nav.html.j2" %}
 <main class="container">
   <h1 style="margin:18px 0 4px;font-size:30px;letter-spacing:-0.02em">La noche electoral del 29N</h1>
-  <p class="muted" style="margin:0 0 14px">Qué se publica, cuándo y con qué fuente. Antes de la jornada no hay datos electorales que mostrar.</p>
+  <p class="muted" style="margin:0 0 14px">{% if today == "2026-11-29" %}Jornada electoral: urnas cerradas y recuento oficial en curso. Solo se publican datos con fuente oficial.{% else %}Qué se publica, cuándo y con qué fuente. Antes de la jornada no hay datos electorales que mostrar.{% endif %}</p>
 
   {% if not resultados or resultados.participacion is none %}
   <div class="alert warn">
+    {% if today == "2026-11-29" %}
+    <strong>Recuento en curso.</strong> No hay resultados oficiales cargados todavía. La página no usa sondeos a pie de urna como resultados; se actualizará solo cuando el Ministerio del Interior o la JEC publiquen datos validados.
+    {% else %}
     <strong>Sin datos electorales todavía.</strong> La participación y los resultados del 29N se publicarán <strong>después</strong> de la jornada, con fuente oficial. Hasta entonces, el observatorio muestra solo censo, participación histórica y estructura.
+    {% endif %}
   </div>
   {% else %}
   <div class="kpis">
@@ -61,7 +65,7 @@
         </tbody>
       </table>
     </div>
-    <p class="muted small"><strong>Hora peninsular (CET).</strong> Canarias va una hora menos. La página no publica datos hasta que la fuente oficial los hace públicos y se validan; no hay cifras de participación ni resultados todavía.</p>
+    <p class="muted small"><strong>Hora peninsular (CET).</strong> Canarias va una hora menos. {% if today == "2026-11-29" %}La jornada está cerrada; no hay resultados oficiales cargados en esta captura.{% else %}La página no publica datos hasta que la fuente oficial los hace públicos y se validan.{% endif %}</p>
   </div>
 
   <div class="card">

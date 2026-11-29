@@ -331,7 +331,7 @@ def main() -> int:
         nh = open(ne, encoding="utf-8", errors="ignore").read()
         if has_results and "Participación" not in nh:
             errors.append("noche-electoral.html sin bloque de resultados")
-        if not has_results and "Sin datos electorales todavía" not in nh:
+        if not has_results and not any(x in nh for x in ("Sin datos electorales todavía", "Recuento en curso")):
             errors.append("noche-electoral.html sin estado previo")
 
     man = os.path.join(d, "manifest.webmanifest")
