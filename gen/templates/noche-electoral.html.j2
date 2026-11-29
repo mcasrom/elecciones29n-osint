@@ -33,6 +33,22 @@
     {% endif %}
   </div>
 
+  {% if resultados.voters and resultados.blank is not none and resultados.null is not none %}
+  <div class="kpis" style="margin-top:12px">
+    <div class="kpi"><span class="kpi-name">Votantes contabilizados</span><b>{{ fmt_miles(resultados.voters) }}</b><span class="kpi-range">provisional</span></div>
+    <div class="kpi"><span class="kpi-name">Votos en blanco</span><b>{{ fmt_miles(resultados.blank) }}</b><span class="kpi-range">{{ fmt_pct(resultados.blank / resultados.voters * 100) }}% de votantes</span></div>
+    <div class="kpi"><span class="kpi-name">Votos nulos</span><b>{{ fmt_miles(resultados.null) }}</b><span class="kpi-range">{{ fmt_pct(resultados.null / resultados.voters * 100) }}% de votantes</span></div>
+  </div>
+  <div aria-label="Distribución de votantes contabilizados" style="margin:10px 0 4px">
+    <div style="display:flex;height:12px;border-radius:999px;overflow:hidden;background:#e5e7eb">
+      <span style="width:{{ 100 - (resultados.blank / resultados.voters * 100) - (resultados.null / resultados.voters * 100) }}%;background:#94a3b8"></span>
+      <span style="width:{{ resultados.blank / resultados.voters * 100 }}%;background:#f59e0b"></span>
+      <span style="width:{{ resultados.null / resultados.voters * 100 }}%;background:#ef4444"></span>
+    </div>
+    <p class="muted small" style="margin:4px 0 0">Resto <span style="color:#64748b">■</span> · blancos <span style="color:#f59e0b">■</span> · nulos <span style="color:#ef4444">■</span></p>
+  </div>
+  {% endif %}
+
   {% if resultados.advances %}
   <p class="muted small" style="margin:10px 0 4px">Participación: {% for a in resultados.advances %}{{ a.time }} <strong>{{ fmt_pct(a.pct) }}%</strong> ({{ '+' if a.diff2023 >= 0 else '' }}{{ fmt_pct(a.diff2023) }} pp frente a 2023){% if not loop.last %} · {% endif %}{% endfor %}</p>
   {% endif %}
