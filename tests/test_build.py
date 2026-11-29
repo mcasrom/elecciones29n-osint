@@ -75,7 +75,7 @@ class BuildTest(unittest.TestCase):
         ])
         self.assertIn("<svg", svg)
         self.assertEqual(svg.count("<circle"), 350)
-        self.assertIn('fill="#3b82f6"', svg)  # PP
+        self.assertIn('fill="#1d84ce"', svg)  # PP
         self.assertIn("Izquierda", svg)
         self.assertIn("Derecha", svg)
 
@@ -114,7 +114,7 @@ class BuildTest(unittest.TestCase):
         self.assertIn("hoy", h["label"])
         self.assertEqual(h["majority_label"], "PP + VOX")
         self.assertIn("10 oct 2026", h["window_label"])
-        self.assertEqual(h["seat_rows"][0]["color"], "#3b82f6")
+        self.assertEqual(h["seat_rows"][0]["color"], "#1d84ce")
         self.assertEqual(h["svg"].count("<circle"), 350)
 
 
