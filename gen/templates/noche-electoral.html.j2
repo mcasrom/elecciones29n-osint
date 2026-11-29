@@ -33,12 +33,21 @@
     {% endif %}
   </div>
 
+  {% if resultados.advances %}
+  <p class="muted small" style="margin:10px 0 4px">Participación: {% for a in resultados.advances %}{{ a.time }} <strong>{{ fmt_pct(a.pct) }}%</strong> ({{ '+' if a.diff2023 >= 0 else '' }}{{ fmt_pct(a.diff2023) }} pp frente a 2023){% if not loop.last %} · {% endif %}{% endfor %}</p>
+  {% endif %}
+
   {% if resultados.diputados %}
   <div class="card">
     <div class="cardhead"><h2>Diputados · provisional</h2><span class="hint">asignación, no escaños contabilizados</span></div>
-    <div aria-label="Reparto provisional de escaños" style="display:flex;height:26px;border:1px solid #cbd5e1;overflow:hidden;margin:0 0 12px">
-      {% for p, n in resultados.diputados.items() %}<span title="{{ p }}: {{ n }}" style="display:block;height:100%;width:{{ (n / 350 * 100) | round(2) }}%;background:hsl({{ loop.index0 * 47 % 360 }},55%,45%)"></span>{% endfor %}
+    <div class="hemi-wrap" aria-label="Reparto provisional de escaños">
+      {{ resultados_svg|safe }}
     </div>
+    <p class="muted small" style="text-align:center;margin:0 0 12px">Cada punto es un escaño. Reparto provisional con el escrutinio actual; no son 350 escaños ya contabilizados.</p>
+    <div class="hemi-legend" aria-label="Leyenda de partidos">
+      {% for p, n in resultados.diputados.items() %}<span><i style="background:{{ resultados_colors.get(p, '#8a867d') }}"></i>{{ p }} {{ n }}</span>{% endfor %}
+    </div>
+
     <div class="tablewrap">
       <table>
         <thead><tr><th>Partido</th><th>Escaños</th></tr></thead>

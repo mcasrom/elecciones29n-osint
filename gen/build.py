@@ -913,13 +913,29 @@ def write_favicon() -> None:
 
 
 HEMI_PARTY_COLORS = {
-    "PP": "#3b82f6",
-    "PSOE": "#ef4444",
-    "VOX": "#22c55e",
-    "SUMAR": "#d946ef",
+    "PP": "#1d84ce",
+    "PSOE": "#e30613",
+    "VOX": "#63be21",
+    "SUMAR": "#d6336c",
+    "FA": "#d6336c",
+    "ERC": "#f2a900",
+    "EH Bildu": "#8dbf2e",
+    "Junts": "#20c0b2",
+    "JxCAT": "#20c0b2",
+    "ADELANTE ANDALUCÍA": "#0fdea0",
+    "Adelante Andalucía": "#0fdea0",
+    "EAJ-PNV": "#008135",
+    "PNV": "#008135",
+    "COMPROMIS-EUPV-PODEM-ERPV": "#e85d0c",
+    "Compromís-EUPV-Podem-ERPV": "#e85d0c",
+    "BNG": "#76b3dd",
+    "UPN-PP": "#2e5aa7",
+    "UPN": "#2e5aa7",
+    "CCA-1ºCAN": "#e8c400",
+    "CC": "#e8c400",
     "PODEMOS": "#7c3aed",
-    "Otros": "#94a3b8",
-    "Cs": "#f59e0b",
+    "Cs": "#eb6109",
+    "Otros": "#8a867d",
 }
 HEMI_LEFT = ["PODEMOS", "SUMAR", "PSOE"]
 HEMI_RIGHT = ["PP", "VOX"]
@@ -1034,6 +1050,8 @@ def build_hemicycle_svg(seats: list[dict]) -> str:
         f'aria-label="Simulación nacional de escaños: {right} escaños PP y VOX, {left} PSOE, Frente Amplio y Podemos, '
         f'{350 - right - left} otros">'
     ]
+    parts.append('<line x1="180" y1="20" x2="180" y2="184" stroke="var(--muted)" stroke-width=".8" stroke-dasharray="3 4" opacity=".85"/>')
+    parts.append('<text x="180" y="14" text-anchor="middle" fill="var(--muted)" font-size="9">175 · mayoría</text>')
     for row, block in zip(rows, alloc):
         sequence: list[str] = []
         for p in _hemi_order(counts):
@@ -2909,7 +2927,9 @@ def main(out: str = "web") -> None:
         "prov_selector": prov_selector,
         "prov_selector_json": json.dumps(prov_selector, ensure_ascii=False),
         "resultados": resultados,
-        "congreso": congreso,
+        "resultados_svg": build_hemicycle_svg([{"party": p, "seats": n} for p, n in (resultados.get("diputados") or {}).items()]) if (resultados.get("diputados") or {}) else "",
+
+        "resultados_colors": {p: HEMI_PARTY_COLORS.get(p, HEMI_PARTY_COLORS["Otros"]) for p in ((resultados.get("diputados") or {}).keys())},        "congreso": congreso,
         "prov_part": prov_part,
         "m5": m5,
         "m4": m4,
