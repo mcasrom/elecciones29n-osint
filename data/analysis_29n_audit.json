@@ -1,0 +1,320 @@
+{
+  "status": "provisional",
+  "note": "Resultado provisional 99,99%; conclusiones definitivas tras escrutinio general 4-7 dic.",
+  "source": {
+    "fuente": "comparaVoto (intermediario; datos del Ministerio del Interior)",
+    "url": "https://comparavoto.es/api/resultados/",
+    "actualizado": "2026-11-30T03:12:00+01:00",
+    "tipo": "provisional",
+    "escrutado": 99.99
+  },
+  "average": {
+    "n_polls": 31,
+    "n_houses": 17,
+    "last_poll_date": "2026-11-23",
+    "window_days": 14,
+    "rows": [
+      {
+        "party": "PP",
+        "result_party": "PP",
+        "poll_mean": 31.39,
+        "result_pct": 32.53,
+        "error_result_minus_poll": 1.14
+      },
+      {
+        "party": "PSOE",
+        "result_party": "PSOE",
+        "poll_mean": 28.66,
+        "result_pct": 28.87,
+        "error_result_minus_poll": 0.21
+      },
+      {
+        "party": "VOX",
+        "result_party": "VOX",
+        "poll_mean": 18.22,
+        "result_pct": 16.1,
+        "error_result_minus_poll": -2.12
+      },
+      {
+        "party": "SUMAR",
+        "result_party": "FA",
+        "poll_mean": 6.63,
+        "result_pct": 5.07,
+        "error_result_minus_poll": -1.56
+      }
+    ]
+  },
+  "cis": [
+    {
+      "study": "3584",
+      "party": "PSOE",
+      "result_party": "PSOE",
+      "cis_pct": 33.3,
+      "result_pct": 28.87,
+      "error_result_minus_cis": -4.43
+    },
+    {
+      "study": "3584",
+      "party": "PP",
+      "result_party": "PP",
+      "cis_pct": 25.5,
+      "result_pct": 32.53,
+      "error_result_minus_cis": 7.03
+    },
+    {
+      "study": "3584",
+      "party": "VOX",
+      "result_party": "VOX",
+      "cis_pct": 18.4,
+      "result_pct": 16.1,
+      "error_result_minus_cis": -2.3
+    },
+    {
+      "study": "3584",
+      "party": "Frente Amplio",
+      "result_party": "FA",
+      "cis_pct": 4.7,
+      "result_pct": 5.07,
+      "error_result_minus_cis": 0.37
+    },
+    {
+      "study": "3584",
+      "party": "ERC-Podemos",
+      "result_party": "ERC",
+      "cis_pct": 3.1,
+      "result_pct": 3.0,
+      "error_result_minus_cis": -0.1
+    },
+    {
+      "study": "3584",
+      "party": "EH-Bildu",
+      "result_party": "EH Bildu",
+      "cis_pct": 1.8,
+      "result_pct": 1.81,
+      "error_result_minus_cis": 0.01
+    },
+    {
+      "study": "3584",
+      "party": "Compromís: Front Valencià",
+      "result_party": "Compromís-EUPV-Podem-ERPV",
+      "cis_pct": 1.6,
+      "result_pct": 1.39,
+      "error_result_minus_cis": -0.21
+    },
+    {
+      "study": "3584",
+      "party": "Adelante Andalucía",
+      "result_party": "Adelante Andalucía",
+      "cis_pct": 1.5,
+      "result_pct": 1.91,
+      "error_result_minus_cis": 0.41
+    },
+    {
+      "study": "3584",
+      "party": "Junts",
+      "result_party": "Junts",
+      "cis_pct": 1.2,
+      "result_pct": 1.51,
+      "error_result_minus_cis": 0.31
+    },
+    {
+      "study": "3584",
+      "party": "BNG",
+      "result_party": "BNG",
+      "cis_pct": 1.0,
+      "result_pct": 1.01,
+      "error_result_minus_cis": 0.01
+    },
+    {
+      "study": "3584",
+      "party": "EAJ-PNV",
+      "result_party": "EAJ-PNV",
+      "cis_pct": 0.7,
+      "result_pct": 0.9,
+      "error_result_minus_cis": 0.2
+    },
+    {
+      "study": "3587",
+      "party": "pp",
+      "result_party": "PP",
+      "cis_pct": 24.7,
+      "result_pct": 32.53,
+      "error_result_minus_cis": 7.83
+    },
+    {
+      "study": "3587",
+      "party": "psoe",
+      "result_party": "PSOE",
+      "cis_pct": 34.4,
+      "result_pct": 28.87,
+      "error_result_minus_cis": -5.53
+    },
+    {
+      "study": "3587",
+      "party": "vox",
+      "result_party": "VOX",
+      "cis_pct": 15.6,
+      "result_pct": 16.1,
+      "error_result_minus_cis": 0.5
+    },
+    {
+      "study": "3587",
+      "party": "sumar",
+      "result_party": "FA",
+      "cis_pct": 5.7,
+      "result_pct": 5.07,
+      "error_result_minus_cis": -0.63
+    }
+  ],
+  "house_latest": [
+    {
+      "pollster": "Target Point",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 28.8,
+      "pp_error": 1.03,
+      "psoe_error": 0.07
+    },
+    {
+      "pollster": "Sondaxe",
+      "date": "2026-11-23",
+      "pp": 31.1,
+      "psoe": 28.2,
+      "pp_error": 1.43,
+      "psoe_error": 0.67
+    },
+    {
+      "pollster": "Sociométrica",
+      "date": "2026-11-23",
+      "pp": 32.4,
+      "psoe": 29.0,
+      "pp_error": 0.13,
+      "psoe_error": -0.13
+    },
+    {
+      "pollster": "Sigma Dos",
+      "date": "2026-11-23",
+      "pp": 31.9,
+      "psoe": 28.6,
+      "pp_error": 0.63,
+      "psoe_error": 0.27
+    },
+    {
+      "pollster": "NC Report",
+      "date": "2026-11-23",
+      "pp": 32.3,
+      "psoe": 27.2,
+      "pp_error": 0.23,
+      "psoe_error": 1.67
+    },
+    {
+      "pollster": "Invymark",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 28.7,
+      "pp_error": 1.03,
+      "psoe_error": 0.17
+    },
+    {
+      "pollster": "IMOP",
+      "date": "2026-11-23",
+      "pp": 31.7,
+      "psoe": 27.4,
+      "pp_error": 0.83,
+      "psoe_error": 1.47
+    },
+    {
+      "pollster": "GESOP",
+      "date": "2026-11-23",
+      "pp": 32.9,
+      "psoe": 29.0,
+      "pp_error": -0.37,
+      "psoe_error": -0.13
+    },
+    {
+      "pollster": "Convergent Opinión",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 29.3,
+      "pp_error": 1.03,
+      "psoe_error": -0.43
+    },
+    {
+      "pollster": "Celeste-Tel",
+      "date": "2026-11-23",
+      "pp": 32.2,
+      "psoe": 28.1,
+      "pp_error": 0.33,
+      "psoe_error": 0.77
+    },
+    {
+      "pollster": "AtlasIntel",
+      "date": "2026-11-23",
+      "pp": 29.1,
+      "psoe": 29.8,
+      "pp_error": 3.43,
+      "psoe_error": -0.93
+    },
+    {
+      "pollster": "Ateneo del Dato",
+      "date": "2026-11-23",
+      "pp": 32.1,
+      "psoe": 30.8,
+      "pp_error": 0.43,
+      "psoe_error": -1.93
+    },
+    {
+      "pollster": "40dB",
+      "date": "2026-11-23",
+      "pp": 31.8,
+      "psoe": 30.9,
+      "pp_error": 0.73,
+      "psoe_error": -2.03
+    },
+    {
+      "pollster": "Ipsos",
+      "date": "2026-11-22",
+      "pp": 30.3,
+      "psoe": 29.8,
+      "pp_error": 2.23,
+      "psoe_error": -0.93
+    },
+    {
+      "pollster": "GAD3",
+      "date": "2026-11-22",
+      "pp": 31.1,
+      "psoe": 28.4,
+      "pp_error": 1.43,
+      "psoe_error": 0.47
+    },
+    {
+      "pollster": "DYM",
+      "date": "2026-11-22",
+      "pp": 33.0,
+      "psoe": 28.0,
+      "pp_error": -0.47,
+      "psoe_error": 0.87
+    },
+    {
+      "pollster": "PF Global",
+      "date": "2026-11-19",
+      "pp": 29.7,
+      "psoe": 27.2,
+      "pp_error": 2.83,
+      "psoe_error": 1.67
+    },
+    {
+      "pollster": "YouGov",
+      "date": "2026-11-15",
+      "pp": 29.6,
+      "psoe": 25.9,
+      "pp_error": 2.93,
+      "psoe_error": 2.97
+    }
+  ],
+  "limits": [
+    "Resultado provisional; puede cambiar.",
+    "La media y el CIS usan modelos y fechas distintas; no son equivalentes.",
+    "La comparación es descriptiva; no prueba intención ni coordinación."
+  ]
+}

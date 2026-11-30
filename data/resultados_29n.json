@@ -12,8 +12,16 @@
   "blank": 359232,
   "null": 303309,
   "advances": [
-    {"time": "14:00", "pct": 45.74, "diff2023": 5.26},
-    {"time": "18:00", "pct": 68.15, "diff2023": 15.02}
+    {
+      "time": "14:00",
+      "pct": 45.74,
+      "diff2023": 5.26
+    },
+    {
+      "time": "18:00",
+      "pct": 68.15,
+      "diff2023": 15.02
+    }
   ],
   "diputados": {
     "PP": 132,
@@ -29,5 +37,35 @@
     "EAJ-PNV": 3,
     "CCA-1ºCAN": 2,
     "UPN-PP": 2
+  },
+  "pct": {
+    "PP": 32.53,
+    "PSOE": 28.87,
+    "VOX": 16.1,
+    "ERC": 3.0,
+    "FA": 5.07,
+    "EH Bildu": 1.81,
+    "Junts": 1.51,
+    "Adelante Andalucía": 1.91,
+    "Compromís-EUPV-Podem-ERPV": 1.39,
+    "BNG": 1.01,
+    "EAJ-PNV": 0.9,
+    "CCA-1ºCAN": 0.45,
+    "UPN-PP": 0.41
+  },
+  "votos": {
+    "PP": 9203551,
+    "PSOE": 8168941,
+    "VOX": 4555225,
+    "ERC": 849520,
+    "FA": 1434767,
+    "EH Bildu": 514281,
+    "Junts": 428895,
+    "Adelante Andalucía": 541427,
+    "Compromís-EUPV-Podem-ERPV": 395727,
+    "BNG": 287072,
+    "EAJ-PNV": 257067,
+    "CCA-1ºCAN": 129066,
+    "UPN-PP": 118540
   }
 }
