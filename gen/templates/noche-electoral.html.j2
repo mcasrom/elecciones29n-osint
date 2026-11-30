@@ -14,7 +14,7 @@
     <strong>Dato provisional:</strong> {{ fmt_pct(resultados.meta.escrutado) if resultados.meta.escrutado is defined else '—' }} % de mesas escrutadas. Fuente intermediaria: <a href="{{ resultados.meta.url }}" rel="noopener" target="_blank">comparaVoto</a>, que declara leer del Ministerio del Interior. Puede cambiar.
   </div>
   <h1 style="margin:18px 0 4px;font-size:30px;letter-spacing:-0.02em">La noche electoral del 29N</h1>
-  <p class="muted" style="margin:0 0 14px">{% if today == "2026-11-29" %}Jornada electoral: urnas cerradas y recuento oficial en curso. Solo se publican datos con fuente oficial.{% else %}Qué se publica, cuándo y con qué fuente. Antes de la jornada no hay datos electorales que mostrar.{% endif %}</p>
+  <p class="muted" style="margin:0 0 14px">{% if resultados %}Escrutinio provisional cerrado. Los resultados oficiales serán los del escrutinio general de las juntas electorales (4–7 de diciembre).{% elif today == "2026-11-29" %}Jornada electoral: urnas cerradas y recuento oficial en curso. Solo se publican datos con fuente oficial.{% else %}Qué se publica, cuándo y con qué fuente. Antes de la jornada no hay datos electorales que mostrar.{% endif %}</p>
 
   {% if not resultados or resultados.participacion is none %}
   <div class="alert warn">
@@ -74,7 +74,7 @@
         </tbody>
       </table>
     </div>
-    <p class="muted small">Fuente: <a href="{{ resultados.meta.url }}" rel="noopener" target="_blank">{{ resultados.meta.fuente }}</a>. Actualizado: {{ resultados.meta.actualizado }}. <strong>Provisional</strong>; no es el escrutinio oficial.</p>
+    <p class="muted small">Fuente: <a href="{{ resultados.meta.url }}" rel="noopener" target="_blank">{{ resultados.meta.fuente }}</a>. Actualizado: {{ resultados.meta.actualizado }}. <strong>Provisional</strong>; los resultados oficiales serán los del escrutinio general de las juntas electorales (4–7 de diciembre).</p>
   </div>
   {% endif %}
   {% endif %}
