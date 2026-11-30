@@ -10,6 +10,9 @@
 <body>
 {% include "_nav.html.j2" %}
 <main class="container">
+  <div class="alert" style="border-left:4px solid #3b82f6;background:#eff6ff;color:#172554;padding:12px 14px;margin:0 0 12px">
+    <strong>Microsite en análisis.</strong> Estamos preparando la calibración de encuestas, el balance de aciertos y el diferencial del CIS. Las cifras de esta página son provisionales y pueden cambiar hasta el escrutinio general de las juntas electorales (<strong>4–7 de diciembre</strong>). No se publican conclusiones definitivas antes de esa fecha.
+  </div>
   <div class="alert" style="border-left:4px solid #ffb020;background:#fff7e6;color:#3d2b00;padding:12px 14px;margin:0 0 16px">
     <strong>Dato provisional:</strong> {{ fmt_pct(resultados.meta.escrutado) if resultados.meta.escrutado is defined else '—' }} % de mesas escrutadas. Fuente intermediaria: <a href="{{ resultados.meta.url }}" rel="noopener" target="_blank">comparaVoto</a>, que declara leer del Ministerio del Interior. Puede cambiar.
   </div>
