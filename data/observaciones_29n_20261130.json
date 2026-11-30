@@ -1,0 +1,53 @@
+{
+  "corte": "2026-11-30T03:12:00+01:00",
+  "estado": "provisional",
+  "escrutado": 99.99,
+  "fuente": "comparaVoto (intermediario; declara datos del Ministerio del Interior)",
+  "fuente_oficial": "Juntas electorales; escrutinio general 4-7 diciembre",
+  "participacion": {
+    "porcentaje": 79.52,
+    "votantes": 28593848,
+    "blancos": 359232,
+    "nulos": 303309,
+    "avances": [
+      {"hora": "14:00", "porcentaje": 45.74, "diff_2023_pp": 5.26},
+      {"hora": "18:00", "porcentaje": 68.15, "diff_2023_pp": 15.02}
+    ],
+    "diff_2023_final_pp": 12.93
+  },
+  "diputados": {
+    "PP": 132,
+    "PSOE": 116,
+    "VOX": 52,
+    "ERC": 11,
+    "FA": 10,
+    "EH Bildu": 7,
+    "Junts": 5,
+    "resto": 17,
+    "PP_VOX": 184,
+    "mayoria": 176
+  },
+  "comparaciones_provisionales": {
+    "media_sondeos_error_pp": 1.14,
+    "media_sondeos_error_psoe": 0.21,
+    "cis_3584_error_pp": 7.03,
+    "cis_3587_error_pp": 7.83,
+    "cis_3584_error_psoe": -4.43,
+    "cis_3587_error_psoe": -5.53
+  },
+  "no_concluir": [
+    "resultado definitivo",
+    "récord de participación",
+    "sesgo estructural del CIS",
+    "anomalía de recuento o seguridad",
+    "gobierno posible o imposible"
+  ],
+  "esperar": [
+    "escrutinio oficial 4-7 diciembre",
+    "participación y resultados oficiales",
+    "voto exterior/CERA y cambios de escaño",
+    "reconciliación 2023-2026",
+    "recalcular media, error y desviación"
+  ],
+  "publicacion": "no publicar conclusiones antes del escrutinio oficial; si se publica, etiquetar como provisional"
+}
