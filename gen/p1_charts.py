@@ -86,7 +86,8 @@ def deviations_svg(p1: dict) -> str:
         elif r.get("house") == "Media privadas":
             parts.append(f'<line x1="12" y1="{y-14}" x2="{W-12}" y2="{y-14}" stroke="#64748b" stroke-dasharray="4 4"/>')
         label = str(r.get("house") or "")
-        parts.append(f'<text x="{left-12}" y="{y+4}" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="#172033">{_e(label)}</text>')
+        label_color = "#f8fafc" if r.get("cis") else "#172033"
+        parts.append(f'<text x="{left-12}" y="{y+4}" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="{label_color}">{_e(label)}</text>')
         pp = float(r.get("pp") or 0); ps = float(r.get("psoe") or 0)
         parts.append(f'<line x1="{X(pp):.1f}" y1="{y}" x2="{X(ps):.1f}" y2="{y}" stroke="#475569" stroke-width="2"/>')
         parts.append(f'<circle cx="{X(pp):.1f}" cy="{y}" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>{_e(label)} · PP {pp:+.2f} pp</title></circle>')
