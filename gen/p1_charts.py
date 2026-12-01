@@ -82,7 +82,7 @@ def deviations_svg(p1: dict) -> str:
     for i, r in enumerate(rows):
         y = top + i * row
         if r.get("cis"):
-            parts.append(f'<rect x="10" y="{y-19}" width="{W-20}" height="34" rx="7" fill="#2b1a22"/>')
+            parts.append(f'<rect x="10" y="{y-19}" width="{W-20}" height="34" rx="7" fill="#475569"/>')
         elif r.get("house") == "Media privadas":
             parts.append(f'<line x1="12" y1="{y-14}" x2="{W-12}" y2="{y-14}" stroke="#64748b" stroke-dasharray="4 4"/>')
         label = str(r.get("house") or "")
