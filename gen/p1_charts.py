@@ -93,6 +93,5 @@ def deviations_svg(p1: dict) -> str:
         parts.append(f'<circle cx="{X(ps):.1f}" cy="{y}" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>{_e(label)} · PSOE {ps:+.2f} pp</title></circle>')
         parts.append(f'<text x="{X(pp)-9:.1f}" y="{y-9}" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">{pp:+.1f}</text>')
         parts.append(f'<text x="{X(ps)+9:.1f}" y="{y-9}" font-family="system-ui" font-size="9" fill="#be123c">{ps:+.1f}</text>')
-    parts.append(f'<text x="{left}" y="22" font-family="system-ui" font-size="10" fill="#64748b">Desviación en puntos porcentuales · 0 = acierto</text>')
     parts.append('</svg>')
     return ''.join(parts)
