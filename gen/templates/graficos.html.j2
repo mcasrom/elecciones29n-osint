@@ -1,0 +1,72 @@
+{% set page_title = "Gráficos del 29N · participación, eficiencia y robustez" %}
+{% set page_desc = "Tres gráficos para leer el 29N con datos: participación por corte, eficiencia del voto y robustez de la media. Sin pronóstico ni microdatos inventados." %}
+{% set canonical = site_url ~ "/graficos.html" %}
+{% set jsonld = graficos_jsonld %}
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+{% include "_head.html.j2" %}
+<style>
+.p1bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:12px}
+.p1bar b{min-width:105px;color:var(--muted);font-weight:600}
+.p1bar .track{flex:1;height:12px;background:var(--panel2);border-radius:99px;overflow:hidden}
+.p1bar .fill{display:block;height:12px;border-radius:99px;background:var(--accent)}
+.p1bar .fill.blue{background:var(--blue)}
+.p1bar span.val{min-width:92px;text-align:right;font-family:ui-monospace,monospace;color:var(--fg)}
+.p1note{color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+{% include "_nav.html.j2" %}
+<main class="container">
+  <h1 style="margin:18px 0 4px;font-size:30px;letter-spacing:-0.02em">Gráficos del 29N</h1>
+  <p class="muted" style="margin:0 0 14px">Tres lecturas con los datos disponibles. <strong>No hay microdatos</strong>: no se cruzan edad, pensión o primer voto con partido. Los gráficos de territorio llegarán con resultados provinciales.</p>
+
+  <div class="card">
+    <div class="cardhead"><h2>1. Reloj de participación</h2><span class="hint">mismo corte · % sobre censo</span></div>
+    {% for a in p1.participacion.get('2026_avances', []) %}
+    <div class="p1bar"><b>{{ a.time }}</b><span class="track"><i class="fill" style="width:{{ a.pct }}%"></i></span><span class="val">{{ fmt_pct(a.pct) }} %</span></div>
+    <p class="p1note">2023 a la misma hora: {{ fmt_pct(a.pct - a.diff2023) }} % · diferencia {{ '%+.2f'|format(a.diff2023) }} pp</p>
+    {% endfor %}
+    <div class="p1bar"><b>Final 2026</b><span class="track"><i class="fill blue" style="width:{{ p1.participacion['2026_final'] }}%"></i></span><span class="val">{{ fmt_pct(p1.participacion['2026_final']) }} %</span></div>
+    <p class="p1note">Final 2023: {{ fmt_pct(p1.participacion['2023_final']) }} %. El cierre de 2026 es <strong>provisional (99,99 %)</strong>; los avances se comparan con el mismo corte, no con el cierre.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>2. Eficiencia del voto</h2><span class="hint">votos por escaño · 2023 vs provisional 2026</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Partido</th><th>2023</th><th>2026 provisional</th><th>Diferencia</th></tr></thead>
+      <tbody>
+      {% for r in p1.eficiencia %}
+      <tr><td><strong>{{ r.party }}</strong></td><td class="num">{{ fmt_miles(r.votes_per_seat_2023) if r.votes_per_seat_2023 else '—' }}</td><td class="num">{{ fmt_miles(r.votes_per_seat_2026) if r.votes_per_seat_2026 else '—' }}</td><td class="num">{% if r.votes_per_seat_2023 and r.votes_per_seat_2026 %}{{ '%+.0f'|format(r.votes_per_seat_2026 - r.votes_per_seat_2023) }}{% else %}—{% endif %}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table></div>
+    <p class="p1note">Votos por escaño = votos / escaños. No es una proyección. Un valor más alto significa que ese partido necesitó más votos por escaño en esa foto; no mide “calidad” ni intención.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>3. Robustez de la media</h2><span class="hint">base de los sondeos · descriptivo</span></div>
+    <div class="kpis">
+      <div class="kpi"><span class="kpi-name">Sondeos</span><b>{{ p1.robustez.n_polls }}</b><span class="kpi-range">ventana</span></div>
+      <div class="kpi"><span class="kpi-name">Casas</span><b>{{ p1.robustez.n_houses }}</b><span class="kpi-range">independientes</span></div>
+      <div class="kpi"><span class="kpi-name">Kish</span><b>{{ '%.2f'|format(p1.robustez.kish_effective_polls) }}</b><span class="kpi-range">sondeos efectivos</span></div>
+      <div class="kpi"><span class="kpi-name">HHI fuente</span><b>{{ '%.3f'|format(p1.robustez.source_hhi) }}</b><span class="kpi-range">concentración</span></div>
+    </div>
+    <p class="p1note">Fuente principal: {{ p1.robustez.top_source.name }} ({{ fmt_pct(p1.robustez.top_source.share_pct) }} %); casa principal: {{ p1.robustez.top_house.name }} ({{ fmt_pct(p1.robustez.top_house.share_pct) }} %). No es un intervalo de confianza ni una nota de calidad.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Lo que falta</h2></div>
+    <ul class="muted small">
+      <li><strong>Mapa provincial y swing:</strong> falta el resultado provincial 2026 completo.</li>
+      <li><strong>Edad × partido, pensiones × voto, primer votante:</strong> requieren microdatos postelectorales; no se reconstruyen con marginales.</li>
+      <li><strong>Sankey y heatmap individual:</strong> no se publican sin microdatos y n suficiente.</li>
+    </ul>
+    <p class="muted small"><a href="/metodologia.html">Metodología</a> · <a href="/caveat.html">Qué no dice</a> · <a href="/data/p1_graficos.json">Datos P1 (JSON)</a></p>
+  </div>
+  {% include "_captura.html.j2" %}
+</main>
+{% include "_footer.html.j2" %}
+</body>
+</html>

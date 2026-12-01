@@ -78,6 +78,7 @@ PAGES = [
     ("claves.html", "claves.html", "2026-11-11", "weekly", "0.9"),
     ("index.html", "", "2026-10-17", "daily", "1.0"),
     ("radar.html", "radar.html", "2026-11-16", "daily", "0.8"),
+    ("graficos.html", "graficos.html", "2026-12-01", "weekly", "0.8"),
     ("hemiciclo.html", "hemiciclo.html", "2026-10-23", "daily", "0.8"),
     ("metodologia.html", "metodologia.html", "2026-10-17", "monthly", "0.8"),
     ("fuentes.html", "fuentes.html", "2026-10-17", "weekly", "0.7"),
@@ -2665,6 +2666,10 @@ def main(out: str = "web") -> None:
         with open("data/participacion_provincial.json", encoding="utf-8") as f:
             prov_part = json.load(f)
 
+    p1 = {}
+    if os.path.exists("data/p1_graficos.json"):
+        with open("data/p1_graficos.json", encoding="utf-8") as f:
+            p1 = json.load(f)
     resultados = {}
     if os.path.exists("data/resultados_29n.json"):
         with open("data/resultados_29n.json", encoding="utf-8") as f:
@@ -2927,6 +2932,8 @@ def main(out: str = "web") -> None:
         "prov_selector": prov_selector,
         "prov_selector_json": json.dumps(prov_selector, ensure_ascii=False),
         "resultados": resultados,
+        "p1": p1,
+        "graficos_jsonld": build_webpage_jsonld("Gráficos del 29N", "/graficos.html", "Participación, eficiencia del voto y robustez de la media. Sin microdatos ni pronóstico."),
         "resultados_svg": build_hemicycle_svg([{"party": p, "seats": n} for p, n in (resultados.get("diputados") or {}).items()]) if (resultados.get("diputados") or {}) else "",
 
         "resultados_colors": {p: HEMI_PARTY_COLORS.get(p, HEMI_PARTY_COLORS["Otros"]) for p in ((resultados.get("diputados") or {}).keys())},        "congreso": congreso,
@@ -3026,7 +3033,7 @@ def main(out: str = "web") -> None:
         "share_url": SITE_URL + "/",
     }
 
-    for tname in ["claves.html", "index.html", "radar.html", "hemiciclo.html", "metodologia.html", "fuentes.html", "about.html", "caveat.html", "electorado.html", "lideres.html", "participacion.html", "territorio.html",
+    for tname in ["claves.html", "index.html", "radar.html", "graficos.html", "hemiciclo.html", "metodologia.html", "fuentes.html", "about.html", "caveat.html", "electorado.html", "lideres.html", "participacion.html", "territorio.html",
              "circunscripciones.html", "mi-circunscripcion.html", "como-leer.html", "robustez.html", "glosario.html", "novedades.html", "apoyo.html", "sobre-mi.html", "privacidad.html", "noche-electoral.html", "factores.html", "comportamiento.html", "competitivas.html", "gobernabilidad.html", "escenarios.html", "mayorias.html", "postelectoral.html", "candidatos.html", "dirigentes.html", "incrustar.html", "aviso.html", "prensa.html", "en.html", "en/method.html", "en/hemicycle.html", "en/robustness.html", "en/limits.html", "en/data.html", "en/competitive.html", "en/majorities.html", "en/post-election.html"]:
         tpl = env.get_template(tname + ".j2")
         html = tpl.render(current=tname, **context)
@@ -3060,6 +3067,8 @@ def main(out: str = "web") -> None:
     write_robustez_data(latest)
     write_cis_3584_data(cis_preelectoral)
     write_resultados_data(resultados)
+    if os.path.exists("data/p1_graficos.json"):
+        shutil.copyfile("data/p1_graficos.json", os.path.join(OUT, "data", "p1_graficos.json"))
     write_congreso_web(prov_part, congreso)
     write_m5_data(m5)
     write_m4_data(m4)
