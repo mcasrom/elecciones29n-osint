@@ -71,6 +71,25 @@ th.num{text-align:right}
   </div>
 
   <div class="card">
+    <div class="cardhead"><h2>4. Desviaciones de las casas · 29N</h2><span class="hint">estimación − resultado provisional</span></div>
+    <div class="p1chart">{{ p1_dev_svg|safe }}</div>
+    <div class="p1legend"><span><i style="background:#8ec5ff"></i>PP</span><span><i style="background:#be123c"></i>PSOE</span><span><i style="background:#64748b"></i>media de casas privadas</span></div>
+    <p class="p1note"><strong>CIS 3587:</strong> PP −7,83 pp · PSOE +5,53 pp · VOX −0,50 pp. La media simple de las casas privadas queda en PP −1,10 pp y PSOE −0,25 pp. El CIS no entra en la media principal. No es una nota de calidad ni un ranking.</p>
+    <details><summary>Ver datos y límites</summary>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Casa</th><th>Fecha</th><th class="num">PP</th><th class="num">PSOE</th></tr></thead>
+        <tbody>
+        {% for r in p1.desviaciones.rows %}
+        <tr><td><strong>{{ r.house }}</strong>{% if r.cis %} <span class="chip">CIS</span>{% endif %}</td><td>{{ r.date or '—' }}</td><td class="num">{{ ('%+.2f'|format(r.pp))|replace('.', ',') }} pp</td><td class="num">{{ ('%+.2f'|format(r.psoe))|replace('.', ',') }} pp</td></tr>
+        {% endfor %}
+        <tr><td><strong>{{ p1.desviaciones.media_privadas.house }}</strong></td><td>—</td><td class="num">{{ ('%+.2f'|format(p1.desviaciones.media_privadas.pp))|replace('.', ',') }} pp</td><td class="num">{{ ('%+.2f'|format(p1.desviaciones.media_privadas.psoe))|replace('.', ',') }} pp</td></tr>
+        </tbody>
+      </table></div>
+      <p class="p1note">Solo se incluyen casas con PP y PSOE en la última estimación disponible; las privadas no publican VOX en esa fuente. Fechas entre el 15 y el 23 de noviembre. La comparación es con el provisional del 99,99 %, no con el oficial.</p>
+    </details>
+  </div>
+
+  <div class="card">
     <div class="cardhead"><h2>Lo que falta</h2></div>
     <ul class="muted small">
       <li><strong>Mapa provincial y swing:</strong> falta el resultado provincial 2026 completo.</li>

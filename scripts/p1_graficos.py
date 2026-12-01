@@ -50,6 +50,39 @@ def main() -> int:
         "enp_2026": enp(r26.get("votos") or {}),
         "nota": "Solo partidos con votos en la fuente; 2026 es provisional.",
     }
+    # Desviaciones de las casas: última estimación publicada frente al provisional.
+    result = r26.get("pct") or {}
+    base_pp = float(result.get("PP") or 0)
+    base_psoe = float(result.get("PSOE") or 0)
+    cis = load(ROOT / "data/cis_20261123.json")
+    deviations = [{
+        "house": f"CIS {cis.get('study')}",
+        "date": cis.get("date"),
+        "pp": round(float(cis.get("pp") or 0) - base_pp, 2),
+        "psoe": round(float(cis.get("psoe") or 0) - base_psoe, 2),
+        "cis": True,
+    }]
+    private = []
+    for h in load(ROOT / "web/data/latest.json").get("house_latest", []):
+        if h.get("pp") is None or h.get("psoe") is None:
+            continue
+        private.append({
+            "house": h.get("pollster"),
+            "date": h.get("date"),
+            "pp": round(float(h["pp"]) - base_pp, 2),
+            "psoe": round(float(h["psoe"]) - base_psoe, 2),
+            "cis": False,
+        })
+    keep = {"GAD3", "Sigma Dos", "40dB", "Sociométrica", "DYM", "Target Point", "GESOP", "NC Report", "AtlasIntel"}
+    deviations += [d for d in private if d["house"] in keep]
+    deviations.sort(key=lambda d: (not d["cis"], abs(d["pp"]) + abs(d["psoe"])))
+    private_mean = {
+        "house": "Media privadas",
+        "date": None,
+        "pp": round(sum(d["pp"] for d in private) / len(private), 2) if private else None,
+        "psoe": round(sum(d["psoe"] for d in private) / len(private), 2) if private else None,
+        "cis": False,
+    }
     rob = {
         "n_polls": dis.get("n_polls"),
         "n_houses": dis.get("n_houses"),
@@ -74,6 +107,12 @@ def main() -> int:
         "eficiencia": eff,
         "fragmentacion": frag,
         "robustez": rob,
+        "desviaciones": {
+            "resultado": {"pp": base_pp, "psoe": base_psoe},
+            "rows": deviations,
+            "media_privadas": private_mean,
+            "nota": "Desviación = estimación publicada − resultado provisional. No es nota de calidad ni ranking. VOX no se incluye por casa: las privadas no publican ese dato en house_latest.",
+        },
         "limites": [
             "No es una proyección ni un pronóstico.",
             "2026 es provisional y no oficial.",

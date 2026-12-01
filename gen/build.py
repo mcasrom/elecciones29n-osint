@@ -2935,6 +2935,7 @@ def main(out: str = "web") -> None:
         "p1": p1,
         "p1_part_svg": p1_charts.participation_svg(p1) if p1 else "",
         "p1_eff_svg": p1_charts.efficiency_svg(p1) if p1 else "",
+        "p1_dev_svg": p1_charts.deviations_svg(p1) if p1 else "",
         "graficos_jsonld": build_webpage_jsonld("Gráficos del 29N", "/graficos.html", "Participación, eficiencia del voto y robustez de la media. Sin microdatos ni pronóstico."),
         "resultados_svg": build_hemicycle_svg([{"party": p, "seats": n} for p, n in (resultados.get("diputados") or {}).items()]) if (resultados.get("diputados") or {}) else "",
 
