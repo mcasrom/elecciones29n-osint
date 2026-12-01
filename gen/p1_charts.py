@@ -28,8 +28,8 @@ def participation_svg(p1: dict) -> str:
     for i, lab in enumerate(labels):
         parts.append(f'<text x="{X(i):.1f}" y="{H-18}" text-anchor="middle" font-family="system-ui" font-size="11" fill="#64748b">{_e(lab)}</text>')
     parts.append(f'<path d="{_path([(X(i),Y(v)) for i,v in enumerate(s23)])}" fill="none" stroke="#8ec5ff" stroke-width="2.5" stroke-linejoin="round"/>')
-    parts.append(f'<path d="{_path([(X(i),Y(v)) for i,v in enumerate(s26)])}" fill="none" stroke="#ff5a1f" stroke-width="3" stroke-linejoin="round"/>')
-    for series, color, name in ((s23, "#8ec5ff", "2023"), (s26, "#ff5a1f", "2026")):
+    parts.append(f'<path d="{_path([(X(i),Y(v)) for i,v in enumerate(s26)])}" fill="none" stroke="#be123c" stroke-width="3" stroke-linejoin="round"/>')
+    for series, color, name in ((s23, "#8ec5ff", "2023"), (s26, "#be123c", "2026")):
         for i, v in enumerate(series):
             parts.append(f'<circle cx="{X(i):.1f}" cy="{Y(v):.1f}" r="5" fill="{color}" stroke="#fff" stroke-width="2"><title>{_e(name)} · {_e(labels[i])} · {v:.2f} %</title></circle>')
             parts.append(f'<text x="{X(i):.1f}" y="{Y(v)-10:.1f}" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="700" fill="{color}">{v:.1f}%</text>')
@@ -55,11 +55,11 @@ def efficiency_svg(p1: dict) -> str:
         parts.append(f'<text x="{left-12}" y="{y+22}" text-anchor="end" font-family="system-ui" font-size="12" font-weight="700" fill="#172033">{_e(r["party"])}</text>')
         parts.append(f'<line x1="{X(v23):.1f}" y1="{y+17}" x2="{X(v26):.1f}" y2="{y+17}" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>')
         parts.append(f'<circle cx="{X(v23):.1f}" cy="{y+17}" r="6" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023: {v23:,.0f} votos/escaño</title></circle>')
-        parts.append(f'<circle cx="{X(v26):.1f}" cy="{y+17}" r="6" fill="#ff5a1f" stroke="#fff" stroke-width="2"><title>2026: {v26:,.0f} votos/escaño</title></circle>')
-        parts.append(f'<text x="{X(v26)+10:.1f}" y="{y+21}" font-family="system-ui" font-size="10" fill="#ff5a1f">{v26:,.0f}</text>')
+        parts.append(f'<circle cx="{X(v26):.1f}" cy="{y+17}" r="6" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026: {v26:,.0f} votos/escaño</title></circle>')
+        parts.append(f'<text x="{X(v26)+10:.1f}" y="{y+21}" font-family="system-ui" font-size="10" fill="#be123c">{v26:,.0f}</text>')
         parts.append(f'<text x="{X(v23)+10:.1f}" y="{y+34}" font-family="system-ui" font-size="10" fill="#64748b">{v23:,.0f} (2023)</text>')
     parts.append(f'<text x="{left}" y="{H-12}" font-family="system-ui" font-size="10" fill="#64748b">2023</text>')
     parts.append(f'<text x="{left+48}" y="{H-12}" font-family="system-ui" font-size="10" fill="#667" >●</text>')
-    parts.append(f'<text x="{left+78}" y="{H-12}" font-family="system-ui" font-size="10" fill="#ff5a1f">● 2026 provisional</text>')
+    parts.append(f'<text x="{left+78}" y="{H-12}" font-family="system-ui" font-size="10" fill="#be123c">● 2026 provisional</text>')
     parts.append('</svg>')
     return ''.join(parts)

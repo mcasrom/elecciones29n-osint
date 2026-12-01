@@ -15,6 +15,8 @@
 .p1bar span.val{min-width:92px;text-align:right;font-family:ui-monospace,monospace;color:var(--fg)}
 .p1note{color:var(--muted);font-size:12.5px}
 .p1chart svg{display:block;width:100%;height:auto;margin:6px 0 10px}
+.p1legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 10px}.p1legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+th.num{text-align:right}
 </style>
 </head>
 <body>
@@ -26,12 +28,13 @@
   <div class="card">
     <div class="cardhead"><h2>1. Reloj de participación</h2><span class="hint">mismo corte · % sobre censo</span></div>
     <div class="p1chart">{{ p1_part_svg|safe }}</div>
+    <div class="p1legend"><span><i style="background:#8ec5ff"></i>2023</span><span><i style="background:#be123c"></i>2026 provisional</span></div>
     <p class="p1note">Tres puntos observados: 14:00, 18:00 y cierre. No se interpola una curva horaria. El cierre de 2026 es <strong>provisional (99,99 %)</strong>; los avances se comparan con el mismo corte de 2023.</p>
     <div class="tablewrap"><table>
-      <thead><tr><th>Corte</th><th>2023</th><th>2026</th><th>Diferencia</th></tr></thead>
+      <thead><tr><th>Corte</th><th class="num">2023</th><th class="num">2026</th><th class="num">Diferencia</th></tr></thead>
       <tbody>
       {% for a in p1.participacion.get('2026_avances', []) %}
-      <tr><td>{{ a.time }}</td><td class="num">{{ fmt_pct(a.pct - a.diff2023) }} %</td><td class="num">{{ fmt_pct(a.pct) }} %</td><td class="num">{{ '%+.2f'|format(a.diff2023) }} pp</td></tr>
+      <tr><td>{{ a.time }}</td><td class="num">{{ fmt_pct(a.pct - a.diff2023) }} %</td><td class="num">{{ fmt_pct(a.pct) }} %</td><td class="num">{{ ('%+.2f'|format(a.diff2023)).replace('.', ',') }} pp</td></tr>
       {% endfor %}
       <tr><td>Cierre</td><td class="num">{{ fmt_pct(p1.participacion['2023_final']) }} %</td><td class="num">{{ fmt_pct(p1.participacion['2026_final']) }} %</td><td class="num">—</td></tr>
       </tbody>
@@ -42,7 +45,7 @@
     <div class="cardhead"><h2>2. Eficiencia del voto</h2><span class="hint">votos por escaño · 2023 vs provisional 2026</span></div>
     <div class="p1chart">{{ p1_eff_svg|safe }}</div>
     <div class="tablewrap"><table>
-      <thead><tr><th>Partido</th><th>2023</th><th>2026 provisional</th><th>Diferencia</th></tr></thead>
+      <thead><tr><th>Partido</th><th class="num">2023</th><th class="num">2026 provisional</th><th class="num">Diferencia</th></tr></thead>
       <tbody>
       {% for r in p1.eficiencia %}
       <tr><td><strong>{{ r.party }}</strong></td><td class="num">{{ fmt_miles(r.votes_per_seat_2023) if r.votes_per_seat_2023 else '—' }}</td><td class="num">{{ fmt_miles(r.votes_per_seat_2026) if r.votes_per_seat_2026 else '—' }}</td><td class="num">{% if r.votes_per_seat_2023 and r.votes_per_seat_2026 %}{{ '%+.0f'|format(r.votes_per_seat_2026 - r.votes_per_seat_2023) }}{% else %}—{% endif %}</td></tr>
