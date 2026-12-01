@@ -24,9 +24,9 @@ def participation_svg(p1: dict) -> str:
     for g in range(0, 101, 20):
         y = Y(g)
         parts.append(f'<line x1="{left}" y1="{y:.1f}" x2="{W-right}" y2="{y:.1f}" stroke="#dfe5ef" stroke-width="1"/>')
-        parts.append(f'<text x="{left-8}" y="{y+4:.1f}" text-anchor="end" font-family="system-ui" font-size="10" fill="#64748b">{g}%</text>')
+        parts.append(f'<text x="{left-8}" y="{y+4:.1f}" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">{g}%</text>')
     for i, lab in enumerate(labels):
-        parts.append(f'<text x="{X(i):.1f}" y="{H-18}" text-anchor="middle" font-family="system-ui" font-size="11" fill="#64748b">{_e(lab)}</text>')
+        parts.append(f'<text x="{X(i):.1f}" y="{H-18}" text-anchor="middle" font-family="system-ui" font-size="11" fill="var(--muted)">{_e(lab)}</text>')
     parts.append(f'<path d="{_path([(X(i),Y(v)) for i,v in enumerate(s23)])}" fill="none" stroke="#8ec5ff" stroke-width="2.5" stroke-linejoin="round"/>')
     parts.append(f'<path d="{_path([(X(i),Y(v)) for i,v in enumerate(s26)])}" fill="none" stroke="#be123c" stroke-width="3" stroke-linejoin="round"/>')
     for series, color, name in ((s23, "#8ec5ff", "2023"), (s26, "#be123c", "2026")):
@@ -36,7 +36,7 @@ def participation_svg(p1: dict) -> str:
     # etiquetas de diferencia
     for i, a in enumerate(adv):
         parts.append(f'<text x="{X(i)+8:.1f}" y="{Y(s26[i])+22:.1f}" font-family="system-ui" font-size="10" fill="#166534">+{a["diff2023"]:.2f} pp</text>')
-    parts.append(f'<text x="{W-right}" y="{top+10}" text-anchor="end" font-family="system-ui" font-size="10" fill="#64748b">cierre 2026: provisional</text>')
+    parts.append(f'<text x="{W-right}" y="{top+10}" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">cierre 2026: provisional</text>')
     parts.append('</svg>')
     return ''.join(parts)
 
@@ -52,13 +52,13 @@ def efficiency_svg(p1: dict) -> str:
     for i, r in enumerate(rows):
         y = top + i * row
         v23 = float(r["votes_per_seat_2023"] or 0); v26 = float(r["votes_per_seat_2026"] or 0)
-        parts.append(f'<text x="{left-12}" y="{y+22}" text-anchor="end" font-family="system-ui" font-size="12" font-weight="700" fill="#172033">{_e(r["party"])}</text>')
+        parts.append(f'<text x="{left-12}" y="{y+22}" text-anchor="end" font-family="system-ui" font-size="12" font-weight="700" fill="var(--fg)">{_e(r["party"])}</text>')
         parts.append(f'<line x1="{X(v23):.1f}" y1="{y+17}" x2="{X(v26):.1f}" y2="{y+17}" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>')
         parts.append(f'<circle cx="{X(v23):.1f}" cy="{y+17}" r="6" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023: {v23:,.0f} votos/escaño</title></circle>')
         parts.append(f'<circle cx="{X(v26):.1f}" cy="{y+17}" r="6" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026: {v26:,.0f} votos/escaño</title></circle>')
         parts.append(f'<text x="{X(v26)+10:.1f}" y="{y+21}" font-family="system-ui" font-size="10" fill="#be123c">{v26:,.0f}</text>')
-        parts.append(f'<text x="{X(v23)+10:.1f}" y="{y+34}" font-family="system-ui" font-size="10" fill="#64748b">{v23:,.0f} (2023)</text>')
-    parts.append(f'<text x="{left}" y="{H-12}" font-family="system-ui" font-size="10" fill="#64748b">2023</text>')
+        parts.append(f'<text x="{X(v23)+10:.1f}" y="{y+34}" font-family="system-ui" font-size="10" fill="var(--muted)">{v23:,.0f} (2023)</text>')
+    parts.append(f'<text x="{left}" y="{H-12}" font-family="system-ui" font-size="10" fill="var(--muted)">2023</text>')
     parts.append(f'<text x="{left+48}" y="{H-12}" font-family="system-ui" font-size="10" fill="#667" >●</text>')
     parts.append(f'<text x="{left+78}" y="{H-12}" font-family="system-ui" font-size="10" fill="#be123c">● 2026 provisional</text>')
     parts.append('</svg>')
@@ -78,15 +78,15 @@ def deviations_svg(p1: dict) -> str:
     for g in (-10, -5, 0, 5, 10):
         x = X(g)
         parts.append(f'<line x1="{x:.1f}" y1="{top-10}" x2="{x:.1f}" y2="{H-26}" stroke="#dfe5ef" stroke-width="{2 if g==0 else 1}"/>')
-        parts.append(f'<text x="{x:.1f}" y="{H-10}" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">{g:+d}</text>')
+        parts.append(f'<text x="{x:.1f}" y="{H-10}" text-anchor="middle" font-family="system-ui" font-size="10" fill="var(--muted)">{g:+d}</text>')
     for i, r in enumerate(rows):
         y = top + i * row
         if r.get("cis"):
-            parts.append(f'<rect x="10" y="{y-19}" width="{W-20}" height="34" rx="7" fill="#475569"/>')
+            parts.append(f'<rect x="10" y="{y-19}" width="{W-20}" height="34" rx="7" fill="none" stroke="#94a3b8" stroke-width="1.5"/>')
         elif r.get("house") == "Media privadas":
             parts.append(f'<line x1="12" y1="{y-14}" x2="{W-12}" y2="{y-14}" stroke="#64748b" stroke-dasharray="4 4"/>')
         label = str(r.get("house") or "")
-        label_color = "#f8fafc" if r.get("cis") else "#172033"
+        label_color = "var(--fg)"
         parts.append(f'<text x="{left-12}" y="{y+4}" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="{label_color}">{_e(label)}</text>')
         pp = float(r.get("pp") or 0); ps = float(r.get("psoe") or 0)
         parts.append(f'<line x1="{X(pp):.1f}" y1="{y}" x2="{X(ps):.1f}" y2="{y}" stroke="#475569" stroke-width="2"/>')
