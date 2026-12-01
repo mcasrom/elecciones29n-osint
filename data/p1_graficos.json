@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "generated": "2026-12-01",
+    "status": "interno; no publicado",
+    "sources": {
+      "2026": "comparaVoto / Ministerio del Interior (provisional 99,99 %)",
+      "2023": "Ministerio del Interior, resultados oficiales",
+      "robustez": "latest.json / disruptiva.json"
+    }
+  },
+  "participacion": {
+    "2023_final": 66.59,
+    "2026_final": 79.52,
+    "2026_avances": [
+      {
+        "time": "14:00",
+        "pct": 45.74,
+        "diff2023": 5.26
+      },
+      {
+        "time": "18:00",
+        "pct": 68.15,
+        "diff2023": 15.02
+      }
+    ],
+    "nota": "Los avances se comparan con el mismo corte de 2023; el cierre provisional no es oficial."
+  },
+  "eficiencia": [
+    {
+      "party": "PP",
+      "votes_2023": 8160837,
+      "seats_2023": 137,
+      "votes_per_seat_2023": 59568.0,
+      "votes_2026": 9203551,
+      "seats_2026": 132,
+      "votes_per_seat_2026": 69724.0
+    },
+    {
+      "party": "PSOE",
+      "votes_2023": 7821718,
+      "seats_2023": 121,
+      "votes_per_seat_2023": 64642.0,
+      "votes_2026": 8168941,
+      "seats_2026": 116,
+      "votes_per_seat_2026": 70422.0
+    },
+    {
+      "party": "VOX",
+      "votes_2023": 3057000,
+      "seats_2023": 33,
+      "votes_per_seat_2023": 92636.0,
+      "votes_2026": 4555225,
+      "seats_2026": 52,
+      "votes_per_seat_2026": 87600.0
+    },
+    {
+      "party": "Frente Amplio",
+      "votes_2023": 3044996,
+      "seats_2023": 31,
+      "votes_per_seat_2023": 98226.0,
+      "votes_2026": 1434767,
+      "seats_2026": 10,
+      "votes_per_seat_2026": 143477.0
+    }
+  ],
+  "fragmentacion": {
+    "enp_2023": 4.06,
+    "enp_2026": 4.11,
+    "nota": "Solo partidos con votos en la fuente; 2026 es provisional."
+  },
+  "robustez": {
+    "n_polls": 30,
+    "n_houses": 17,
+    "kish_effective_polls": 5.37,
+    "source_hhi": 0.3405,
+    "house_hhi": 0.2075,
+    "top_source": {
+      "name": "Onda Cero",
+      "share_pct": 40.0
+    },
+    "top_house": {
+      "name": "GAD3",
+      "share_pct": 31.6
+    },
+    "nota": "Robustez descriptiva; no es intervalo de confianza."
+  },
+  "limites": [
+    "No es una proyección ni un pronóstico.",
+    "2026 es provisional y no oficial.",
+    "No se cruzan microdatos: no hay edad × voto."
+  ]
+}
