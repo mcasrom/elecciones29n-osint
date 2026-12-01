@@ -14,6 +14,7 @@
 .p1bar .fill.blue{background:var(--blue)}
 .p1bar span.val{min-width:92px;text-align:right;font-family:ui-monospace,monospace;color:var(--fg)}
 .p1note{color:var(--muted);font-size:12.5px}
+.p1chart svg{display:block;width:100%;height:auto;margin:6px 0 10px}
 </style>
 </head>
 <body>
@@ -24,16 +25,22 @@
 
   <div class="card">
     <div class="cardhead"><h2>1. Reloj de participación</h2><span class="hint">mismo corte · % sobre censo</span></div>
-    {% for a in p1.participacion.get('2026_avances', []) %}
-    <div class="p1bar"><b>{{ a.time }}</b><span class="track"><i class="fill" style="width:{{ a.pct }}%"></i></span><span class="val">{{ fmt_pct(a.pct) }} %</span></div>
-    <p class="p1note">2023 a la misma hora: {{ fmt_pct(a.pct - a.diff2023) }} % · diferencia {{ '%+.2f'|format(a.diff2023) }} pp</p>
-    {% endfor %}
-    <div class="p1bar"><b>Final 2026</b><span class="track"><i class="fill blue" style="width:{{ p1.participacion['2026_final'] }}%"></i></span><span class="val">{{ fmt_pct(p1.participacion['2026_final']) }} %</span></div>
-    <p class="p1note">Final 2023: {{ fmt_pct(p1.participacion['2023_final']) }} %. El cierre de 2026 es <strong>provisional (99,99 %)</strong>; los avances se comparan con el mismo corte, no con el cierre.</p>
+    <div class="p1chart">{{ p1_part_svg|safe }}</div>
+    <p class="p1note">Tres puntos observados: 14:00, 18:00 y cierre. No se interpola una curva horaria. El cierre de 2026 es <strong>provisional (99,99 %)</strong>; los avances se comparan con el mismo corte de 2023.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Corte</th><th>2023</th><th>2026</th><th>Diferencia</th></tr></thead>
+      <tbody>
+      {% for a in p1.participacion.get('2026_avances', []) %}
+      <tr><td>{{ a.time }}</td><td class="num">{{ fmt_pct(a.pct - a.diff2023) }} %</td><td class="num">{{ fmt_pct(a.pct) }} %</td><td class="num">{{ '%+.2f'|format(a.diff2023) }} pp</td></tr>
+      {% endfor %}
+      <tr><td>Cierre</td><td class="num">{{ fmt_pct(p1.participacion['2023_final']) }} %</td><td class="num">{{ fmt_pct(p1.participacion['2026_final']) }} %</td><td class="num">—</td></tr>
+      </tbody>
+    </table></div>
   </div>
 
   <div class="card">
     <div class="cardhead"><h2>2. Eficiencia del voto</h2><span class="hint">votos por escaño · 2023 vs provisional 2026</span></div>
+    <div class="p1chart">{{ p1_eff_svg|safe }}</div>
     <div class="tablewrap"><table>
       <thead><tr><th>Partido</th><th>2023</th><th>2026 provisional</th><th>Diferencia</th></tr></thead>
       <tbody>
@@ -53,7 +60,10 @@
       <div class="kpi"><span class="kpi-name">Kish</span><b>{{ '%.2f'|format(p1.robustez.kish_effective_polls) }}</b><span class="kpi-range">sondeos efectivos</span></div>
       <div class="kpi"><span class="kpi-name">HHI fuente</span><b>{{ '%.3f'|format(p1.robustez.source_hhi) }}</b><span class="kpi-range">concentración</span></div>
     </div>
-    <p class="p1note">Fuente principal: {{ p1.robustez.top_source.name }} ({{ fmt_pct(p1.robustez.top_source.share_pct) }} %); casa principal: {{ p1.robustez.top_house.name }} ({{ fmt_pct(p1.robustez.top_house.share_pct) }} %). No es un intervalo de confianza ni una nota de calidad.</p>
+    <div class="p1bar"><b>Kish / sondeos</b><span class="track"><i class="fill" style="width:{{ (p1.robustez.kish_effective_polls / p1.robustez.n_polls * 100)|round(1) }}%"></i></span><span class="val">{{ '%.2f'|format(p1.robustez.kish_effective_polls) }} / {{ p1.robustez.n_polls }}</span></div>
+    <div class="p1bar"><b>HHI fuente</b><span class="track"><i class="fill" style="width:{{ (p1.robustez.source_hhi * 100)|round(1) }}%"></i></span><span class="val">{{ '%.3f'|format(p1.robustez.source_hhi) }}</span></div>
+    <div class="p1bar"><b>HHI casas</b><span class="track"><i class="fill blue" style="width:{{ (p1.robustez.house_hhi * 100)|round(1) }}%"></i></span><span class="val">{{ '%.3f'|format(p1.robustez.house_hhi) }}</span></div>
+    <p class="p1note">Fuente principal: {{ p1.robustez.top_source.name }} ({{ fmt_pct(p1.robustez.top_source.share_pct) }} %); casa principal: {{ p1.robustez.top_house.name }} ({{ fmt_pct(p1.robustez.top_house.share_pct) }} %). Kish y HHI son descriptivos; no son una nota de calidad ni un intervalo de confianza.</p>
   </div>
 
   <div class="card">
