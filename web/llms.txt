@@ -16,7 +16,7 @@
 - OG 1200×630 por provincia para compartir cada ficha local.
 - Calculadora de mayorías sobre el hemiciclo (aritmética, no pactos).
 - Gobernabilidad 2023: 176 escaños, partidos territoriales y escenarios de suma, sin probabilidades.
-- Calibración post-electoral (se activa tras el escrutinio).
+- Calibración post-electoral provisional (recuento 99,99 % de intermediario; no oficial).
 - Sección EN (Summary, Method, Hemicycle, Robustness, Limits, Data).
 - Metodología, fuentes y límites explicados.
 

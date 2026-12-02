@@ -8,12 +8,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calibración post-electoral · 29N</title>
-<meta name="description" content="Comparación entre la última media pre-electoral y el escrutinio oficial: error por partido, sesgo y escaños. Se activa tras el 29N.">
+<title>Calibración post-electoral provisional · 29N</title>
+<meta name="description" content="Comparación entre la última media pre-electoral y el recuento provisional 99,99 % (intermediario; no oficial): error por partido, sesgo y escaños.">
 <link rel="canonical" href="https://elecciones29n.pruebapublica.com/postelectoral.html">
 <link rel="alternate" hreflang="es" href="https://elecciones29n.pruebapublica.com/postelectoral.html"><link rel="alternate" hreflang="en" href="https://elecciones29n.pruebapublica.com/en/post-election.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="stylesheet" href="/css/main.css?v=202611231549">
+<link rel="stylesheet" href="/css/main.css?v=202612020715">
 <script>(function(){try{var t=localStorage.getItem("e29n-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <script>
 document.addEventListener('DOMContentLoaded', function(){
@@ -49,22 +49,22 @@ document.addEventListener('DOMContentLoaded', function(){
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="elecciones29n-osint">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Calibración post-electoral · 29N">
-<meta property="og:description" content="Comparación entre la última media pre-electoral y el escrutinio oficial: error por partido, sesgo y escaños. Se activa tras el 29N.">
+<meta property="og:title" content="Calibración post-electoral provisional · 29N">
+<meta property="og:description" content="Comparación entre la última media pre-electoral y el recuento provisional 99,99 % (intermediario; no oficial): error por partido, sesgo y escaños.">
 <meta property="og:url" content="https://elecciones29n.pruebapublica.com/postelectoral.html">
 
 <meta property="og:image" content="https://elecciones29n.pruebapublica.com/og.png">
-<meta property="og:image:alt" content="Calibración post-electoral · 29N">
+<meta property="og:image:alt" content="Calibración post-electoral provisional · 29N">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Calibración post-electoral · 29N">
-<meta name="twitter:description" content="Comparación entre la última media pre-electoral y el escrutinio oficial: error por partido, sesgo y escaños. Se activa tras el 29N.">
+<meta name="twitter:title" content="Calibración post-electoral provisional · 29N">
+<meta name="twitter:description" content="Comparación entre la última media pre-electoral y el recuento provisional 99,99 % (intermediario; no oficial): error por partido, sesgo y escaños.">
 <meta name="twitter:image" content="https://elecciones29n.pruebapublica.com/og.png">
-<meta name="twitter:image:alt" content="Calibración post-electoral · 29N">
+<meta name="twitter:image:alt" content="Calibración post-electoral provisional · 29N">
 <link rel="alternate" type="application/json" href="/data/latest.json" title="Datos agregados (JSON)">
 <link rel="alternate" type="application/rss+xml" href="/cambios.xml" title="Cambios · nuevos sondeos">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Calibración post-electoral", "url": "https://elecciones29n.pruebapublica.com/postelectoral.html", "description": "Comparación entre la última media pre-electoral y el escrutinio oficial.", "inLanguage": "es-ES"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Calibración post-electoral", "url": "https://elecciones29n.pruebapublica.com/postelectoral.html", "description": "Comparación entre la última media pre-electoral y el recuento provisional 99,99 % (intermediario; no oficial).", "inLanguage": "es-ES"}</script>
 </head>
 <body>
 <header>
@@ -105,6 +105,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <a class="" href="/metodologia.html">Metodología</a>
         <a class="" href="/glosario.html">Glosario</a>
         <a class="" href="/robustez.html">Robustez</a>
+        <a class="" href="/graficos.html">Gráficos</a>
         <a class="" href="/como-leer.html">Cómo leer</a>
         <a class="" href="/fuentes.html">Fuentes y datos</a>
         <a class="" href="/novedades.html">Novedades</a>
@@ -129,34 +130,60 @@ document.addEventListener('DOMContentLoaded', function(){
 </header>
 <main class="container">
   <h1 style="margin:18px 0 4px;font-size:30px;letter-spacing:-0.02em">Calibración post-electoral</h1>
-  <p class="muted" style="margin:0 0 12px">Qué tal se comportó la media frente al escrutinio oficial. Es una evaluación retrospectiva, no una excusa ni una predicción: mide error, no acierto de titular.</p>
-
-  
-  <div class="alert warn"><strong>Pendiente del escrutinio del 29N.</strong> Esta página se activará cuando existan resultados oficiales importados y una foto pre-electoral congelada. No se inventan cifras.</div>
-
-  <div class="card">
-    <div class="cardhead"><h2>Qué se publicará</h2></div>
-    <ul class="muted">
-      <li><strong>Media pre-electoral vs resultado oficial</strong> por partido, con error en puntos porcentuales.</li>
-      <li><strong>MAE y sesgo medio</strong>: error absoluto medio y signo del error (si la media sobrestimó o subestimó).</li>
-      <li><strong>Error por bloque</strong>: PP+VOX y PSOE + Frente Amplio + Podemos, sin convertirlo en escaños.</li>
-      <li><strong>Error por casa</strong>: última pieza de cada casa frente al oficial, solo PP y PSOE cuando están publicados.</li>
-      <li><strong>Foto congelada</strong>: fecha y número de sondeos de la última media antes del blackout.</li>
-      <li><strong>Fuente</strong> oficial y fecha de actualización del escrutinio.</li>
-    </ul>
+  <p class="muted" style="margin:0 0 12px">Qué tal se comportó la media frente al recuento provisional 99,99 %, no frente al escrutinio oficial. Es una evaluación retrospectiva, no una excusa ni una predicción: mide error, no acierto de titular.</p>
+  <div class="notice" style="border-left:4px solid #e09a1a;background:#fff7e8;color:#5b4216;padding:14px 16px;border-radius:8px;margin:14px 0">
+    <strong>Provisional, no oficial.</strong> Esta página usa el recuento provisional del 99,99 % publicado por <a href="https://comparavoto.es/api/resultados/" target="_blank" rel="noopener">comparaVoto</a>, un intermediario que declara leer del Ministerio del Interior. No es el acta oficial. Los resultados oficiales se publican entre el 4 y el 7 de diciembre; hasta entonces, estas cifras pueden cambiar, pueden no coincidir con otras capturas del mismo recuento y no deben citarse como escrutinio oficial.
   </div>
 
-  <div class="card">
-    <div class="cardhead"><h2>Cómo se hará</h2></div>
-    <ul class="muted">
-      <li>La <strong>foto de datos</strong> se cierra en el último build antes de las 23:59 del 23-nov y queda congelada; el blackout empieza el 24. Las <strong>definiciones de la métrica</strong> se congelaron el 13-nov.</li>
-      <li>Los resultados se importan desde el escenario oficial con <code>scripts/import_resultados.py</code>; sin fuente, no se publica.</li>
-      <li>El error se calcula sobre votos a partidos y votos válidos oficiales. No se comparan escaños simulados: la simulación nacional no es un reparto real.</li>
-      <li>No se comparan casas individuales con el resultado si no publicaron una pieza pre-electoral verificable.</li>
-    </ul>
+
+
+  <div class="kpis">
+    <div class="kpi"><span class="kpi-name">MAE</span><b>1.96 pp</b><span class="kpi-range">error absoluto medio</span></div>
+    <div class="kpi"><span class="kpi-name">Sesgo</span><b>-1.10 pp</b><span class="kpi-range">media − provisional</span></div>
+    <div class="kpi"><span class="kpi-name">Partidos</span><b>5</b><span class="kpi-range">comparados</span></div>
+    <div class="kpi"><span class="kpi-name">Foto</span><b>2026-11-09</b><span class="kpi-range">13 sondeos</span></div>
   </div>
 
-  
+
+  <div class="card">
+    <div class="cardhead"><h2>Media pre-electoral vs provisional</h2><span class="hint">votos a partidos · puntos porcentuales</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Partido</th><th>Media</th><th>Provisional</th><th>Error</th></tr></thead>
+      <tbody><tr><td><strong>PP</strong></td><td class="num">31,40%</td><td class="num">34,23%</td><td class="num">-2.83 pp</td></tr><tr><td><strong>PSOE</strong></td><td class="num">26,43%</td><td class="num">30,39%</td><td class="num">-3.96 pp</td></tr><tr><td><strong>VOX</strong></td><td class="num">19,09%</td><td class="num">16,94%</td><td class="num">+2.15 pp</td></tr><tr><td><strong>ERC</strong></td><td class="num">2,50%</td><td class="num">3,16%</td><td class="num">-0.66 pp</td></tr><tr><td><strong>JUNTS</strong></td><td class="num">1,42%</td><td class="num">1,60%</td><td class="num">-0.18 pp</td></tr></tbody>
+    </table></div>
+    <p class="muted small">Error = media − provisional. Positivo: la media sobrestimó. Negativo: subestimó. MAE: 1.96 pp; sesgo: -1.10 pp.</p>
+  </div>
+
+
+
+
+  <div class="card">
+    <div class="cardhead"><h2>Error por bloque</h2><span class="hint">puntos porcentuales</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Bloque</th><th>Media</th><th>Provisional</th><th>Error</th></tr></thead>
+      <tbody><tr><td><strong>PP + VOX</strong></td><td class="num">50,49%</td><td class="num">51,18%</td><td class="num">-0.69 pp</td></tr></tbody>
+    </table></div>
+    <p class="muted small">PP+VOX y PSOE + Frente Amplio + Podemos, tal como se fijó en el pre-registro. No es una proyección de escaños.</p>
+  </div>
+
+
+
+  <div class="card">
+    <div class="cardhead"><h2>Error por casa</h2><span class="hint">última pieza · PP y PSOE · puntos</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Casa</th><th>Fecha</th><th>Partido</th><th>Media</th><th>Provisional</th><th>Error</th></tr></thead>
+      <tbody><tr><td><strong>NC Report</strong></td><td>2026-11-09</td><td>PP</td><td class="num">32,60%</td><td class="num">34,23%</td><td class="num">-1.63 pp</td></tr><tr><td><strong>NC Report</strong></td><td>2026-11-09</td><td>PSOE</td><td class="num">25,60%</td><td class="num">30,39%</td><td class="num">-4.79 pp</td></tr><tr><td><strong>GAD3</strong></td><td>2026-11-09</td><td>PP</td><td class="num">31,90%</td><td class="num">34,23%</td><td class="num">-2.33 pp</td></tr><tr><td><strong>GAD3</strong></td><td>2026-11-09</td><td>PSOE</td><td class="num">25,90%</td><td class="num">30,39%</td><td class="num">-4.49 pp</td></tr><tr><td><strong>40dB</strong></td><td>2026-11-09</td><td>PP</td><td class="num">31,90%</td><td class="num">34,23%</td><td class="num">-2.33 pp</td></tr><tr><td><strong>40dB</strong></td><td>2026-11-09</td><td>PSOE</td><td class="num">29,90%</td><td class="num">30,39%</td><td class="num">-0.49 pp</td></tr><tr><td><strong>Sondaxe</strong></td><td>2026-11-08</td><td>PP</td><td class="num">29,70%</td><td class="num">34,23%</td><td class="num">-4.53 pp</td></tr><tr><td><strong>Sondaxe</strong></td><td>2026-11-08</td><td>PSOE</td><td class="num">27,30%</td><td class="num">30,39%</td><td class="num">-3.09 pp</td></tr><tr><td><strong>Sociométrica</strong></td><td>2026-11-08</td><td>PP</td><td class="num">32,00%</td><td class="num">34,23%</td><td class="num">-2.23 pp</td></tr><tr><td><strong>Sociométrica</strong></td><td>2026-11-08</td><td>PSOE</td><td class="num">27,70%</td><td class="num">30,39%</td><td class="num">-2.69 pp</td></tr><tr><td><strong>Sigma Dos</strong></td><td>2026-11-08</td><td>PP</td><td class="num">31,00%</td><td class="num">34,23%</td><td class="num">-3.23 pp</td></tr><tr><td><strong>Sigma Dos</strong></td><td>2026-11-08</td><td>PSOE</td><td class="num">25,20%</td><td class="num">30,39%</td><td class="num">-5.19 pp</td></tr><tr><td><strong>IMOP</strong></td><td>2026-11-08</td><td>PP</td><td class="num">29,80%</td><td class="num">34,23%</td><td class="num">-4.43 pp</td></tr><tr><td><strong>IMOP</strong></td><td>2026-11-08</td><td>PSOE</td><td class="num">25,90%</td><td class="num">30,39%</td><td class="num">-4.49 pp</td></tr><tr><td><strong>Celeste-Tel</strong></td><td>2026-11-06</td><td>PP</td><td class="num">31,40%</td><td class="num">34,23%</td><td class="num">-2.83 pp</td></tr><tr><td><strong>Celeste-Tel</strong></td><td>2026-11-06</td><td>PSOE</td><td class="num">25,70%</td><td class="num">30,39%</td><td class="num">-4.69 pp</td></tr><tr><td><strong>Target Point</strong></td><td>2026-11-02</td><td>PP</td><td class="num">31,80%</td><td class="num">34,23%</td><td class="num">-2.43 pp</td></tr><tr><td><strong>Target Point</strong></td><td>2026-11-02</td><td>PSOE</td><td class="num">25,50%</td><td class="num">30,39%</td><td class="num">-4.89 pp</td></tr><tr><td><strong>Ateneo del Dato</strong></td><td>2026-10-25</td><td>PP</td><td class="num">31,10%</td><td class="num">34,23%</td><td class="num">-3.13 pp</td></tr><tr><td><strong>Ateneo del Dato</strong></td><td>2026-10-25</td><td>PSOE</td><td class="num">27,60%</td><td class="num">30,39%</td><td class="num">-2.79 pp</td></tr><tr><td><strong>IMOP Insights</strong></td><td>2026-10-23</td><td>PP</td><td class="num">28,50%</td><td class="num">34,23%</td><td class="num">-5.73 pp</td></tr><tr><td><strong>IMOP Insights</strong></td><td>2026-10-23</td><td>PSOE</td><td class="num">27,10%</td><td class="num">30,39%</td><td class="num">-3.29 pp</td></tr><tr><td><strong>CIS</strong></td><td>2026-10-14</td><td>PP</td><td class="num">22,20%</td><td class="num">34,23%</td><td class="num">-12.03 pp</td></tr><tr><td><strong>CIS</strong></td><td>2026-10-14</td><td>PSOE</td><td class="num">34,00%</td><td class="num">30,39%</td><td class="num">+3.61 pp</td></tr><tr><td><strong>GESOP</strong></td><td>2026-10-12</td><td>PP</td><td class="num">28,70%</td><td class="num">34,23%</td><td class="num">-5.53 pp</td></tr><tr><td><strong>GESOP</strong></td><td>2026-10-12</td><td>PSOE</td><td class="num">26,10%</td><td class="num">30,39%</td><td class="num">-4.29 pp</td></tr><tr><td><strong>Invymark</strong></td><td>2026-10-09</td><td>PP</td><td class="num">32,80%</td><td class="num">34,23%</td><td class="num">-1.43 pp</td></tr><tr><td><strong>Invymark</strong></td><td>2026-10-09</td><td>PSOE</td><td class="num">28,00%</td><td class="num">30,39%</td><td class="num">-2.39 pp</td></tr><tr><td><strong>DYM</strong></td><td>2026-10-09</td><td>PP</td><td class="num">34,00%</td><td class="num">34,23%</td><td class="num">-0.23 pp</td></tr><tr><td><strong>DYM</strong></td><td>2026-10-09</td><td>PSOE</td><td class="num">28,20%</td><td class="num">30,39%</td><td class="num">-2.19 pp</td></tr></tbody>
+    </table></div>
+    <p class="muted small">No se comparan casas sin ficha pre-electoral verificable. MAE por casa: 3.58 pp.</p>
+  </div>
+
+
+  <div class="card">
+    <div class="cardhead"><h2>Fuente y método</h2></div>
+    <p class="muted small">Recuento provisional (intermediario; no oficial): <a href="https://comparavoto.es/api/resultados/" target="_blank" rel="noopener">comparaVoto</a> · actualizado: 2026-11-30T03:12:00+01:00. Foto pre-electoral: 2026-11-09 10:15 CET (13 sondeos).</p>
+    <p class="muted small">La media es la publicada antes del blackout, no una reconstrucción posterior. No se ajusta a posteriori para “acertar”. Denominador: suma de votos importados (26884079 votos).</p>
+  </div>
+
 
   <div class="cta">
     <a class="btn" href="/noche-electoral.html">Noche electoral</a>
@@ -168,7 +195,7 @@ document.addEventListener('DOMContentLoaded', function(){
   <div class="container">
     <p>elecciones29n-osint · Media agregada de sondeos publicados para las elecciones generales del 29 de noviembre de 2026.</p>
     <p>Una media no es un pronóstico. <a href="/caveat.html">Qué no dice este sitio</a>.</p>
-    <p>Datos abiertos · <a href="/novedades.html">Novedades</a> · <a href="/cambios.xml">RSS de cambios</a> · <a href="/embed/medias.html">Embed</a> · <a href="/incrustar.html">Guía de uso</a> · <a href="/aviso.html">Avisos</a> · <a href="/prensa.html">Prensa</a> · <a href="/apoyo.html">Apoyo</a> · <a href="/sobre-mi.html">Sobre mí</a> · <a href="/privacidad.html">Privacidad</a> · <a href="/mayorias.html">Mayorías</a> · <a href="/postelectoral.html">Post-electoral</a> · <a href="/competitivas.html">Competitivas</a> · <a href="/en.html">English</a> · Hecho por Miguel Castillo · software v0.12.0 · 2026-11-23.</p>
+    <p>Datos abiertos · <a href="/novedades.html">Novedades</a> · <a href="/cambios.xml">RSS de cambios</a> · <a href="/embed/medias.html">Embed</a> · <a href="/incrustar.html">Guía de uso</a> · <a href="/aviso.html">Avisos</a> · <a href="/prensa.html">Prensa</a> · <a href="/apoyo.html">Apoyo</a> · <a href="/sobre-mi.html">Sobre mí</a> · <a href="/privacidad.html">Privacidad</a> · <a href="/mayorias.html">Mayorías</a> · <a href="/postelectoral.html">Post-electoral</a> · <a href="/competitivas.html">Competitivas</a> · <a href="/en.html">English</a> · Hecho por Miguel Castillo · software v0.12.0 · 2026-12-02.</p>
     <p class="eco">Ecosistema:
       <a href="https://www.pruebapublica.com/?utm_source=elecciones29n&utm_medium=footer">Prueba Pública</a> ·
       <a href="https://analisis.pruebapublica.com/?utm_source=elecciones29n&utm_medium=footer">Blog de análisis</a> ·
@@ -176,6 +203,7 @@ document.addEventListener('DOMContentLoaded', function(){
       <a href="https://vivienda.pruebapublica.com/?utm_source=elecciones29n&utm_medium=footer">Vivienda</a>
       <a href="https://www.pruebapublica.com/suscribirse.html?service=29n&utm_source=elecciones29n&utm_medium=footer">Avisos por email</a>
     </p>
+    <p class="eco"><strong>Entender el reparto:</strong> <a href="https://analisis.pruebapublica.com/posts/como-se-reparten-los-escanos-ley-dhondt/?utm_source=elecciones29n&utm_medium=footer&utm_campaign=dhondt">Cómo se reparten los 350 escaños</a> · <a href="https://analisis.pruebapublica.com/posts/por-que-votamos-con-dhondt/?utm_source=elecciones29n&utm_medium=footer&utm_campaign=dhondt">Por qué votamos con D'Hondt</a></p>
     <div class="footer-actions">
       <a class="support repo" href="https://github.com/mcasrom/elecciones29n-osint" target="_blank" rel="noopener noreferrer">GitHub · AGPL-3.0</a>
       <a class="support kofi" href="https://ko-fi.com/m_castillo" target="_blank" rel="noopener noreferrer">☕ Apoyar en Ko-fi</a>
@@ -240,11 +268,11 @@ document.addEventListener('DOMContentLoaded', function(){
 })();
 </script>
 
-<div class="swupdate" id="swupdate" data-build="202611231549" hidden>
+<div class="swupdate" id="swupdate" data-build="202612020715" hidden>
   <span><strong>Nueva versión disponible.</strong> Recarga para ver los últimos datos.</span>
   <button id="swupdate-btn" type="button">Recargar</button>
   <button id="swupdate-close" type="button" aria-label="Cerrar aviso"
-    onclick="var b=document.getElementById('swupdate');if(b){b.hidden=true;}try{sessionStorage.setItem('e29n_sw_hidden','202611231549');}catch(e){}">×</button>
+    onclick="var b=document.getElementById('swupdate');if(b){b.hidden=true;}try{sessionStorage.setItem('e29n_sw_hidden','202612020715');}catch(e){}">×</button>
 </div>
 <script>
 if ('serviceWorker' in navigator) {

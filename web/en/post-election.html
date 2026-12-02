@@ -10,12 +10,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Post-election calibration · Spain 29N</title>
-<meta name="description" content="Pre-election average versus the official count: party error, MAE, bias and seats. Activated after the 29N count.">
+<title>Post-election calibration (provisional) · Spain 29N</title>
+<meta name="description" content="Pre-election average versus the provisional 99.99% count (intermediary; not official): party error, MAE, bias and seats.">
 <link rel="canonical" href="https://elecciones29n.pruebapublica.com/en/post-election.html">
 <link rel="alternate" hreflang="es" href="https://elecciones29n.pruebapublica.com/postelectoral.html"><link rel="alternate" hreflang="en" href="https://elecciones29n.pruebapublica.com/en/post-election.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="stylesheet" href="/css/main.css?v=202611231549">
+<link rel="stylesheet" href="/css/main.css?v=202612020715">
 <script>(function(){try{var t=localStorage.getItem("e29n-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <script>
 document.addEventListener('DOMContentLoaded', function(){
@@ -51,22 +51,22 @@ document.addEventListener('DOMContentLoaded', function(){
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="elecciones29n-osint">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Post-election calibration · Spain 29N">
-<meta property="og:description" content="Pre-election average versus the official count: party error, MAE, bias and seats. Activated after the 29N count.">
+<meta property="og:title" content="Post-election calibration (provisional) · Spain 29N">
+<meta property="og:description" content="Pre-election average versus the provisional 99.99% count (intermediary; not official): party error, MAE, bias and seats.">
 <meta property="og:url" content="https://elecciones29n.pruebapublica.com/en/post-election.html">
 
 <meta property="og:image" content="https://elecciones29n.pruebapublica.com/og.png">
-<meta property="og:image:alt" content="Post-election calibration · Spain 29N">
+<meta property="og:image:alt" content="Post-election calibration (provisional) · Spain 29N">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Post-election calibration · Spain 29N">
-<meta name="twitter:description" content="Pre-election average versus the official count: party error, MAE, bias and seats. Activated after the 29N count.">
+<meta name="twitter:title" content="Post-election calibration (provisional) · Spain 29N">
+<meta name="twitter:description" content="Pre-election average versus the provisional 99.99% count (intermediary; not official): party error, MAE, bias and seats.">
 <meta name="twitter:image" content="https://elecciones29n.pruebapublica.com/og.png">
-<meta name="twitter:image:alt" content="Post-election calibration · Spain 29N">
+<meta name="twitter:image:alt" content="Post-election calibration (provisional) · Spain 29N">
 <link rel="alternate" type="application/json" href="/data/latest.json" title="Datos agregados (JSON)">
 <link rel="alternate" type="application/rss+xml" href="/cambios.xml" title="Cambios · nuevos sondeos">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Post-election calibration", "url": "https://elecciones29n.pruebapublica.com/en/post-election.html", "description": "Pre-election average versus official results, errors and seats.", "inLanguage": "es-ES"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Post-election calibration", "url": "https://elecciones29n.pruebapublica.com/en/post-election.html", "description": "Pre-election average versus the provisional 99.99% count (intermediary; not official), errors and seats.", "inLanguage": "es-ES"}</script>
 </head>
 <body>
 <header>
@@ -99,30 +99,59 @@ document.addEventListener('DOMContentLoaded', function(){
 </header>
 <main class="container">
   <h1 style="margin:18px 0 4px;font-size:32px;letter-spacing:-0.03em">Post-election calibration</h1>
-  <p class="muted">How the pre-election average compared with the official count. This is a retrospective error check, not a victory claim.</p>
-
-  
-  <div class="alert warn"><strong>Waiting for the 29N count.</strong> This page activates when official results and a frozen pre-election snapshot exist. No numbers are invented.</div>
-  <div class="card">
-    <div class="cardhead"><h2>What will be published</h2></div>
-    <ul class="muted">
-      <li>Pre-election average vs official vote share by party, in percentage points.</li>
-      <li>MAE and mean bias: did the average over- or underestimate?</li>
-      <li>Bloc error: PP+VOX and PSOE + Frente Amplio + Podemos, not a seat projection.</li>
-      <li>Error by polling house: last verifiable poll vs official, PP and PSOE only.</li>
-      <li>Snapshot date and number of polls; official source and update time.</li>
-    </ul>
-  </div>
-  <div class="card">
-    <div class="cardhead"><h2>Method</h2></div>
-    <ul class="muted">
-      <li>The <strong>data snapshot</strong> closes in the last build before 23:59 on 23 November and is then frozen; the blackout starts on the 24th. The <strong>metric definitions</strong> were frozen on 13 November.</li>
-      <li>Official results are imported with <code>scripts/import_resultados.py</code>; no source, no publication.</li>
-      <li>Vote error uses party votes and official valid votes. Simulated seats are not compared: the national simulation is not a real allocation.</li>
-    </ul>
+  <p class="muted">How the pre-election average compared with the provisional 99.99% count, not the official count. This is a retrospective error check, not a victory claim.</p>
+  <div class="notice" style="border-left:4px solid #e09a1a;background:#fff7e8;color:#5b4216;padding:14px 16px;border-radius:8px;margin:14px 0">
+    <strong>Provisional, not official.</strong> This page uses the 99.99% provisional count published by <a href="https://comparavoto.es/api/resultados/" target="_blank" rel="noopener">comparaVoto</a>, an intermediary that says it reads from the Spanish Interior Ministry. It is not the official act. Official results are published between 4 and 7 December; until then these figures may change, may differ from other captures of the same count, and must not be cited as the official count.
   </div>
 
-  
+
+
+  <div class="hero-kpis">
+    <div class="hk"><b>1.96 pp</b><span>mean absolute error</span></div>
+    <div class="hk"><b>-1.10 pp</b><span>bias (average − provisional)</span></div>
+    <div class="hk"><b>5</b><span>parties compared</span></div>
+    <div class="hk"><b>2026-11-09</b><span>snapshot · 13 polls</span></div>
+  </div>
+
+
+  <div class="card">
+    <div class="cardhead"><h2>Pre-election average vs provisional</h2><span class="hint">votes for parties · percentage points</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Party</th><th>Average</th><th>Provisional</th><th>Error</th></tr></thead>
+      <tbody><tr><td><strong>PP</strong></td><td class="num">31,40%</td><td class="num">34,23%</td><td class="num">-2.83 pp</td></tr><tr><td><strong>PSOE</strong></td><td class="num">26,43%</td><td class="num">30,39%</td><td class="num">-3.96 pp</td></tr><tr><td><strong>VOX</strong></td><td class="num">19,09%</td><td class="num">16,94%</td><td class="num">+2.15 pp</td></tr><tr><td><strong>ERC</strong></td><td class="num">2,50%</td><td class="num">3,16%</td><td class="num">-0.66 pp</td></tr><tr><td><strong>JUNTS</strong></td><td class="num">1,42%</td><td class="num">1,60%</td><td class="num">-0.18 pp</td></tr></tbody>
+    </table></div>
+    <p class="muted small">Error = average − provisional. Positive means overestimate; negative means underestimate.</p>
+  </div>
+
+
+
+
+  <div class="card">
+    <div class="cardhead"><h2>Error by bloc</h2><span class="hint">percentage points</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Bloc</th><th>Average</th><th>Provisional</th><th>Error</th></tr></thead>
+      <tbody><tr><td><strong>PP + VOX</strong></td><td class="num">50,49%</td><td class="num">51,18%</td><td class="num">-0.69 pp</td></tr></tbody>
+    </table></div>
+    <p class="muted small">PP+VOX and PSOE + Frente Amplio + Podemos, as fixed in the pre-registration. This is not a seat projection.</p>
+  </div>
+
+
+
+  <div class="card">
+    <div class="cardhead"><h2>Error by polling house</h2><span class="hint">last poll · PP and PSOE · points</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>House</th><th>Date</th><th>Party</th><th>Average</th><th>Provisional</th><th>Error</th></tr></thead>
+      <tbody><tr><td><strong>NC Report</strong></td><td>2026-11-09</td><td>PP</td><td class="num">32,60%</td><td class="num">34,23%</td><td class="num">-1.63 pp</td></tr><tr><td><strong>NC Report</strong></td><td>2026-11-09</td><td>PSOE</td><td class="num">25,60%</td><td class="num">30,39%</td><td class="num">-4.79 pp</td></tr><tr><td><strong>GAD3</strong></td><td>2026-11-09</td><td>PP</td><td class="num">31,90%</td><td class="num">34,23%</td><td class="num">-2.33 pp</td></tr><tr><td><strong>GAD3</strong></td><td>2026-11-09</td><td>PSOE</td><td class="num">25,90%</td><td class="num">30,39%</td><td class="num">-4.49 pp</td></tr><tr><td><strong>40dB</strong></td><td>2026-11-09</td><td>PP</td><td class="num">31,90%</td><td class="num">34,23%</td><td class="num">-2.33 pp</td></tr><tr><td><strong>40dB</strong></td><td>2026-11-09</td><td>PSOE</td><td class="num">29,90%</td><td class="num">30,39%</td><td class="num">-0.49 pp</td></tr><tr><td><strong>Sondaxe</strong></td><td>2026-11-08</td><td>PP</td><td class="num">29,70%</td><td class="num">34,23%</td><td class="num">-4.53 pp</td></tr><tr><td><strong>Sondaxe</strong></td><td>2026-11-08</td><td>PSOE</td><td class="num">27,30%</td><td class="num">30,39%</td><td class="num">-3.09 pp</td></tr><tr><td><strong>Sociométrica</strong></td><td>2026-11-08</td><td>PP</td><td class="num">32,00%</td><td class="num">34,23%</td><td class="num">-2.23 pp</td></tr><tr><td><strong>Sociométrica</strong></td><td>2026-11-08</td><td>PSOE</td><td class="num">27,70%</td><td class="num">30,39%</td><td class="num">-2.69 pp</td></tr><tr><td><strong>Sigma Dos</strong></td><td>2026-11-08</td><td>PP</td><td class="num">31,00%</td><td class="num">34,23%</td><td class="num">-3.23 pp</td></tr><tr><td><strong>Sigma Dos</strong></td><td>2026-11-08</td><td>PSOE</td><td class="num">25,20%</td><td class="num">30,39%</td><td class="num">-5.19 pp</td></tr><tr><td><strong>IMOP</strong></td><td>2026-11-08</td><td>PP</td><td class="num">29,80%</td><td class="num">34,23%</td><td class="num">-4.43 pp</td></tr><tr><td><strong>IMOP</strong></td><td>2026-11-08</td><td>PSOE</td><td class="num">25,90%</td><td class="num">30,39%</td><td class="num">-4.49 pp</td></tr><tr><td><strong>Celeste-Tel</strong></td><td>2026-11-06</td><td>PP</td><td class="num">31,40%</td><td class="num">34,23%</td><td class="num">-2.83 pp</td></tr><tr><td><strong>Celeste-Tel</strong></td><td>2026-11-06</td><td>PSOE</td><td class="num">25,70%</td><td class="num">30,39%</td><td class="num">-4.69 pp</td></tr><tr><td><strong>Target Point</strong></td><td>2026-11-02</td><td>PP</td><td class="num">31,80%</td><td class="num">34,23%</td><td class="num">-2.43 pp</td></tr><tr><td><strong>Target Point</strong></td><td>2026-11-02</td><td>PSOE</td><td class="num">25,50%</td><td class="num">30,39%</td><td class="num">-4.89 pp</td></tr><tr><td><strong>Ateneo del Dato</strong></td><td>2026-10-25</td><td>PP</td><td class="num">31,10%</td><td class="num">34,23%</td><td class="num">-3.13 pp</td></tr><tr><td><strong>Ateneo del Dato</strong></td><td>2026-10-25</td><td>PSOE</td><td class="num">27,60%</td><td class="num">30,39%</td><td class="num">-2.79 pp</td></tr><tr><td><strong>IMOP Insights</strong></td><td>2026-10-23</td><td>PP</td><td class="num">28,50%</td><td class="num">34,23%</td><td class="num">-5.73 pp</td></tr><tr><td><strong>IMOP Insights</strong></td><td>2026-10-23</td><td>PSOE</td><td class="num">27,10%</td><td class="num">30,39%</td><td class="num">-3.29 pp</td></tr><tr><td><strong>CIS</strong></td><td>2026-10-14</td><td>PP</td><td class="num">22,20%</td><td class="num">34,23%</td><td class="num">-12.03 pp</td></tr><tr><td><strong>CIS</strong></td><td>2026-10-14</td><td>PSOE</td><td class="num">34,00%</td><td class="num">30,39%</td><td class="num">+3.61 pp</td></tr><tr><td><strong>GESOP</strong></td><td>2026-10-12</td><td>PP</td><td class="num">28,70%</td><td class="num">34,23%</td><td class="num">-5.53 pp</td></tr><tr><td><strong>GESOP</strong></td><td>2026-10-12</td><td>PSOE</td><td class="num">26,10%</td><td class="num">30,39%</td><td class="num">-4.29 pp</td></tr><tr><td><strong>Invymark</strong></td><td>2026-10-09</td><td>PP</td><td class="num">32,80%</td><td class="num">34,23%</td><td class="num">-1.43 pp</td></tr><tr><td><strong>Invymark</strong></td><td>2026-10-09</td><td>PSOE</td><td class="num">28,00%</td><td class="num">30,39%</td><td class="num">-2.39 pp</td></tr><tr><td><strong>DYM</strong></td><td>2026-10-09</td><td>PP</td><td class="num">34,00%</td><td class="num">34,23%</td><td class="num">-0.23 pp</td></tr><tr><td><strong>DYM</strong></td><td>2026-10-09</td><td>PSOE</td><td class="num">28,20%</td><td class="num">30,39%</td><td class="num">-2.19 pp</td></tr></tbody>
+    </table></div>
+    <p class="muted small">Houses without a verifiable pre-election record are not compared. House MAE: 3.58 pp.</p>
+  </div>
+
+
+  <div class="card">
+    <div class="cardhead"><h2>Source and method</h2></div>
+    <p class="muted small">Provisional count (intermediary; not official): <a href="https://comparavoto.es/api/resultados/" target="_blank" rel="noopener">comparaVoto</a> · updated: 2026-11-30T03:12:00+01:00. Snapshot: 2026-11-09 10:15 CET (13 polls).</p>
+  </div>
+
 
   <div class="cta">
     <a class="btn" href="/postelectoral.html">Full page (ES)</a>
@@ -134,7 +163,7 @@ document.addEventListener('DOMContentLoaded', function(){
   <div class="container">
     <p>elecciones29n-osint · aggregated average of published polls for Spain's 29 November 2026 general election. Not a forecast.</p>
     <p><a href="/en.html">Summary</a> · <a href="/en/method.html">Method</a> · <a href="/en/hemicycle.html">Hemicycle</a> · <a href="/en/robustness.html">Robustness</a> · <a href="/en/competitive.html">Competitive</a> · <a href="/en/majorities.html">Majorities</a> · <a href="/en/limits.html">Limits</a> · <a href="/en/data.html">Data</a> · <a href="/en/post-election.html">Post-election</a> · <a href="/embed/medias.html">Embed</a></p>
-    <p><a href="/">Español</a> · <a href="https://github.com/mcasrom/elecciones29n-osint" target="_blank" rel="noopener noreferrer">GitHub · AGPL-3.0</a> · <a href="mailto:info.elecciones29n@pruebapublica.com">info.elecciones29n@pruebapublica.com</a> · v0.12.0 · 2026-11-23</p>
+    <p><a href="/">Español</a> · <a href="https://github.com/mcasrom/elecciones29n-osint" target="_blank" rel="noopener noreferrer">GitHub · AGPL-3.0</a> · <a href="mailto:info.elecciones29n@pruebapublica.com">info.elecciones29n@pruebapublica.com</a> · v0.12.0 · 2026-12-02</p>
   </div>
 </footer>
 </body>
