@@ -1314,6 +1314,7 @@ def build_calibration(resultados: dict, snapshot: dict) -> dict:
 
     return {
         "status": "ready" if (rows or house_rows) else "pending",
+        "provisional": ((resultados.get("meta") or {}).get("tipo") or "provisional") != "oficial",
         "rows": rows,
         "mae": mae,
         "bias": bias,

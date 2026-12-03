@@ -162,7 +162,7 @@ def main() -> int:
     idx = open("web/index.html", encoding="utf-8", errors="ignore").read() if os.path.exists("web/index.html") else ""
     for label in ("media móvil de 14 días", "Otros", "pasa el cursor"):
         check(f"ui.index.{label}", label in idx, label)
-    check("ui.index.health-label", any(x in idx for x in ("Datos suficientes", "Datos frágiles", "Datos insuficientes")))
+    check("ui.index.health-label", any(x in idx for x in ("Datos suficientes", "Datos frágiles", "Datos insuficientes", "Ciclo cerrado")))
 
     # ---------------- Censo ----------------
     cen = load("data/censo_2026.json", {})

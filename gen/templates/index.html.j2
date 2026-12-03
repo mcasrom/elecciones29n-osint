@@ -52,6 +52,9 @@
       {% if in_blackout %}
       <div class="alert warn" role="status"><strong>Veda electoral (24–28 nov).</strong> Los sondeos están congelados: no se publican ni actualizan encuestas hasta el 29-N. La web sigue operativa y conserva el archivo anterior.{% if last_poll_date %} Último sondeo: {{ last_poll_date[8:10] }}/{{ last_poll_date[5:7] }}.{% endif %}</div>
       {% endif %}
+      {% if days_to_election == 0 %}
+      <div class="alert warn" role="status"><strong>Ciclo electoral cerrado.</strong> La media queda congelada. Estamos pendientes del escrutinio oficial (4–7 dic) y de los microdatos postelectorales; no se publican conclusiones por edad, sexo o trasvase de voto hasta tenerlos.</div>
+      {% endif %}
 
       <div class="viewswitch" role="group" aria-label="Vista de la página">
         <button type="button" class="viewbtn" data-view="rapida" aria-pressed="false">Vista rápida</button>
@@ -132,11 +135,11 @@
     <p class="muted small">Media de <strong>{{ n_polls }}</strong> sondeos · ventana {{ window_span or "14 días" }} · actualizado {{ updated_at }}{% if last_poll_date %} · último sondeo individual {{ last_poll_date }}{% endif %}.</p>
 
     {% if health %}
-    {% set hlabel = {'ok':'Datos suficientes','warn':'Datos frágiles','bad':'Datos insuficientes'}[health.status] %}
+    {% set hlabel = 'Ciclo cerrado' if days_to_election == 0 else {'ok':'Datos suficientes','warn':'Datos frágiles','bad':'Datos insuficientes'}[health.status] %}
     <div class="card">
       <div class="cardhead"><h2>Robustez del dato</h2><span class="hint"><a href="/robustez.html">Ficha completa →</a></span></div>
       <div class="health">
-        <span class="chip {{ health.status }}">{{ hlabel }}</span>
+        <span class="chip {{ 'ok' if days_to_election == 0 else health.status }}">{{ hlabel }}</span>
         <div class="healthitems">
           <span><b>{{ health.n_polls }}</b>sondeos</span>
           <span><b>{{ health.n_pollsters }}</b>encuestadoras</span>
@@ -257,9 +260,9 @@
     <div class="card" id="salud"><span id="robustez"></span>
       <div class="cardhead"><h2><a href="/robustez.html">Robustez del dato</a></h2><span class="hint">qué sostiene la media · <a href="/robustez.html">ficha completa →</a></span></div>
       {% if health %}
-      {% set hlabel = {'ok':'Datos suficientes','warn':'Datos frágiles','bad':'Datos insuficientes'}[health.status] %}
+      {% set hlabel = 'Ciclo cerrado' if days_to_election == 0 else {'ok':'Datos suficientes','warn':'Datos frágiles','bad':'Datos insuficientes'}[health.status] %}
       <div class="health">
-        <span class="chip {{ health.status }}">{{ hlabel }}</span>
+        <span class="chip {{ 'ok' if days_to_election == 0 else health.status }}">{{ hlabel }}</span>
         <div class="healthitems">
           <span><b>{{ health.n_polls }}</b>sondeos</span>
           <span><b>{{ health.n_pollsters }}</b>encuestadoras</span>
@@ -269,7 +272,7 @@
           <span><b>{% if health.dispersion_iqr is not none %}{{ "%.1f"|format(health.dispersion_iqr) }}{% else %}—{% endif %}</b>pp de dispersión (IQR)</span>
         </div>
       </div>
-      {% if health.reasons %}
+      {% if days_to_election != 0 and health.reasons %}
       <p class="muted small" style="margin-top:10px">Aviso: {{ health.reasons|join(' · ') }}. La media se publica igualmente, pero con menos estabilidad.</p>
       {% endif %}
       <p class="muted small" style="margin-top:10px">Qué mide esto: <a href="/metodologia.html#robustez">robustez del dato</a>. No es una nota de calidad, ni un pronóstico, ni una probabilidad.</p>

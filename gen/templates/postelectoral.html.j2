@@ -1,5 +1,5 @@
-{% set page_title = "Calibración post-electoral · 29N" %}
-{% set page_desc = "Comparación entre la última media pre-electoral y el escrutinio oficial: error por partido, sesgo y escaños. Se activa tras el 29N." %}
+{% set page_title = "Calibración post-electoral provisional · 29N" %}
+{% set page_desc = "Comparación entre la última media pre-electoral y el recuento provisional 99,99 % (intermediario; no oficial): error por partido, sesgo y escaños." %}
 {% set canonical = site_url ~ "/postelectoral.html" %}
 {% set page_alt_en = site_url ~ "/en/post-election.html" %}
 {% set jsonld = webpages['postelectoral.html'] %}
@@ -12,7 +12,9 @@
 {% include "_nav.html.j2" %}
 <main class="container">
   <h1 style="margin:18px 0 4px;font-size:30px;letter-spacing:-0.02em">Calibración post-electoral</h1>
-  <p class="muted" style="margin:0 0 12px">Qué tal se comportó la media frente al escrutinio oficial. Es una evaluación retrospectiva, no una excusa ni una predicción: mide error, no acierto de titular.</p>
+  <p class="muted" style="margin:0 0 12px">Qué tal se comportó la media frente al recuento provisional 99,99 %, no frente al escrutinio oficial. Es una evaluación retrospectiva, no una excusa ni una predicción: mide error, no acierto de titular.</p>
+  <div class="alert warn"><strong>Provisional, no oficial.</strong> Esta página usa el recuento provisional del 99,99 % publicado por comparaVoto, un intermediario que declara leer del Ministerio del Interior. No es el acta oficial. Los resultados oficiales se publican entre el 4 y el 7 de diciembre; hasta entonces estas cifras pueden cambiar y no deben citarse como escrutinio oficial.</div>
+
 
   {% if calibration.status == 'pending' %}
   <div class="alert warn"><strong>Pendiente del escrutinio del 29N.</strong> Esta página se activará cuando existan resultados oficiales importados y una foto pre-electoral congelada. No se inventan cifras.</div>
@@ -23,7 +25,7 @@
       <li><strong>Media pre-electoral vs resultado oficial</strong> por partido, con error en puntos porcentuales.</li>
       <li><strong>MAE y sesgo medio</strong>: error absoluto medio y signo del error (si la media sobrestimó o subestimó).</li>
       <li><strong>Error por bloque</strong>: PP+VOX y PSOE + Frente Amplio + Podemos, sin convertirlo en escaños.</li>
-      <li><strong>Error por casa</strong>: última pieza de cada casa frente al oficial, solo PP y PSOE cuando están publicados.</li>
+      <li><strong>Error por casa</strong>: última pieza de cada casa frente al provisional, solo PP y PSOE cuando están publicados.</li>
       <li><strong>Foto congelada</strong>: fecha y número de sondeos de la última media antes del blackout.</li>
       <li><strong>Fuente</strong> oficial y fecha de actualización del escrutinio.</li>
     </ul>
@@ -42,19 +44,19 @@
   {% else %}
   <div class="kpis">
     <div class="kpi"><span class="kpi-name">MAE</span><b>{{ "%.2f"|format(calibration.mae) if calibration.mae is not none else "—" }} pp</b><span class="kpi-range">error absoluto medio</span></div>
-    <div class="kpi"><span class="kpi-name">Sesgo</span><b>{% if calibration.bias is not none %}{{ "%+.2f"|format(calibration.bias) }}{% else %}—{% endif %} pp</b><span class="kpi-range">media − oficial</span></div>
+    <div class="kpi"><span class="kpi-name">Sesgo</span><b>{% if calibration.bias is not none %}{{ "%+.2f"|format(calibration.bias) }}{% else %}—{% endif %} pp</b><span class="kpi-range">media − provisional</span></div>
     <div class="kpi"><span class="kpi-name">Partidos</span><b>{{ calibration.n }}</b><span class="kpi-range">comparados</span></div>
     <div class="kpi"><span class="kpi-name">Foto</span><b>{{ calibration.snapshot_updated[:10] if calibration.snapshot_updated else "—" }}</b><span class="kpi-range">{{ calibration.snapshot_n_polls or "—" }} sondeos</span></div>
   </div>
 
   {% if calibration.rows %}
   <div class="card">
-    <div class="cardhead"><h2>Media pre-electoral vs oficial</h2><span class="hint">votos a partidos · puntos porcentuales</span></div>
+    <div class="cardhead"><h2>Media pre-electoral vs provisional</h2><span class="hint">votos a partidos · puntos porcentuales</span></div>
     <div class="tablewrap"><table>
-      <thead><tr><th>Partido</th><th>Media</th><th>Oficial</th><th>Error</th></tr></thead>
+      <thead><tr><th>Partido</th><th>Media</th><th>Provisional</th><th>Error</th></tr></thead>
       <tbody>{% for r in calibration.rows %}<tr><td><strong>{{ r.party }}</strong></td><td class="num">{{ fmt_pct(r.poll) }}%</td><td class="num">{{ fmt_pct(r.official) }}%</td><td class="num">{{ "%+.2f"|format(r.error) }} pp</td></tr>{% endfor %}</tbody>
     </table></div>
-    <p class="muted small">Error = media − oficial. Positivo: la media sobrestimó. Negativo: subestimó. MAE: {{ "%.2f"|format(calibration.mae) }} pp; sesgo: {{ "%+.2f"|format(calibration.bias) }} pp.</p>
+    <p class="muted small">Error = media − provisional. Positivo: la media sobrestimó. Negativo: subestimó. MAE: {{ "%.2f"|format(calibration.mae) }} pp; sesgo: {{ "%+.2f"|format(calibration.bias) }} pp.</p>
   </div>
   {% endif %}
 
@@ -63,7 +65,7 @@
   <div class="card">
     <div class="cardhead"><h2>Error por bloque</h2><span class="hint">puntos porcentuales</span></div>
     <div class="tablewrap"><table>
-      <thead><tr><th>Bloque</th><th>Media</th><th>Oficial</th><th>Error</th></tr></thead>
+      <thead><tr><th>Bloque</th><th>Media</th><th>Provisional</th><th>Error</th></tr></thead>
       <tbody>{% for r in calibration.block_rows %}<tr><td><strong>{{ r.bloc }}</strong></td><td class="num">{{ fmt_pct(r.poll) }}%</td><td class="num">{{ fmt_pct(r.official) }}%</td><td class="num">{{ "%+.2f"|format(r.error) }} pp</td></tr>{% endfor %}</tbody>
     </table></div>
     <p class="muted small">PP+VOX y PSOE + Frente Amplio + Podemos, tal como se fijó en el pre-registro. No es una proyección de escaños.</p>
@@ -74,7 +76,7 @@
   <div class="card">
     <div class="cardhead"><h2>Error por casa</h2><span class="hint">última pieza · PP y PSOE · puntos</span></div>
     <div class="tablewrap"><table>
-      <thead><tr><th>Casa</th><th>Fecha</th><th>Partido</th><th>Media</th><th>Oficial</th><th>Error</th></tr></thead>
+      <thead><tr><th>Casa</th><th>Fecha</th><th>Partido</th><th>Media</th><th>Provisional</th><th>Error</th></tr></thead>
       <tbody>{% for r in calibration.house_rows %}<tr><td><strong>{{ r.pollster }}</strong></td><td>{{ r.date }}</td><td>{{ r.party }}</td><td class="num">{{ fmt_pct(r.poll) }}%</td><td class="num">{{ fmt_pct(r.official) }}%</td><td class="num">{{ "%+.2f"|format(r.error) }} pp</td></tr>{% endfor %}</tbody>
     </table></div>
     <p class="muted small">No se comparan casas sin ficha pre-electoral verificable. MAE por casa: {{ "%.2f"|format(calibration.house_mae) if calibration.house_mae is not none else "—" }} pp.</p>
@@ -83,7 +85,7 @@
 
   <div class="card">
     <div class="cardhead"><h2>Fuente y método</h2></div>
-    <p class="muted small">Resultado oficial: {% if calibration.official_url %}<a href="{{ calibration.official_url }}" target="_blank" rel="noopener">fuente</a>{% else %}—{% endif %} · actualizado: {{ calibration.official_updated or "—" }}. Foto pre-electoral: {{ calibration.snapshot_updated or "—" }} ({{ calibration.snapshot_n_polls or "—" }} sondeos).</p>
+    <p class="muted small">Recuento provisional (intermediario; no oficial): {% if calibration.official_url %}<a href="{{ calibration.official_url }}" target="_blank" rel="noopener">fuente</a>{% else %}—{% endif %} · actualizado: {{ calibration.official_updated or "—" }}. Foto pre-electoral: {{ calibration.snapshot_updated or "—" }} ({{ calibration.snapshot_n_polls or "—" }} sondeos).</p>
     <p class="muted small">La media es la publicada antes del blackout, no una reconstrucción posterior. No se ajusta a posteriori para “acertar”. Denominador: {{ calibration.denominator_source }} ({{ calibration.votos_validos }} votos).</p>
   </div>
   {% endif %}

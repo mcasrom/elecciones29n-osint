@@ -1,5 +1,5 @@
 {% set page_title = "Post-election calibration · Spain 29N" %}
-{% set page_desc = "Pre-election average versus the official count: party error, MAE, bias and seats. Activated after the 29N count." %}
+{% set page_desc = "Pre-election average versus the provisional 99.99% count (intermediary; not official): party error, MAE, bias and seats." %}
 {% set canonical = site_url ~ "/en/post-election.html" %}
 {% set page_lang = "en" %}
 {% set page_alt_es = site_url ~ "/postelectoral.html" %}
@@ -14,14 +14,14 @@
 {% include "_en_nav.html.j2" %}
 <main class="container">
   <h1 style="margin:18px 0 4px;font-size:32px;letter-spacing:-0.03em">Post-election calibration</h1>
-  <p class="muted">How the pre-election average compared with the official count. This is a retrospective error check, not a victory claim.</p>
+  <p class="muted">How the pre-election average compared with the provisional 99.99% count, not the official count. This is a retrospective error check, not a victory claim.</p>
 
   {% if calibration.status == 'pending' %}
   <div class="alert warn"><strong>Waiting for the 29N count.</strong> This page activates when official results and a frozen pre-election snapshot exist. No numbers are invented.</div>
   <div class="card">
     <div class="cardhead"><h2>What will be published</h2></div>
     <ul class="muted">
-      <li>Pre-election average vs official vote share by party, in percentage points.</li>
+      <li>Pre-election average vs provisional vote share by party, in percentage points.</li>
       <li>MAE and mean bias: did the average over- or underestimate?</li>
       <li>Bloc error: PP+VOX and PSOE + Frente Amplio + Podemos, not a seat projection.</li>
       <li>Error by polling house: last verifiable poll vs official, PP and PSOE only.</li>
@@ -47,12 +47,12 @@
 
   {% if calibration.rows %}
   <div class="card">
-    <div class="cardhead"><h2>Pre-election average vs official</h2><span class="hint">votes for parties · percentage points</span></div>
+    <div class="cardhead"><h2>Pre-election average vs provisional</h2><span class="hint">votes for parties · percentage points</span></div>
     <div class="tablewrap"><table>
-      <thead><tr><th>Party</th><th>Average</th><th>Official</th><th>Error</th></tr></thead>
+      <thead><tr><th>Party</th><th>Average</th><th>Provisional</th><th>Error</th></tr></thead>
       <tbody>{% for r in calibration.rows %}<tr><td><strong>{{ r.party }}</strong></td><td class="num">{{ fmt_pct(r.poll) }}%</td><td class="num">{{ fmt_pct(r.official) }}%</td><td class="num">{{ "%+.2f"|format(r.error) }} pp</td></tr>{% endfor %}</tbody>
     </table></div>
-    <p class="muted small">Error = average − official. Positive means overestimate; negative means underestimate.</p>
+    <p class="muted small">Error = average − provisional. Positive means overestimate; negative means underestimate.</p>
   </div>
   {% endif %}
 
@@ -61,7 +61,7 @@
   <div class="card">
     <div class="cardhead"><h2>Error by bloc</h2><span class="hint">percentage points</span></div>
     <div class="tablewrap"><table>
-      <thead><tr><th>Bloc</th><th>Average</th><th>Official</th><th>Error</th></tr></thead>
+      <thead><tr><th>Bloc</th><th>Average</th><th>Provisional</th><th>Error</th></tr></thead>
       <tbody>{% for r in calibration.block_rows %}<tr><td><strong>{{ r.bloc }}</strong></td><td class="num">{{ fmt_pct(r.poll) }}%</td><td class="num">{{ fmt_pct(r.official) }}%</td><td class="num">{{ "%+.2f"|format(r.error) }} pp</td></tr>{% endfor %}</tbody>
     </table></div>
     <p class="muted small">PP+VOX and PSOE + Frente Amplio + Podemos, as fixed in the pre-registration. This is not a seat projection.</p>
@@ -72,7 +72,7 @@
   <div class="card">
     <div class="cardhead"><h2>Error by polling house</h2><span class="hint">last poll · PP and PSOE · points</span></div>
     <div class="tablewrap"><table>
-      <thead><tr><th>House</th><th>Date</th><th>Party</th><th>Average</th><th>Official</th><th>Error</th></tr></thead>
+      <thead><tr><th>House</th><th>Date</th><th>Party</th><th>Average</th><th>Provisional</th><th>Error</th></tr></thead>
       <tbody>{% for r in calibration.house_rows %}<tr><td><strong>{{ r.pollster }}</strong></td><td>{{ r.date }}</td><td>{{ r.party }}</td><td class="num">{{ fmt_pct(r.poll) }}%</td><td class="num">{{ fmt_pct(r.official) }}%</td><td class="num">{{ "%+.2f"|format(r.error) }} pp</td></tr>{% endfor %}</tbody>
     </table></div>
     <p class="muted small">Houses without a verifiable pre-election record are not compared. House MAE: {{ "%.2f"|format(calibration.house_mae) if calibration.house_mae is not none else "—" }} pp.</p>
@@ -81,7 +81,7 @@
 
   <div class="card">
     <div class="cardhead"><h2>Source and method</h2></div>
-    <p class="muted small">Official result: {% if calibration.official_url %}<a href="{{ calibration.official_url }}" target="_blank" rel="noopener">source</a>{% else %}—{% endif %} · updated: {{ calibration.official_updated or "—" }}. Snapshot: {{ calibration.snapshot_updated or "—" }} ({{ calibration.snapshot_n_polls or "—" }} polls).</p>
+    <p class="muted small">Provisional count (intermediary; not official): {% if calibration.official_url %}<a href="{{ calibration.official_url }}" target="_blank" rel="noopener">source</a>{% else %}—{% endif %} · updated: {{ calibration.official_updated or "—" }}. Snapshot: {{ calibration.snapshot_updated or "—" }} ({{ calibration.snapshot_n_polls or "—" }} polls).</p>
   </div>
   {% endif %}
 
