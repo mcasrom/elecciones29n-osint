@@ -95,6 +95,7 @@ PAGES = [
     ("noche-electoral.html", "noche-electoral.html", "2026-10-18", "weekly", "0.7"),
     ("factores.html", "factores.html", "2026-10-18", "monthly", "0.6"),
     ("comportamiento.html", "comportamiento.html", "2026-11-18", "monthly", "0.6"),
+    ("contexto-cis-3586.html", "contexto-cis-3586.html", "2026-12-07", "yearly", "0.5"),
     ("como-leer.html", "como-leer.html", "2026-10-22", "monthly", "0.8"),
     ("robustez.html", "robustez.html", "2026-10-22", "daily", "0.8"),
     ("privacidad.html", "privacidad.html", "2026-10-23", "yearly", "0.2"),
@@ -859,6 +860,8 @@ def write_llms() -> None:
 - {SITE_URL}/data/gobernabilidad.json
 - {SITE_URL}/mayorias.html
 - {SITE_URL}/postelectoral.html
+- {SITE_URL}/contexto-cis-3586.html
+- {SITE_URL}/data/cis-3586-2026.json
 - {SITE_URL}/embed/medias.html
 - {SITE_URL}/en.html
 - {SITE_URL}/en/method.html
@@ -1687,6 +1690,14 @@ def write_censo_data(censo: dict) -> None:
     dump("censo-cera.csv", ["codigo", "pais", "electores"], censo.get("cera_paises", []))
 
 
+def write_cis3586_data(data: dict) -> None:
+    if not data:
+        return
+    os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
+    with open(os.path.join(OUT, "data", "cis-3586-2026.json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
 def write_m4_data(m4: dict) -> None:
     if not m4:
         return
@@ -2180,6 +2191,15 @@ def build_factores_jsonld() -> str:
     )
 
 
+def build_cis3586_jsonld() -> str:
+    return _dataset(
+        "CIS 3586 · contexto preelectoral del 29N", "/contexto-cis-3586.html",
+        "Ficha del estudio CIS 3586: campo 30-oct a 11-nov-2026, 8.044 entrevistas, intención de voto nacional y límites. No es resultado oficial ni entra en la media congelada.",
+        [("/data/cis-3586-2026.json", "application/json")],
+        "2026", "Centro de Investigaciones Sociológicas (CIS)",
+    )
+
+
 def build_m4_jsonld() -> str:
     return _dataset(
         "CIS 3582 · Voto declarado en 2023 por grupos", "/comportamiento.html",
@@ -2658,6 +2678,11 @@ def main(out: str = "web") -> None:
         with open("data/cis_m4_2026.json", encoding="utf-8") as f:
             m4 = json.load(f)
 
+    cis3586 = {}
+    if os.path.exists("data/cis_3586_2026.json"):
+        with open("data/cis_3586_2026.json", encoding="utf-8") as f:
+            cis3586 = json.load(f)
+
     m5 = {}
     if os.path.exists("data/m5_results.json"):
         with open("data/m5_results.json", encoding="utf-8") as f:
@@ -2944,6 +2969,7 @@ def main(out: str = "web") -> None:
         "prov_part": prov_part,
         "m5": m5,
         "m4": m4,
+        "cis3586": cis3586,
         "part_jsonld": build_participacion_jsonld(),
         "territorio_jsonld": build_territorio_jsonld(),
         "circ_pages": circ_pages,
@@ -2991,6 +3017,7 @@ def main(out: str = "web") -> None:
             "escenarios.html": build_webpage_jsonld("Escenarios de escaños", "/escenarios.html", "Escenario provincial con swing uniforme desde 2023, D'Hondt y rangos p10-p90. No es un pronóstico ni una probabilidad electoral."),
             "mayorias.html": build_webpage_jsonld("Calculadora de mayorías", "/mayorias.html", "Suma aritmética de escaños simulados con umbral 176. No predice pactos ni investidura."),
             "postelectoral.html": build_webpage_jsonld("Calibración post-electoral", "/postelectoral.html", "Comparación entre la última media pre-electoral y el escrutinio oficial."),
+            "contexto-cis-3586.html": build_cis3586_jsonld(),
             "incrustar.html": build_webpage_jsonld("Incrustar los datos del 29N", "/incrustar.html", "Guía de uso de los embeds de media, robustez y hemiciclo, con atribución y límites."),
             "aviso.html": build_webpage_jsonld("Avisos del 29N", "/aviso.html", "Aviso por correo solo cuando cambie la media o el hemiciclo. Doble opt-in y baja en un clic."),
             "prensa.html": build_webpage_jsonld("Kit de prensa", "/prensa.html", "Titular canónico, cifras, método, cita y contacto para medios."),
@@ -3038,7 +3065,7 @@ def main(out: str = "web") -> None:
     }
 
     for tname in ["claves.html", "index.html", "radar.html", "graficos.html", "hemiciclo.html", "metodologia.html", "fuentes.html", "about.html", "caveat.html", "electorado.html", "lideres.html", "participacion.html", "territorio.html",
-             "circunscripciones.html", "mi-circunscripcion.html", "como-leer.html", "robustez.html", "glosario.html", "novedades.html", "apoyo.html", "sobre-mi.html", "privacidad.html", "noche-electoral.html", "factores.html", "comportamiento.html", "competitivas.html", "gobernabilidad.html", "escenarios.html", "mayorias.html", "postelectoral.html", "candidatos.html", "dirigentes.html", "incrustar.html", "aviso.html", "prensa.html", "en.html", "en/method.html", "en/hemicycle.html", "en/robustness.html", "en/limits.html", "en/data.html", "en/competitive.html", "en/majorities.html", "en/post-election.html"]:
+             "circunscripciones.html", "mi-circunscripcion.html", "como-leer.html", "robustez.html", "glosario.html", "novedades.html", "apoyo.html", "sobre-mi.html", "privacidad.html", "noche-electoral.html", "factores.html", "comportamiento.html", "contexto-cis-3586.html", "competitivas.html", "gobernabilidad.html", "escenarios.html", "mayorias.html", "postelectoral.html", "candidatos.html", "dirigentes.html", "incrustar.html", "aviso.html", "prensa.html", "en.html", "en/method.html", "en/hemicycle.html", "en/robustness.html", "en/limits.html", "en/data.html", "en/competitive.html", "en/majorities.html", "en/post-election.html"]:
         tpl = env.get_template(tname + ".j2")
         html = tpl.render(current=tname, **context)
         with open(os.path.join(OUT, tname), "w", encoding="utf-8") as f:
@@ -3076,6 +3103,7 @@ def main(out: str = "web") -> None:
     write_congreso_web(prov_part, congreso)
     write_m5_data(m5)
     write_m4_data(m4)
+    write_cis3586_data(cis3586)
     write_meteo_data(meteo)
     write_repro_data(version, build_ts, build_date, build_commit, latest)
     append_snapshot_rss()

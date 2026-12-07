@@ -5,7 +5,7 @@
 [![En vivo](https://img.shields.io/badge/en%20vivo-elecciones29n.pruebapublica.com-ff5a1f)](https://elecciones29n.pruebapublica.com/)
 [![Licencia](https://img.shields.io/badge/licencia-AGPL--3.0-3ddc97)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.12-8ec5ff)](https://www.python.org/)
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-0.12.0-ff5a1f)](CHANGELOG.md)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-0.12.1-ff5a1f)](CHANGELOG.md)
 
 ---
 
@@ -139,6 +139,8 @@ credenciales no están en el repositorio.
 - `/circunscripciones.html` — **52 fichas provinciales** con histórico oficial 2019/2023, escaño marginal y calculadora D'Hondt; **OG 1200×630 propio por provincia**; acceso desde la **nav principal y la portada**. Detalle técnico en [`README-circunscripciones.md`](README-circunscripciones.md).
 - `/factores.html` — Factores y participación: día/festivo, meteorología (M5) y **resultados v1**.
 - `/comportamiento.html` — **M4 v1**: voto declarado en 2023 por edad, sexo e ideología (CIS 3582, n=5.025), con n por celda y celdas n<30 suprimidas.
+- `/contexto-cis-3586.html` — **CIS 3586 · contexto preelectoral**: ficha separada del estudio, sin entrar en la media congelada ni en el postelectoral; PDF/Excel y límites.
+- `/contexto-cis-3586.html` — **CIS 3586 · contexto preelectoral**: ficha separada del estudio, sin entrar en la media congelada ni en el postelectoral; PDF/Excel y límites.
 - `/noche-electoral.html` — Qué se publica el 29N, cuándo y con qué fuente.
 - `/metodologia.html` y `/fuentes.html` — Método, fuentes, catálogo de datos y licencias.
 - `/privacidad.html` — Datos del aviso por correo, finalidad, conservación y derechos. Sin cookies.

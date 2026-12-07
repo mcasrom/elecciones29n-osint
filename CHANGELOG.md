@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.1 — 2026-12-07
+
+- **CIS 3586 · contexto preelectoral**: nueva ficha `/contexto-cis-3586.html` con campo (30-oct → 11-nov-2026), 8.044 entrevistas, ámbito nacional, CATI, error ±1,1 %, intención de voto C2R y enlaces al PDF/Excel del CIS.
+- **Separado de la media**: el estudio se publicó el 3-dic, después del 29N. No entra en la media congelada, no se usa para el postelectoral y no se convierte en escaños ni provincias.
+- **Datos**: `data/cis-3586-2026.json`, con `used_in_frozen_average: false`, `used_for_official_results: false` y nota de microdatos.
+- **Enlaces**: nav, portada, `/comportamiento.html`, `/fuentes.html`, sitemap y `llms.txt`.
+- **Tests**: 3 nuevos para metadatos, valores y fuente; validación del sitio actualizada.
+
 ## 0.12.0 — 2026-11-17
 
 - **Corrección de etiquetas**: `SUMAR` deja de mostrarse como candidatura de 2026.

@@ -27,9 +27,9 @@ REQUIRED = [
     "circunscripciones.html", "data/congreso-oficial.json", "circunscripcion/madrid.html",
     "apoyo.html", "sobre-mi.html", "privacidad.html", "noche-electoral.html", "competitivas.html", "mayorias.html", "postelectoral.html", "incrustar.html", "aviso.html", "prensa.html", "en.html", "embed/medias.html", "en/method.html", "en/hemicycle.html", "en/robustness.html", "en/limits.html", "en/data.html", "en/competitive.html", "en/majorities.html", "en/post-election.html", "embed/robustez.html", "embed/hemiciclo.html",
     "og-claves-29n.png", "manifest.webmanifest", "sw.js", "icons/icon-192.png", "icons/icon-512.png",
-    "factores.html", "comportamiento.html", "version.json", "favicon.ico",
+    "factores.html", "comportamiento.html", "contexto-cis-3586.html", "version.json", "favicon.ico",
     "data/participacion-provincial.json", "data/resultados-2023.csv", "data/status.json", "data/changelog.json", "data/v1/latest.json", "data/v1/robustez.json", "data/v1/status.json",
-    "data/m5-results.json", "data/cis-m4-2026.json", "data/cis-m4-2023.csv", "og/provincia-madrid.png",
+    "data/m5-results.json", "data/cis-m4-2026.json", "data/cis-3586-2026.json", "data/cis-m4-2023.csv", "og/provincia-madrid.png",
     "data/meteo-electoral.json", "data/meteo-electoral.csv", "data/meteo-electoral-provincias.csv",
 ]
 
@@ -389,6 +389,7 @@ def main() -> int:
         ("territorio.html", "Escaños por provincia"),
         ("factores.html", "M5 · Meteorología"),
         ("comportamiento.html", "CIS 3582"),
+        ("contexto-cis-3586.html", "CIS 3586"),
     ):
         pp = os.path.join(d, page)
         if os.path.exists(pp):
