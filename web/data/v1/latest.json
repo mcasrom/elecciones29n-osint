@@ -41,7 +41,8 @@
       "mean_sin_cis_45d": 31.36,
       "n_sin_cis_45d": 62,
       "n_houses": 17,
-      "iqr": 1.45
+      "iqr": 1.45,
+      "party_label": "PP"
     },
     {
       "party": "PSOE",
@@ -80,7 +81,8 @@
       "mean_sin_cis_45d": 27.9,
       "n_sin_cis_45d": 62,
       "n_houses": 17,
-      "iqr": 1.6
+      "iqr": 1.6,
+      "party_label": "PSOE"
     },
     {
       "party": "VOX",
@@ -119,7 +121,8 @@
       "mean_sin_cis_45d": 18.57,
       "n_sin_cis_45d": 62,
       "n_houses": 17,
-      "iqr": 1.6
+      "iqr": 1.6,
+      "party_label": "VOX"
     },
     {
       "party": "Otros",
@@ -158,7 +161,8 @@
       "mean_sin_cis_45d": 12.61,
       "n_sin_cis_45d": 62,
       "n_houses": 17,
-      "iqr": 1.6
+      "iqr": 1.6,
+      "party_label": "Otros"
     },
     {
       "party": "SUMAR",
@@ -197,7 +201,8 @@
       "mean_sin_cis_45d": 6.65,
       "n_sin_cis_45d": 62,
       "n_houses": 17,
-      "iqr": 1.4
+      "iqr": 1.4,
+      "party_label": "Frente Amplio"
     },
     {
       "party": "SAF",
@@ -231,7 +236,8 @@
       "mean_sin_cis_45d": 1.69,
       "n_sin_cis_45d": 29,
       "n_houses": 10,
-      "iqr": 0.62
+      "iqr": 0.62,
+      "party_label": "Se Acabó la Fiesta"
     },
     {
       "party": "PODEMOS",
@@ -268,7 +274,8 @@
       "mean_sin_cis_45d": 1.33,
       "n_sin_cis_45d": 56,
       "n_houses": 14,
-      "iqr": 0.88
+      "iqr": 0.88,
+      "party_label": "Podemos"
     }
   ],
   "table_sum": 100.42,
@@ -6479,5 +6486,368 @@
     }
   ],
   "tracking_registry_n": 7,
-  "tracking_no_ficha": 5
+  "tracking_no_ficha": 5,
+  "fa_aggregate_visible": true,
+  "fa_observations": [
+    {
+      "date": "2026-11-10",
+      "pollster": "DYM",
+      "value": 5.6,
+      "label_original": "Frente Amplio",
+      "label_status": "verificada",
+      "source_url": "https://www.ondacero.es/elecciones/generales/encuestas/",
+      "discrepancy": "no",
+      "note": ""
+    },
+    {
+      "date": "2026-11-15",
+      "pollster": "YouGov",
+      "value": 9.2,
+      "label_original": "Frente Amplio",
+      "label_status": "verificada",
+      "source_url": "https://www.ondacero.es/elecciones/generales/encuestas/",
+      "discrepancy": "no",
+      "note": ""
+    },
+    {
+      "date": "2026-11-15",
+      "pollster": "Sondaxe",
+      "value": 6.4,
+      "label_original": "Frente Amplio",
+      "label_status": "verificada",
+      "source_url": "https://www.ondacero.es/elecciones/generales/encuestas/",
+      "discrepancy": "no",
+      "note": ""
+    },
+    {
+      "date": "2026-11-15",
+      "pollster": "Sigma Dos",
+      "value": 7.2,
+      "label_original": "Frente Amplio",
+      "label_status": "verificada",
+      "source_url": "https://www.ondacero.es/elecciones/generales/encuestas/",
+      "discrepancy": "no",
+      "note": ""
+    },
+    {
+      "date": "2026-11-15",
+      "pollster": "40dB",
+      "value": 5.4,
+      "label_original": "Frente Amplio",
+      "label_status": "verificada",
+      "source_url": "https://www.ondacero.es/elecciones/generales/encuestas/",
+      "discrepancy": "no",
+      "note": ""
+    },
+    {
+      "date": "2026-11-15",
+      "pollster": "Sociométrica",
+      "value": 6.0,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-16",
+      "pollster": "Target Point",
+      "value": 7.3,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-16",
+      "pollster": "Sigma Dos",
+      "value": 6.7,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-16",
+      "pollster": "NC Report",
+      "value": 7.6,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-16",
+      "pollster": "Invymark",
+      "value": 6.4,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-16",
+      "pollster": "IMOP",
+      "value": 6.9,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-16",
+      "pollster": "40dB",
+      "value": 5.4,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-17",
+      "pollster": "Sondaxe",
+      "value": 7.7,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-18",
+      "pollster": "Sigma Dos",
+      "value": 6.9,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-19",
+      "pollster": "Sigma Dos",
+      "value": 7.1,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-19",
+      "pollster": "PF Global",
+      "value": 5.9,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-19",
+      "pollster": "40dB",
+      "value": 5.3,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-20",
+      "pollster": "Sondaxe",
+      "value": 6.9,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-20",
+      "pollster": "Sigma Dos",
+      "value": 7.1,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-20",
+      "pollster": "40dB",
+      "value": 5.6,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-21",
+      "pollster": "Sociométrica",
+      "value": 5.9,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-21",
+      "pollster": "Sondaxe",
+      "value": 6.8,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-21",
+      "pollster": "Sigma Dos",
+      "value": 7.1,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-21",
+      "pollster": "40dB",
+      "value": 5.3,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-22",
+      "pollster": "GAD3",
+      "value": 5.8,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-22",
+      "pollster": "Sondaxe",
+      "value": 8.1,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-22",
+      "pollster": "Sociométrica",
+      "value": 5.9,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-22",
+      "pollster": "Sigma Dos",
+      "value": 7.2,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-22",
+      "pollster": "Ipsos",
+      "value": 5.8,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-22",
+      "pollster": "DYM",
+      "value": 6.9,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-23",
+      "pollster": "Target Point",
+      "value": 7.3,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-23",
+      "pollster": "Sondaxe",
+      "value": 7.4,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-23",
+      "pollster": "NC Report",
+      "value": 7.3,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-23",
+      "pollster": "IMOP",
+      "value": 7.4,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-23",
+      "pollster": "GESOP",
+      "value": 6.7,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    },
+    {
+      "date": "2026-11-23",
+      "pollster": "40dB",
+      "value": 5.7,
+      "label_original": "Frente Amplio",
+      "label_status": "pendiente",
+      "source_url": null,
+      "discrepancy": "",
+      "note": ""
+    }
+  ]
 }

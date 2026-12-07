@@ -1,17 +1,5 @@
 [
   {
-    "build": "202611050715",
-    "date": "2026-11-05",
-    "commit": "0976bf0",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "376ca7342121483a6124bf79708e27e1161570507c4a3d8f4ea57bf8180365ec"
-  },
-  {
     "build": "202611051640",
     "date": "2026-11-05",
     "commit": "9aabf59",
@@ -1198,5 +1186,17 @@
       "data/polls_history.csv": null
     },
     "snapshot_hash": "cad7af72bd4629f1c8762572106aff4b18a70b9cf0abf8a2c7c5405126fa903a"
+  },
+  {
+    "build": "202612071436",
+    "date": "2026-12-07",
+    "commit": "059f5c8",
+    "n_polls": 36,
+    "files": {
+      "data/latest.json": "0a0d43f74d592cdca6b8562bdbc81663806b2ce277e9c38bf0bf1a13f4251ccc",
+      "data/robustez.json": "6f6cb9399c12f76fb3963c6ed23b5a6f95d4b6f62ff3a2dbe32f66b60ec605c7",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "5dcd1e656711e35d466692ba8b6537f12e479e0db5c9e5c06db0a8c7f04aaaf7"
   }
 ]

@@ -1294,5 +1294,14 @@
     "polls_sha256": null,
     "prev_hash": "6b4c81c489fb27a864e184948f189ad08198914513b8978648c9fff463f38c3b",
     "hash": "cad7af72bd4629f1c8762572106aff4b18a70b9cf0abf8a2c7c5405126fa903a"
+  },
+  {
+    "date": "2026-12-07",
+    "build": "202612071436",
+    "latest_sha256": "0a0d43f74d592cdca6b8562bdbc81663806b2ce277e9c38bf0bf1a13f4251ccc",
+    "robustez_sha256": "6f6cb9399c12f76fb3963c6ed23b5a6f95d4b6f62ff3a2dbe32f66b60ec605c7",
+    "polls_sha256": null,
+    "prev_hash": "cad7af72bd4629f1c8762572106aff4b18a70b9cf0abf8a2c7c5405126fa903a",
+    "hash": "5dcd1e656711e35d466692ba8b6537f12e479e0db5c9e5c06db0a8c7f04aaaf7"
   }
 ]

@@ -1,0 +1,170 @@
+{
+  "study": "3586",
+  "title": "Encuesta sobre tendencias sociales (VI)",
+  "scope": "Nacional",
+  "universe": "Población española de ambos sexos de 18 años y más",
+  "fieldwork_start": "2026-10-30",
+  "fieldwork_end": "2026-11-11",
+  "published": "2026-12-03",
+  "sample_designed": 8000,
+  "sample": 8044,
+  "municipalities": 1671,
+  "provinces": 50,
+  "method": "CATI",
+  "margin_error": 1.1,
+  "source": "Centro de Investigaciones Sociológicas (CIS)",
+  "source_url": "https://www.cis.es/es/w/avance-de-resultados-del-estudio-3586-encuesta-sobre-tendencias-sociales-vi-",
+  "pdf_url": "https://www.cis.es/documents/d/guest/es3586mar_A-pdf",
+  "xlsx_url": "https://www.cis.es/documents/d/guest/3586-multi_A-xlsx",
+  "pdf_sha256": "3d851b859bfa55b42ef652ca893cd7ed744beb3c615abbae285a0661dcdc59a9",
+  "used_in_frozen_average": false,
+  "used_for_official_results": false,
+  "microdata_available_on_page": false,
+  "microdata_note": "El avance publica frecuencias y cruces en PDF/Excel. El microdato con PESO y PESOCCAA se solicita por la vía del CIS; no se descarga desde esta página.",
+  "question": "C2R. En las próximas elecciones generales del 29 de noviembre, ¿a qué partido votaría Ud? (respuesta espontánea, recodificada)",
+  "vote_intention": [
+    {
+      "label": "PSOE",
+      "pct": 26.1,
+      "type": "partido"
+    },
+    {
+      "label": "PP",
+      "pct": 15.6,
+      "type": "partido"
+    },
+    {
+      "label": "VOX",
+      "pct": 11.4,
+      "type": "partido"
+    },
+    {
+      "label": "Frente Amplio",
+      "pct": 4.1,
+      "type": "partido"
+    },
+    {
+      "label": "ERC",
+      "pct": 2.1,
+      "type": "partido"
+    },
+    {
+      "label": "Adelante Andalucía",
+      "pct": 1.6,
+      "type": "partido"
+    },
+    {
+      "label": "EH Bildu",
+      "pct": 1.3,
+      "type": "partido"
+    },
+    {
+      "label": "Se Acabó la Fiesta",
+      "pct": 1.3,
+      "type": "partido"
+    },
+    {
+      "label": "Compromís: Front Valencià",
+      "pct": 1.2,
+      "type": "partido"
+    },
+    {
+      "label": "Podemos",
+      "pct": 0.9,
+      "type": "partido"
+    },
+    {
+      "label": "BNG",
+      "pct": 0.8,
+      "type": "partido"
+    },
+    {
+      "label": "Junts",
+      "pct": 0.6,
+      "type": "partido"
+    },
+    {
+      "label": "PACMA",
+      "pct": 0.5,
+      "type": "partido"
+    },
+    {
+      "label": "EAJ-PNV",
+      "pct": 0.5,
+      "type": "partido"
+    },
+    {
+      "label": "Ara Més-Front Ampli",
+      "pct": 0.3,
+      "type": "partido"
+    },
+    {
+      "label": "Frente Obrero",
+      "pct": 0.3,
+      "type": "partido"
+    },
+    {
+      "label": "UPC (Unidad del Pueblo Canario)",
+      "pct": 0.3,
+      "type": "partido"
+    },
+    {
+      "label": "Coalición Canaria-Municipalistas",
+      "pct": 0.2,
+      "type": "partido"
+    },
+    {
+      "label": "UPN-PP",
+      "pct": 0.2,
+      "type": "partido"
+    },
+    {
+      "label": "Democracia 21",
+      "pct": 0.1,
+      "type": "partido"
+    },
+    {
+      "label": "Alhora",
+      "pct": 0.1,
+      "type": "partido"
+    },
+    {
+      "label": "Otro partido",
+      "pct": 2.5,
+      "type": "otros"
+    },
+    {
+      "label": "En blanco",
+      "pct": 2.9,
+      "type": "blanco"
+    },
+    {
+      "label": "Voto nulo",
+      "pct": 1.4,
+      "type": "nulo"
+    },
+    {
+      "label": "No votaría",
+      "pct": 3.8,
+      "type": "no_voto"
+    },
+    {
+      "label": "No sabe todavía",
+      "pct": 15.7,
+      "type": "ns_nc"
+    },
+    {
+      "label": "No contesta",
+      "pct": 4.2,
+      "type": "ns_nc"
+    }
+  ],
+  "caveats": [
+    "No es un resultado oficial.",
+    "Se publicó el 3-dic-2026, después del 29N.",
+    "El campo es anterior a la elección, pero no formó parte de la media congelada.",
+    "Es nacional; no estima provincias ni escaños.",
+    "No se usa para cerrar el postelectoral.",
+    "El avance no es microdata."
+  ]
+}

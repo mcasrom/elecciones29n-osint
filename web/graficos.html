@@ -1,0 +1,452 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gráficos del 29N · participación, eficiencia y robustez</title>
+<meta name="description" content="Tres gráficos para leer el 29N con datos: participación por corte, eficiencia del voto y robustez de la media. Sin pronóstico ni microdatos inventados.">
+<link rel="canonical" href="https://elecciones29n.pruebapublica.com/graficos.html">
+
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="stylesheet" href="/css/main.css?v=202612071436">
+<script>(function(){try{var t=localStorage.getItem("e29n-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  function sync(){
+    var light = document.documentElement.dataset.theme === 'light';
+    document.querySelectorAll('[data-theme-toggle]').forEach(function(b){
+      var i=b.querySelector('.ticon'), l=b.querySelector('.tlabel');
+      if(i) i.textContent = light ? '☾' : '☀';
+      if(l) l.textContent = light ? 'Oscuro' : 'Claro';
+      b.setAttribute('title', light ? 'Cambiar a tema oscuro' : 'Cambiar a tema claro');
+    });
+  }
+  sync();
+  document.querySelectorAll('[data-theme-toggle]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var root = document.documentElement;
+      var next = root.dataset.theme === 'light' ? 'dark' : 'light';
+      root.dataset.theme = next;
+      try { localStorage.setItem('e29n-theme', next); } catch(e) {}
+      sync();
+    });
+  });
+});
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0b0c1c">
+<meta name="generator" content="elecciones29n-osint v0.12.1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="elecciones29n-osint">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Gráficos del 29N · participación, eficiencia y robustez">
+<meta property="og:description" content="Tres gráficos para leer el 29N con datos: participación por corte, eficiencia del voto y robustez de la media. Sin pronóstico ni microdatos inventados.">
+<meta property="og:url" content="https://elecciones29n.pruebapublica.com/graficos.html">
+
+<meta property="og:image" content="https://elecciones29n.pruebapublica.com/og-graficos.png">
+<meta property="og:image:alt" content="Gráficos del 29N · participación, eficiencia y robustez">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gráficos del 29N · participación, eficiencia y robustez">
+<meta name="twitter:description" content="Tres gráficos para leer el 29N con datos: participación por corte, eficiencia del voto y robustez de la media. Sin pronóstico ni microdatos inventados.">
+<meta name="twitter:image" content="https://elecciones29n.pruebapublica.com/og-graficos.png">
+<meta name="twitter:image:alt" content="Gráficos del 29N · participación, eficiencia y robustez">
+<link rel="alternate" type="application/json" href="/data/latest.json" title="Datos agregados (JSON)">
+<link rel="alternate" type="application/rss+xml" href="/cambios.xml" title="Cambios · nuevos sondeos">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Gráficos del 29N", "url": "https://elecciones29n.pruebapublica.com/graficos.html", "description": "Participación, eficiencia del voto y robustez de la media. Sin microdatos ni pronóstico.", "inLanguage": "es-ES"}</script>
+<style>
+.p1bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:12px}
+.p1bar b{min-width:105px;color:var(--muted);font-weight:600}
+.p1bar .track{flex:1;height:12px;background:var(--panel2);border-radius:99px;overflow:hidden}
+.p1bar .fill{display:block;height:12px;border-radius:99px;background:var(--accent)}
+.p1bar .fill.blue{background:var(--blue)}
+.p1bar span.val{min-width:92px;text-align:right;font-family:ui-monospace,monospace;color:var(--fg)}
+.p1note{color:var(--muted);font-size:12.5px}
+.p1chart svg{display:block;width:100%;height:auto;margin:6px 0 10px}
+.p1axis{font-size:12px;color:var(--muted);margin:0 0 2px}
+.p1legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 10px}.p1legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+th.num{text-align:right}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <span class="mark"></span>
+        <span class="brandname"><a href="/">elecciones29n-osint</a></span>
+        <span class="tag">Media agregada de sondeos · 29N 2026</span>
+      </div>
+      <div class="status">
+        <button class="helpopen" id="helpbtn" aria-expanded="false" aria-controls="helppanel">? Ayuda</button>
+        <button class="themebtn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"><span class="ticon">☀</span><span class="tlabel">Claro</span></button>
+      </div>
+    </div>
+
+    <nav class="mainnav" aria-label="Principal">
+      <div class="navrow navrow-primary">
+        <a class="navpill " href="/">Inicio</a>
+        <a class="navpill " href="/radar.html">Radar</a>
+        <a class="navpill " href="/claves.html">Claves</a>
+        <a class="navpill " href="/hemiciclo.html">Simulación</a>
+        <a class="navpill " href="/gobernabilidad.html">Gobernabilidad</a>
+        <a class="navpill " href="/escenarios.html">Escenarios</a>
+        <a class="navpill " href="/electorado.html">Electorado</a>
+        <a class="navpill " href="/lideres.html">Líderes</a>
+        <a class="navpill " href="/candidatos.html">Candidatos</a>
+        <a class="navpill " href="/dirigentes.html">Dirigentes</a>
+        <a class="navpill " href="/participacion.html">Participación</a>
+        <a class="navpill " href="/mi-circunscripcion.html">Mi circunscripción</a>
+        <a class="navpill " href="/territorio.html">Territorio</a>
+        <a class="navpill " href="/competitivas.html">Competitivas</a>
+        <a class="navpill " href="/circunscripciones.html">Circunscripciones</a>
+        <a class="navpill " href="/voto-provincial.html">Voto provincial</a>
+        <a class="navpill " href="/noche-electoral.html">Noche electoral</a>
+      </div>
+      <div class="navrow navrow-secondary">
+        <a class="" href="/metodologia.html">Metodología</a>
+        <a class="" href="/glosario.html">Glosario</a>
+        <a class="" href="/robustez.html">Robustez</a>
+        <a class="active" href="/graficos.html">Gráficos</a>
+        <a class="" href="/como-leer.html">Cómo leer</a>
+        <a class="" href="/fuentes.html">Fuentes y datos</a>
+        <a class="" href="/novedades.html">Novedades</a>
+        <a class="" href="/factores.html">Factores</a>
+        <a class="" href="/comportamiento.html">Sociología</a>
+        <a class="" href="/contexto-cis-3586.html">CIS 3586</a>
+        <a class="" href="/caveat.html">Qué no dice</a>
+        <a class="" href="/apoyo.html">Apoyo</a>
+        <a class="" href="/sobre-mi.html">Sobre mí</a>
+        <a class="" href="/about.html">Acerca del proyecto</a>
+        <a class="" href="/mayorias.html">Mayorías</a>
+        <a class="" href="/escenarios.html">Escenarios</a>
+        <a class="" href="/postelectoral.html">Post-electoral</a>
+        <a class="" href="/prensa.html">Prensa</a>
+        <a class="" href="/aviso.html">Avisos</a>
+        <a class="" href="/incrustar.html">Incrustar</a>
+        <a class="" href="/en.html">English</a>
+        <a class="" href="/privacidad.html">Privacidad</a>
+        <a class="navdata" href="/data/latest.json">Datos abiertos ↗</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <h1 style="margin:18px 0 4px;font-size:30px;letter-spacing:-0.02em">Gráficos del 29N</h1>
+  <p class="muted" style="margin:0 0 14px">Tres lecturas con los datos disponibles. <strong>No hay microdatos</strong>: no se cruzan edad, pensión o primer voto con partido. Los gráficos de territorio llegarán con resultados provinciales.</p>
+
+  <div class="card">
+    <div class="cardhead"><h2>1. Reloj de participación</h2><span class="hint">mismo corte · % sobre censo</span></div>
+    <div class="p1chart"><svg viewBox="0 0 760 300" role="img" aria-label="Participación 2023 frente a 2026 en 14:00, 18:00 y cierre"><rect width="100%" height="100%" fill="transparent"/><line x1="52" y1="252.0" x2="736" y2="252.0" stroke="#dfe5ef" stroke-width="1"/><text x="44" y="256.0" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">0%</text><line x1="52" y1="208.4" x2="736" y2="208.4" stroke="#dfe5ef" stroke-width="1"/><text x="44" y="212.4" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">20%</text><line x1="52" y1="164.8" x2="736" y2="164.8" stroke="#dfe5ef" stroke-width="1"/><text x="44" y="168.8" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">40%</text><line x1="52" y1="121.2" x2="736" y2="121.2" stroke="#dfe5ef" stroke-width="1"/><text x="44" y="125.2" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">60%</text><line x1="52" y1="77.6" x2="736" y2="77.6" stroke="#dfe5ef" stroke-width="1"/><text x="44" y="81.6" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">80%</text><line x1="52" y1="34.0" x2="736" y2="34.0" stroke="#dfe5ef" stroke-width="1"/><text x="44" y="38.0" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">100%</text><text x="52.0" y="282" text-anchor="middle" font-family="system-ui" font-size="11" fill="var(--muted)">14:00</text><text x="394.0" y="282" text-anchor="middle" font-family="system-ui" font-size="11" fill="var(--muted)">18:00</text><text x="736.0" y="282" text-anchor="middle" font-family="system-ui" font-size="11" fill="var(--muted)">cierre</text><path d="M52.0,163.8 L394.0,136.2 L736.0,106.8" fill="none" stroke="#8ec5ff" stroke-width="2.5" stroke-linejoin="round"/><path d="M52.0,152.3 L394.0,103.4 L736.0,78.6" fill="none" stroke="#be123c" stroke-width="3" stroke-linejoin="round"/><circle cx="52.0" cy="163.8" r="5" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023 · 14:00 · 40.48 %</title></circle><text x="52.0" y="153.8" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="700" fill="#8ec5ff">40.5%</text><circle cx="394.0" cy="136.2" r="5" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023 · 18:00 · 53.13 %</title></circle><text x="394.0" y="126.2" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="700" fill="#8ec5ff">53.1%</text><circle cx="736.0" cy="106.8" r="5" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023 · cierre · 66.59 %</title></circle><text x="736.0" y="96.8" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="700" fill="#8ec5ff">66.6%</text><circle cx="52.0" cy="152.3" r="5" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026 · 14:00 · 45.74 %</title></circle><text x="52.0" y="142.3" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="700" fill="#be123c">45.7%</text><circle cx="394.0" cy="103.4" r="5" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026 · 18:00 · 68.15 %</title></circle><text x="394.0" y="93.4" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="700" fill="#be123c">68.2%</text><circle cx="736.0" cy="78.6" r="5" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026 · cierre · 79.52 %</title></circle><text x="736.0" y="68.6" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="700" fill="#be123c">79.5%</text><text x="60.0" y="174.3" font-family="system-ui" font-size="10" fill="#166534">+5.26 pp</text><text x="402.0" y="125.4" font-family="system-ui" font-size="10" fill="#166534">+15.02 pp</text><text x="736" y="44" text-anchor="end" font-family="system-ui" font-size="10" fill="var(--muted)">cierre 2026: provisional</text></svg></div>
+    <div class="p1legend"><span><i style="background:#8ec5ff"></i>2023</span><span><i style="background:#be123c"></i>2026 provisional</span></div>
+    <p class="p1note">Tres puntos observados: 14:00, 18:00 y cierre. No se interpola una curva horaria. El cierre de 2026 es <strong>provisional (99,99 %)</strong>; los avances se comparan con el mismo corte de 2023.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Corte</th><th class="num">2023</th><th class="num">2026</th><th class="num">Diferencia</th></tr></thead>
+      <tbody>
+      
+      <tr><td>14:00</td><td class="num">40,48 %</td><td class="num">45,74 %</td><td class="num">+5,26 pp</td></tr>
+      
+      <tr><td>18:00</td><td class="num">53,13 %</td><td class="num">68,15 %</td><td class="num">+15,02 pp</td></tr>
+      
+      <tr><td>Cierre</td><td class="num">66,59 %</td><td class="num">79,52 %</td><td class="num">—</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>2. Eficiencia del voto</h2><span class="hint">votos por escaño · 2023 vs provisional 2026</span></div>
+    <div class="p1chart"><svg viewBox="0 0 760 306" role="img" aria-label="Votos por escaño en 2023 y 2026 provisional"><rect width="100%" height="100%" fill="transparent"/><text x="133" y="58" text-anchor="end" font-family="system-ui" font-size="12" font-weight="700" fill="var(--fg)">PP</text><line x1="371.3" y1="53" x2="409.8" y2="53" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/><circle cx="371.3" cy="53" r="6" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023: 59,568 votos/escaño</title></circle><circle cx="409.8" cy="53" r="6" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026: 69,724 votos/escaño</title></circle><text x="419.8" y="57" font-family="system-ui" font-size="10" fill="#be123c">69,724</text><text x="381.3" y="70" font-family="system-ui" font-size="10" fill="var(--muted)">59,568 (2023)</text><text x="133" y="116" text-anchor="end" font-family="system-ui" font-size="12" font-weight="700" fill="var(--fg)">PSOE</text><line x1="390.5" y1="111" x2="412.5" y2="111" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/><circle cx="390.5" cy="111" r="6" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023: 64,642 votos/escaño</title></circle><circle cx="412.5" cy="111" r="6" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026: 70,422 votos/escaño</title></circle><text x="422.5" y="115" font-family="system-ui" font-size="10" fill="#be123c">70,422</text><text x="400.5" y="128" font-family="system-ui" font-size="10" fill="var(--muted)">64,642 (2023)</text><text x="133" y="174" text-anchor="end" font-family="system-ui" font-size="12" font-weight="700" fill="var(--fg)">VOX</text><line x1="496.9" y1="169" x2="477.8" y2="169" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/><circle cx="496.9" cy="169" r="6" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023: 92,636 votos/escaño</title></circle><circle cx="477.8" cy="169" r="6" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026: 87,600 votos/escaño</title></circle><text x="487.8" y="173" font-family="system-ui" font-size="10" fill="#be123c">87,600</text><text x="506.9" y="186" font-family="system-ui" font-size="10" fill="var(--muted)">92,636 (2023)</text><text x="133" y="232" text-anchor="end" font-family="system-ui" font-size="12" font-weight="700" fill="var(--fg)">Frente Amplio</text><line x1="518.1" y1="227" x2="690.0" y2="227" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/><circle cx="518.1" cy="227" r="6" fill="#8ec5ff" stroke="#fff" stroke-width="2"><title>2023: 98,226 votos/escaño</title></circle><circle cx="690.0" cy="227" r="6" fill="#be123c" stroke="#fff" stroke-width="2"><title>2026: 143,477 votos/escaño</title></circle><text x="700.0" y="231" font-family="system-ui" font-size="10" fill="#be123c">143,477</text><text x="528.1" y="244" font-family="system-ui" font-size="10" fill="var(--muted)">98,226 (2023)</text><text x="145" y="294" font-family="system-ui" font-size="10" fill="var(--muted)">2023</text><text x="193" y="294" font-family="system-ui" font-size="10" fill="#667" >●</text><text x="223" y="294" font-family="system-ui" font-size="10" fill="#be123c">● 2026 provisional</text></svg></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Partido</th><th class="num">2023</th><th class="num">2026 provisional</th><th class="num">Diferencia</th></tr></thead>
+      <tbody>
+      
+      <tr><td><strong>PP</strong></td><td class="num">59.568</td><td class="num">69.724</td><td class="num">+10156</td></tr>
+      
+      <tr><td><strong>PSOE</strong></td><td class="num">64.642</td><td class="num">70.422</td><td class="num">+5780</td></tr>
+      
+      <tr><td><strong>VOX</strong></td><td class="num">92.636</td><td class="num">87.600</td><td class="num">-5036</td></tr>
+      
+      <tr><td><strong>Frente Amplio</strong></td><td class="num">98.226</td><td class="num">143.477</td><td class="num">+45251</td></tr>
+      
+      </tbody>
+    </table></div>
+    <p class="p1note">Votos por escaño = votos / escaños. No es una proyección. Un valor más alto significa que ese partido necesitó más votos por escaño en esa foto; no mide “calidad” ni intención.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>3. Robustez de la media</h2><span class="hint">base de los sondeos · descriptivo</span></div>
+    <div class="kpis">
+      <div class="kpi"><span class="kpi-name">Sondeos</span><b>30</b><span class="kpi-range">ventana</span></div>
+      <div class="kpi"><span class="kpi-name">Casas</span><b>17</b><span class="kpi-range">independientes</span></div>
+      <div class="kpi"><span class="kpi-name">Kish</span><b>5.37</b><span class="kpi-range">sondeos efectivos</span></div>
+      <div class="kpi"><span class="kpi-name">HHI fuente</span><b>0.341</b><span class="kpi-range">concentración</span></div>
+    </div>
+    <div class="p1bar"><b>Kish / sondeos</b><span class="track"><i class="fill" style="width:17.9%"></i></span><span class="val">5.37 / 30</span></div>
+    <div class="p1bar"><b>HHI fuente</b><span class="track"><i class="fill" style="width:34.1%"></i></span><span class="val">0.341</span></div>
+    <div class="p1bar"><b>HHI casas</b><span class="track"><i class="fill blue" style="width:20.8%"></i></span><span class="val">0.207</span></div>
+    <p class="p1note">Fuente principal: Onda Cero (40,00 %); casa principal: GAD3 (31,60 %). Kish y HHI son descriptivos; no son una nota de calidad ni un intervalo de confianza.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>4. Desviaciones de las casas · 29N</h2><span class="hint">estimación − resultado provisional</span></div>
+    <p class="p1axis">Desviación en puntos porcentuales · 0 = acierto</p>
+    <div class="p1chart"><svg viewBox="0 0 760 534" role="img" aria-label="Desviación de las casas frente al resultado provisional"><rect width="100%" height="100%" fill="transparent"/><line x1="172.0" y1="28" x2="172.0" y2="508" stroke="#dfe5ef" stroke-width="1"/><text x="172.0" y="524" text-anchor="middle" font-family="system-ui" font-size="10" fill="var(--muted)">-10</text><line x1="304.5" y1="28" x2="304.5" y2="508" stroke="#dfe5ef" stroke-width="1"/><text x="304.5" y="524" text-anchor="middle" font-family="system-ui" font-size="10" fill="var(--muted)">-5</text><line x1="437.0" y1="28" x2="437.0" y2="508" stroke="#dfe5ef" stroke-width="2"/><text x="437.0" y="524" text-anchor="middle" font-family="system-ui" font-size="10" fill="var(--muted)">+0</text><line x1="569.5" y1="28" x2="569.5" y2="508" stroke="#dfe5ef" stroke-width="1"/><text x="569.5" y="524" text-anchor="middle" font-family="system-ui" font-size="10" fill="var(--muted)">+5</text><line x1="702.0" y1="28" x2="702.0" y2="508" stroke="#dfe5ef" stroke-width="1"/><text x="702.0" y="524" text-anchor="middle" font-family="system-ui" font-size="10" fill="var(--muted)">+10</text><rect x="10" y="19" width="740" height="34" rx="7" fill="none" stroke="#94a3b8" stroke-width="1.5"/><text x="160" y="42" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">CIS 3587</text><line x1="229.5" y1="38" x2="583.5" y2="38" stroke="#475569" stroke-width="2"/><circle cx="229.5" cy="38" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>CIS 3587 · PP -7.83 pp</title></circle><circle cx="583.5" cy="38" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>CIS 3587 · PSOE +5.53 pp</title></circle><text x="220.5" y="29" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-7.8</text><text x="592.5" y="29" font-family="system-ui" font-size="9" fill="#be123c">+5.5</text><text x="160" y="84" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">Sociométrica</text><line x1="433.6" y1="80" x2="440.4" y2="80" stroke="#475569" stroke-width="2"/><circle cx="433.6" cy="80" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>Sociométrica · PP -0.13 pp</title></circle><circle cx="440.4" cy="80" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>Sociométrica · PSOE +0.13 pp</title></circle><text x="424.6" y="71" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-0.1</text><text x="449.4" y="71" font-family="system-ui" font-size="9" fill="#be123c">+0.1</text><text x="160" y="126" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">GESOP</text><line x1="446.8" y1="122" x2="440.4" y2="122" stroke="#475569" stroke-width="2"/><circle cx="446.8" cy="122" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>GESOP · PP +0.37 pp</title></circle><circle cx="440.4" cy="122" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>GESOP · PSOE +0.13 pp</title></circle><text x="437.8" y="113" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">+0.4</text><text x="449.4" y="113" font-family="system-ui" font-size="9" fill="#be123c">+0.1</text><text x="160" y="168" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">Sigma Dos</text><line x1="420.3" y1="164" x2="429.8" y2="164" stroke="#475569" stroke-width="2"/><circle cx="420.3" cy="164" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>Sigma Dos · PP -0.63 pp</title></circle><circle cx="429.8" cy="164" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>Sigma Dos · PSOE -0.27 pp</title></circle><text x="411.3" y="155" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-0.6</text><text x="438.8" y="155" font-family="system-ui" font-size="9" fill="#be123c">-0.3</text><text x="160" y="210" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">Target Point</text><line x1="409.7" y1="206" x2="435.1" y2="206" stroke="#475569" stroke-width="2"/><circle cx="409.7" cy="206" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>Target Point · PP -1.03 pp</title></circle><circle cx="435.1" cy="206" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>Target Point · PSOE -0.07 pp</title></circle><text x="400.7" y="197" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-1.0</text><text x="444.1" y="197" font-family="system-ui" font-size="9" fill="#be123c">-0.1</text><text x="160" y="252" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">DYM</text><line x1="449.5" y1="248" x2="413.9" y2="248" stroke="#475569" stroke-width="2"/><circle cx="449.5" cy="248" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>DYM · PP +0.47 pp</title></circle><circle cx="413.9" cy="248" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>DYM · PSOE -0.87 pp</title></circle><text x="440.5" y="239" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">+0.5</text><text x="422.9" y="239" font-family="system-ui" font-size="9" fill="#be123c">-0.9</text><text x="160" y="294" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">NC Report</text><line x1="430.9" y1="290" x2="392.7" y2="290" stroke="#475569" stroke-width="2"/><circle cx="430.9" cy="290" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>NC Report · PP -0.23 pp</title></circle><circle cx="392.7" cy="290" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>NC Report · PSOE -1.67 pp</title></circle><text x="421.9" y="281" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-0.2</text><text x="401.7" y="281" font-family="system-ui" font-size="9" fill="#be123c">-1.7</text><text x="160" y="336" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">GAD3</text><line x1="399.1" y1="332" x2="424.5" y2="332" stroke="#475569" stroke-width="2"/><circle cx="399.1" cy="332" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>GAD3 · PP -1.43 pp</title></circle><circle cx="424.5" cy="332" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>GAD3 · PSOE -0.47 pp</title></circle><text x="390.1" y="323" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-1.4</text><text x="433.5" y="323" font-family="system-ui" font-size="9" fill="#be123c">-0.5</text><text x="160" y="378" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">40dB</text><line x1="417.7" y1="374" x2="490.8" y2="374" stroke="#475569" stroke-width="2"/><circle cx="417.7" cy="374" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>40dB · PP -0.73 pp</title></circle><circle cx="490.8" cy="374" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>40dB · PSOE +2.03 pp</title></circle><text x="408.7" y="365" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-0.7</text><text x="499.8" y="365" font-family="system-ui" font-size="9" fill="#be123c">+2.0</text><text x="160" y="420" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">AtlasIntel</text><line x1="346.1" y1="416" x2="461.6" y2="416" stroke="#475569" stroke-width="2"/><circle cx="346.1" cy="416" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>AtlasIntel · PP -3.43 pp</title></circle><circle cx="461.6" cy="416" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>AtlasIntel · PSOE +0.93 pp</title></circle><text x="337.1" y="407" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-3.4</text><text x="470.6" y="407" font-family="system-ui" font-size="9" fill="#be123c">+0.9</text><line x1="12" y1="444" x2="748" y2="444" stroke="#64748b" stroke-dasharray="4 4"/><text x="160" y="462" text-anchor="end" font-family="system-ui" font-size="11" font-weight="700" fill="var(--fg)">Media privadas</text><line x1="407.9" y1="458" x2="430.4" y2="458" stroke="#475569" stroke-width="2"/><circle cx="407.9" cy="458" r="5.5" fill="#8ec5ff" stroke="#fff" stroke-width="1.5"><title>Media privadas · PP -1.10 pp</title></circle><circle cx="430.4" cy="458" r="5.5" fill="#be123c" stroke="#fff" stroke-width="1.5"><title>Media privadas · PSOE -0.25 pp</title></circle><text x="398.9" y="449" text-anchor="end" font-family="system-ui" font-size="9" fill="#8ec5ff">-1.1</text><text x="439.4" y="449" font-family="system-ui" font-size="9" fill="#be123c">-0.2</text></svg></div>
+    <div class="p1legend"><span><i style="background:#8ec5ff"></i>PP</span><span><i style="background:#be123c"></i>PSOE</span><span><i style="background:#64748b"></i>media de casas privadas</span><span><i style="background:transparent;border:1.5px solid #94a3b8"></i>CIS 3587 · recuadro</span></div>
+    <p class="p1note"><strong>CIS 3587:</strong> PP −7,83 pp · PSOE +5,53 pp · VOX −0,50 pp. La media simple de las casas privadas queda en PP −1,10 pp y PSOE −0,25 pp. El CIS no entra en la media principal. No es una nota de calidad ni un ranking.</p>
+    <details><summary>Ver datos y límites</summary>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Casa</th><th>Fecha</th><th class="num">PP</th><th class="num">PSOE</th></tr></thead>
+        <tbody>
+        
+        <tr><td><strong>CIS 3587</strong> <span class="chip">CIS</span></td><td>2026-11-23</td><td class="num">-7,83 pp</td><td class="num">+5,53 pp</td></tr>
+        
+        <tr><td><strong>Sociométrica</strong></td><td>2026-11-23</td><td class="num">-0,13 pp</td><td class="num">+0,13 pp</td></tr>
+        
+        <tr><td><strong>GESOP</strong></td><td>2026-11-23</td><td class="num">+0,37 pp</td><td class="num">+0,13 pp</td></tr>
+        
+        <tr><td><strong>Sigma Dos</strong></td><td>2026-11-23</td><td class="num">-0,63 pp</td><td class="num">-0,27 pp</td></tr>
+        
+        <tr><td><strong>Target Point</strong></td><td>2026-11-23</td><td class="num">-1,03 pp</td><td class="num">-0,07 pp</td></tr>
+        
+        <tr><td><strong>DYM</strong></td><td>2026-11-22</td><td class="num">+0,47 pp</td><td class="num">-0,87 pp</td></tr>
+        
+        <tr><td><strong>NC Report</strong></td><td>2026-11-23</td><td class="num">-0,23 pp</td><td class="num">-1,67 pp</td></tr>
+        
+        <tr><td><strong>GAD3</strong></td><td>2026-11-22</td><td class="num">-1,43 pp</td><td class="num">-0,47 pp</td></tr>
+        
+        <tr><td><strong>40dB</strong></td><td>2026-11-23</td><td class="num">-0,73 pp</td><td class="num">+2,03 pp</td></tr>
+        
+        <tr><td><strong>AtlasIntel</strong></td><td>2026-11-23</td><td class="num">-3,43 pp</td><td class="num">+0,93 pp</td></tr>
+        
+        <tr><td><strong>Media privadas</strong></td><td>—</td><td class="num">-1,10 pp</td><td class="num">-0,25 pp</td></tr>
+        </tbody>
+      </table></div>
+      <p class="p1note">Solo se incluyen casas con PP y PSOE en la última estimación disponible; las privadas no publican VOX en esa fuente. Fechas entre el 15 y el 23 de noviembre. La comparación es con el provisional del 99,99 %, no con el oficial.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Lo que falta</h2></div>
+    <ul class="muted small">
+      <li><strong>Mapa provincial y swing:</strong> falta el resultado provincial 2026 completo.</li>
+      <li><strong>Edad × partido, pensiones × voto, primer votante:</strong> requieren microdatos postelectorales; no se reconstruyen con marginales.</li>
+      <li><strong>Sankey y heatmap individual:</strong> no se publican sin microdatos y n suficiente.</li>
+    </ul>
+    <p class="muted small"><a href="/metodologia.html">Metodología</a> · <a href="/caveat.html">Qué no dice</a> · <a href="/data/p1_graficos.json">Datos P1 (JSON)</a></p>
+  </div>
+  <section class="subscribe" id="aviso" aria-labelledby="aviso-title">
+  <div class="subscribe-copy">
+    <p class="eyebrow">Aviso por correo</p>
+    <h2 id="aviso-title">Avísame cuando cambie la media o salga un sondeo nuevo</h2>
+    <p>Un correo cuando haya un cambio en los datos. Sin pronósticos, sin ruido y sin cookies. Baja en un clic.</p>
+  </div>
+  <form class="subform" data-29n-subscribe novalidate>
+    <label class="sr-only" for="sub-email">Tu correo electrónico</label>
+    <input id="sub-email" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="tu@correo.com">
+    <button type="submit">Recibir aviso</button>
+    <p class="submsg" role="status" aria-live="polite"></p>
+    <p class="sublegal">Doble confirmación · <a href="/aviso.html">Qué recibes</a> · <a href="/privacidad.html">Privacidad</a> · <a href="/cambios.xml">RSS de cambios</a></p>
+    <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+  </form>
+  <noscript><p class="sublegal">Para suscribirte necesitas JavaScript. También puedes seguir los cambios por <a href="/cambios.xml">RSS</a>.</p></noscript>
+</section>
+<script>
+(function(){
+  var form = document.querySelector('form[data-29n-subscribe]');
+  if (!form) return;
+  var input = form.querySelector('input[name="email"]');
+  var msg = form.querySelector('.submsg');
+  var button = form.querySelector('button[type="submit"]');
+  var hp = form.querySelector('input[name="website"]');
+  function say(text, bad){
+    if (!msg) return;
+    msg.textContent = text;
+    msg.className = 'submsg' + (bad ? ' bad' : ' ok');
+  }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    if (hp && hp.value) { say('Revisa tu correo para confirmar.', false); return; }
+    var email = (input.value || '').trim();
+    if (!email || email.indexOf('@') < 1) { say('Escribe un correo válido.', true); input.focus(); return; }
+    var q = new URLSearchParams(location.search);
+    var payload = {
+      email: email,
+      source: '29n',
+      page: location.pathname,
+      utm_source: q.get('utm_source') || '',
+      utm_medium: q.get('utm_medium') || '',
+      utm_campaign: q.get('utm_campaign') || '',
+      referrer: document.referrer || ''
+    };
+    button.disabled = true;
+    button.textContent = 'Enviando…';
+    say('', false);
+    fetch('/api/subscribe', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(payload)
+    }).then(function(res){
+      return res.json().catch(function(){ return {}; }).then(function(data){
+        if (res.ok) {
+          if (data && data.already) {
+            say('Ya estabas suscrito. No hace falta confirmar ni volver a pedir el aviso.', false);
+          } else {
+            say('Revisa tu correo: te he enviado un enlace para confirmar.', false);
+            form.reset();
+          }
+        } else if (res.status === 400) {
+          say('El correo no parece válido.', true);
+        } else if (res.status === 429) {
+          say('Demasiados intentos. Espera unos minutos o comprueba si ya estabas suscrito.', true);
+        } else {
+          say('No he podido enviar el correo. Inténtalo más tarde o usa el RSS.', true);
+        }
+      });
+    }).catch(function(){
+      say('No he podido conectar. Inténtalo más tarde o usa el RSS.', true);
+    }).then(function(){
+      button.disabled = false;
+      button.textContent = 'Recibir aviso';
+    });
+  });
+})();
+</script>
+</main>
+<footer class="footer">
+  <div class="container">
+    <p>elecciones29n-osint · Media agregada de sondeos publicados para las elecciones generales del 29 de noviembre de 2026.</p>
+    <p>Una media no es un pronóstico. <a href="/caveat.html">Qué no dice este sitio</a>.</p>
+    <p>Datos abiertos · <a href="/novedades.html">Novedades</a> · <a href="/cambios.xml">RSS de cambios</a> · <a href="/embed/medias.html">Embed</a> · <a href="/incrustar.html">Guía de uso</a> · <a href="/aviso.html">Avisos</a> · <a href="/prensa.html">Prensa</a> · <a href="/apoyo.html">Apoyo</a> · <a href="/sobre-mi.html">Sobre mí</a> · <a href="/privacidad.html">Privacidad</a> · <a href="/mayorias.html">Mayorías</a> · <a href="/postelectoral.html">Post-electoral</a> · <a href="/competitivas.html">Competitivas</a> · <a href="/en.html">English</a> · Hecho por Miguel Castillo · software v0.12.1 · 2026-12-07.</p>
+    <p class="eco">Ecosistema:
+      <a href="https://www.pruebapublica.com/?utm_source=elecciones29n&utm_medium=footer">Prueba Pública</a> ·
+      <a href="https://analisis.pruebapublica.com/?utm_source=elecciones29n&utm_medium=footer">Blog de análisis</a> ·
+      <a href="https://fimi.viajeinteligencia.com/?utm_source=elecciones29n&utm_medium=footer">Observatorio de amplificación</a> ·
+      <a href="https://vivienda.pruebapublica.com/?utm_source=elecciones29n&utm_medium=footer">Vivienda</a>
+      <a href="https://www.pruebapublica.com/suscribirse.html?service=29n&utm_source=elecciones29n&utm_medium=footer">Avisos por email</a>
+    </p>
+    <p class="eco"><strong>Entender el reparto:</strong> <a href="https://analisis.pruebapublica.com/posts/como-se-reparten-los-escanos-ley-dhondt/?utm_source=elecciones29n&utm_medium=footer&utm_campaign=dhondt">Cómo se reparten los 350 escaños</a> · <a href="https://analisis.pruebapublica.com/posts/por-que-votamos-con-dhondt/?utm_source=elecciones29n&utm_medium=footer&utm_campaign=dhondt">Por qué votamos con D'Hondt</a></p>
+    <div class="footer-actions">
+      <a class="support repo" href="https://github.com/mcasrom/elecciones29n-osint" target="_blank" rel="noopener noreferrer">GitHub · AGPL-3.0</a>
+      <a class="support kofi" href="https://ko-fi.com/m_castillo" target="_blank" rel="noopener noreferrer">☕ Apoyar en Ko-fi</a>
+    </div>
+  </div>
+</footer>
+
+<div class="helpbackdrop" id="helpbackdrop" hidden></div>
+<aside class="helppanel" id="helppanel" role="dialog" aria-modal="true" aria-labelledby="helptitle" hidden>
+  <div class="helphead">
+    <h2 id="helptitle">Cómo leer el observatorio</h2>
+    <button class="helpclose" id="helpclose" aria-label="Cerrar ayuda">×</button>
+  </div>
+  <ol class="helpsteps">
+    <li><strong>Sondeos ≠ pronóstico.</strong> Es la media de los sondeos publicados, con rango mínimo–máximo. El rango no es un intervalo de confianza.</li>
+    <li><strong>Tres capas distintas.</strong> Quién puede votar (censo), quién vota (participación) y cómo se traduce (territorio).</li>
+    <li><strong>Datos oficiales.</strong> Censo (INE), participación (JEC) y escaños (BOE) no son estimaciones. Los sondeos sí.</li>
+    <li><strong>Lo que no dice.</strong> No predice el resultado ni atribuye preferencias por edad, sexo o territorio.</li>
+  </ol>
+  <div class="cta">
+    <a class="btn" href="/metodologia.html">Ver metodología</a>
+    <a class="btn ghost" href="/caveat.html">Qué no dice este sitio</a>
+  </div>
+</aside>
+<script>
+(function(){
+  var btn = document.getElementById('helpbtn');
+  var panel = document.getElementById('helppanel');
+  var bd = document.getElementById('helpbackdrop');
+  var close = document.getElementById('helpclose');
+  if (!btn || !panel) return;
+  var open = false;
+  function setOpen(v){
+    open = v;
+    panel.hidden = !v;
+    bd.hidden = !v;
+    btn.setAttribute('aria-expanded', v ? 'true' : 'false');
+    document.body.style.overflow = v ? 'hidden' : '';
+    if (v) close.focus();
+  }
+  btn.addEventListener('click', function(){ setOpen(true); });
+  close.addEventListener('click', function(){ setOpen(false); });
+  bd.addEventListener('click', function(){ setOpen(false); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && open) setOpen(false); });
+  var intro = document.getElementById('helpintro');
+  var INTRO_KEY = 'e29n_help_intro';
+  if (intro) {
+    try {
+      if (!localStorage.getItem(INTRO_KEY)) intro.hidden = false;
+    } catch(e) {}
+    var io = document.getElementById('helpintro-open');
+    var ic = document.getElementById('helpintro-off');
+    if (io) io.addEventListener('click', function(){
+      intro.hidden = true; setOpen(true);
+      try { localStorage.setItem(INTRO_KEY, 'off'); } catch(e) {}
+    });
+    if (ic) ic.addEventListener('click', function(){
+      intro.hidden = true;
+      try { localStorage.setItem(INTRO_KEY, 'off'); } catch(e) {}
+    });
+  }
+})();
+</script>
+
+<div class="swupdate" id="swupdate" data-build="202612071436" hidden>
+  <span><strong>Nueva versión disponible.</strong> Recarga para ver los últimos datos.</span>
+  <button id="swupdate-btn" type="button">Recargar</button>
+  <button id="swupdate-close" type="button" aria-label="Cerrar aviso"
+    onclick="var b=document.getElementById('swupdate');if(b){b.hidden=true;}try{sessionStorage.setItem('e29n_sw_hidden','202612071436');}catch(e){}">×</button>
+</div>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function(){
+    var box = document.getElementById('swupdate');
+    var btn = document.getElementById('swupdate-btn');
+    var close = document.getElementById('swupdate-close');
+    var reg = null;
+    var userClicked = false;
+    var DISMISS = 'e29n_sw_dismiss';
+    function isDismissed(){
+      try { return !!(reg && reg.waiting && localStorage.getItem(DISMISS) === reg.waiting.scriptURL); }
+      catch(e) { return false; }
+    }
+    function isHiddenHere(){
+      try { return sessionStorage.getItem('e29n_sw_hidden') === (box && box.dataset.build); }
+      catch(e) { return false; }
+    }
+    function show(){ if (box && !isDismissed() && !isHiddenHere()) box.hidden = false; }
+    if (close) close.addEventListener('click', function(){
+      box.hidden = true;
+      try { if (reg && reg.waiting) localStorage.setItem(DISMISS, reg.waiting.scriptURL); } catch(e) {}
+    });
+    if (btn) btn.addEventListener('click', function(){
+      box.hidden = true;
+      userClicked = true;
+      if (reg && reg.waiting) reg.waiting.postMessage({type: 'SKIP_WAITING'});
+    });
+    navigator.serviceWorker.register('/sw.js', {updateViaCache: 'none'}).then(function(r){
+      reg = r;
+      if (r.waiting && navigator.serviceWorker.controller) show();
+      r.addEventListener('updatefound', function(){
+        var nw = r.installing;
+        if (!nw) return;
+        nw.addEventListener('statechange', function(){
+          if (nw.state === 'installed' && navigator.serviceWorker.controller) show();
+        });
+      });
+    }).catch(function(){});
+    navigator.serviceWorker.addEventListener('controllerchange', function(){ if (userClicked) window.location.reload(); });
+  });
+}
+</script>
+</body>
+</html>
