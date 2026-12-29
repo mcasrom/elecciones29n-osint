@@ -2,8 +2,8 @@
   "meta": {
     "fuente": "Junta Electoral Central (JEC) · tablas de resultados por elección",
     "transcripcion": "Wikipedia ES (API de parseo, wikitexto) y validación de extremos",
-    "descargado": "2026-11-18T20:15:44.880422+00:00",
-    "nota": "Participación nacional sobre censo. Serie 1979–2023; 2026 aún sin datos."
+    "descargado": "2026-12-20T06:15:38.863145+00:00",
+    "nota": "Participación nacional sobre censo. Serie 1979–2026; 2026 provisional (79,52 %)."
   },
   "elecciones": [
     {
@@ -125,6 +125,14 @@
       "dia_semana": "domingo",
       "participacion": 66.59,
       "fuente_url": "https://www.juntaelectoralcentral.es/cs/jec/elecciones/Generales-julio2023"
+    },
+    {
+      "eleccion": "2026",
+      "year": 2026,
+      "fecha": null,
+      "dia_semana": null,
+      "participacion": 79.52,
+      "fuente_url": "https://www.juntaelectoralcentral.es/cs/jec/eleccionesEnCurso/Elecciones_generales_2026"
     }
   ]
 }

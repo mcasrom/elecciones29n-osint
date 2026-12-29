@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-11-23T14:49:48+00:00",
+  "generated_at": "2026-12-19T06:16:04+00:00",
   "source": "intelligence-hub/news.db",
   "candidates_source": "BOE-A-2026-23103 · JEC · candidaturas proclamadas 3-nov-2026",
   "candidates_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103",
   "note": "Registro operativo. Solo se marca 'verificado' lo que consta en el BOE (candidatura). Los cargos orgánicos no contrastados quedan como pendientes y no se publican como hechos.",
   "windows": {
     "1": {
-      "n_articles": 330,
-      "n_electoral": 104,
+      "n_articles": 417,
+      "n_electoral": 41,
       "sources": [
         {
           "name": "ABC",
-          "articles": 126
+          "articles": 143
         },
         {
           "name": "El Mundo",
-          "articles": 41
-        },
-        {
-          "name": "20minutos",
-          "articles": 40
-        },
-        {
-          "name": "elDiario.es",
-          "articles": 29
-        },
-        {
-          "name": "El País",
-          "articles": 28
+          "articles": 53
         },
         {
           "name": "La Vanguardia",
-          "articles": 27
+          "articles": 43
+        },
+        {
+          "name": "El País",
+          "articles": 43
+        },
+        {
+          "name": "20minutos",
+          "articles": 42
+        },
+        {
+          "name": "elDiario.es",
+          "articles": 37
         },
         {
           "name": "El Diario Cantabria",
-          "articles": 20
+          "articles": 37
         },
         {
           "name": "Europa Press",
@@ -43,6 +43,26 @@
         }
       ],
       "people": [
+        {
+          "id": "junts-carles-puigdemont",
+          "full_name": "Carles Puigdemont i Casamajó",
+          "aliases": [
+            "Carles Puigdemont",
+            "Puigdemont"
+          ],
+          "org": "Junts",
+          "role": "Presidente (pendiente de fuente)",
+          "role_type": "organic",
+          "candidate": false,
+          "status": "pending",
+          "notes": "No es cabeza de lista: Nogueras encabeza Barcelona.",
+          "articles": 16,
+          "share_pct": 3.8,
+          "days": 2,
+          "electoral": 8,
+          "electoral_share_pct": 19.5,
+          "electoral_days": 2
+        },
         {
           "id": "psoe-pedro-sanchez",
           "full_name": "Pedro Sánchez Pérez-Castejón",
@@ -56,12 +76,32 @@
           "candidate": true,
           "status": "verified",
           "notes": "Cargo orgánico: secretario general, pendiente de fuente en este registro.",
-          "articles": 55,
-          "share_pct": 16.7,
+          "articles": 14,
+          "share_pct": 3.4,
           "days": 2,
-          "electoral": 35,
-          "electoral_share_pct": 33.7,
+          "electoral": 4,
+          "electoral_share_pct": 9.8,
           "electoral_days": 2
+        },
+        {
+          "id": "salf-alvise-perez",
+          "full_name": "Luis Alvise Pérez Fernández",
+          "aliases": [
+            "Alvise Pérez",
+            "Alvise"
+          ],
+          "org": "SALF",
+          "role": "Cabeza de lista por Madrid",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "Cargo orgánico pendiente de fuente.",
+          "articles": 7,
+          "share_pct": 1.7,
+          "days": 1,
+          "electoral": 2,
+          "electoral_share_pct": 4.9,
+          "electoral_days": 1
         },
         {
           "id": "pp-alberto-nunez-feijoo",
@@ -76,12 +116,32 @@
           "candidate": true,
           "status": "verified",
           "notes": "Cargo orgánico: presidente nacional, pendiente de fuente en este registro.",
-          "articles": 24,
-          "share_pct": 7.3,
+          "articles": 6,
+          "share_pct": 1.4,
           "days": 2,
-          "electoral": 17,
-          "electoral_share_pct": 16.3,
-          "electoral_days": 2
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "ehbildu-arnaldo-otegi",
+          "full_name": "Arnaldo Otegi Mondragón",
+          "aliases": [
+            "Arnaldo Otegi",
+            "Otegi"
+          ],
+          "org": "EH Bildu",
+          "role": "Coordinador general (pendiente de fuente)",
+          "role_type": "organic",
+          "candidate": false,
+          "status": "pending",
+          "notes": "No es cabeza de lista: Etxebarrieta encabeza Gipuzkoa.",
+          "articles": 1,
+          "share_pct": 0.2,
+          "days": 1,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
         },
         {
           "id": "vox-santiago-abascal",
@@ -96,12 +156,12 @@
           "candidate": true,
           "status": "verified",
           "notes": "Cargo orgánico: presidente nacional, pendiente de fuente en este registro.",
-          "articles": 12,
-          "share_pct": 3.6,
-          "days": 2,
-          "electoral": 9,
-          "electoral_share_pct": 8.7,
-          "electoral_days": 2
+          "articles": 1,
+          "share_pct": 0.2,
+          "days": 1,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
         },
         {
           "id": "comuns-ada-colau",
@@ -116,111 +176,12 @@
           "candidate": true,
           "status": "verified",
           "notes": "Denominación oficial BOE: Comuns-Front Ampli. Cabeza de lista por Barcelona.",
-          "articles": 4,
-          "share_pct": 1.2,
-          "days": 1,
-          "electoral": 4,
-          "electoral_share_pct": 3.8,
-          "electoral_days": 1
-        },
-        {
-          "id": "erc-gabriel-rufian",
-          "full_name": "Gabriel Rufián Romero",
-          "aliases": [
-            "Gabriel Rufián",
-            "Rufián"
-          ],
-          "org": "ERC",
-          "role": "Cabeza de lista por Barcelona",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "Oriol Junqueras es otra persona y otro cargo; no se agrupan.",
-          "articles": 4,
-          "share_pct": 1.2,
-          "days": 2,
-          "electoral": 4,
-          "electoral_share_pct": 3.8,
-          "electoral_days": 2
-        },
-        {
-          "id": "junts-carles-puigdemont",
-          "full_name": "Carles Puigdemont i Casamajó",
-          "aliases": [
-            "Carles Puigdemont",
-            "Puigdemont"
-          ],
-          "org": "Junts",
-          "role": "Presidente (pendiente de fuente)",
-          "role_type": "organic",
-          "candidate": false,
-          "status": "pending",
-          "notes": "No es cabeza de lista: Nogueras encabeza Barcelona.",
-          "articles": 3,
-          "share_pct": 0.9,
-          "days": 1,
-          "electoral": 3,
-          "electoral_share_pct": 2.9,
-          "electoral_days": 1
-        },
-        {
-          "id": "podemos-irene-montero",
-          "full_name": "Irene Montero Gil",
-          "aliases": [
-            "Irene Montero"
-          ],
-          "org": "Podemos",
-          "role": "Cabeza de lista por Madrid",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "No es la secretaria general; no se duplica con Ione Belarra.",
-          "articles": 3,
-          "share_pct": 0.9,
-          "days": 2,
-          "electoral": 3,
-          "electoral_share_pct": 2.9,
-          "electoral_days": 2
-        },
-        {
-          "id": "junts-miriam-nogueras",
-          "full_name": "Míriam Nogueras i Camero",
-          "aliases": [
-            "Míriam Nogueras",
-            "Nogueras"
-          ],
-          "org": "Junts",
-          "role": "Cabeza de lista por Barcelona",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "Carles Puigdemont es otra persona y otro cargo; no se agrupan.",
-          "articles": 1,
-          "share_pct": 0.3,
-          "days": 1,
-          "electoral": 1,
-          "electoral_share_pct": 1.0,
-          "electoral_days": 1
-        },
-        {
-          "id": "erc-oriol-junqueras",
-          "full_name": "Oriol Junqueras i Vies",
-          "aliases": [
-            "Oriol Junqueras",
-            "Junqueras"
-          ],
-          "org": "ERC",
-          "role": "Presidente (pendiente de fuente)",
-          "role_type": "organic",
-          "candidate": false,
-          "status": "pending",
-          "notes": "No es cabeza de lista: Rufián encabeza Barcelona; Junqueras va en el nº 31.",
-          "articles": 1,
-          "share_pct": 0.3,
-          "days": 1,
-          "electoral": 1,
-          "electoral_share_pct": 1.0,
-          "electoral_days": 1
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
         },
         {
           "id": "pnv-aitor-esteban",
@@ -254,26 +215,6 @@
           "candidate": false,
           "status": "pending",
           "notes": "No es cabeza de lista: Rodil encabeza A Coruña.",
-          "articles": 0,
-          "share_pct": 0.0,
-          "days": 0,
-          "electoral": 0,
-          "electoral_share_pct": 0.0,
-          "electoral_days": 0
-        },
-        {
-          "id": "ehbildu-arnaldo-otegi",
-          "full_name": "Arnaldo Otegi Mondragón",
-          "aliases": [
-            "Arnaldo Otegi",
-            "Otegi"
-          ],
-          "org": "EH Bildu",
-          "role": "Coordinador general (pendiente de fuente)",
-          "role_type": "organic",
-          "candidate": false,
-          "status": "pending",
-          "notes": "No es cabeza de lista: Etxebarrieta encabeza Gipuzkoa.",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,
@@ -320,6 +261,26 @@
           "electoral_days": 0
         },
         {
+          "id": "erc-gabriel-rufian",
+          "full_name": "Gabriel Rufián Romero",
+          "aliases": [
+            "Gabriel Rufián",
+            "Rufián"
+          ],
+          "org": "ERC",
+          "role": "Cabeza de lista por Barcelona",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "Oriol Junqueras es otra persona y otro cargo; no se agrupan.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
           "id": "pnv-idoia-sagastizabal",
           "full_name": "Idoia Sagastizabal Unzetabarrenetxea",
           "aliases": [
@@ -351,6 +312,25 @@
           "candidate": false,
           "status": "pending",
           "notes": "No es candidata por Madrid: la cabeza de lista es Irene Montero.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "podemos-irene-montero",
+          "full_name": "Irene Montero Gil",
+          "aliases": [
+            "Irene Montero"
+          ],
+          "org": "Podemos",
+          "role": "Cabeza de lista por Madrid",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "No es la secretaria general; no se duplica con Ione Belarra.",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,
@@ -418,18 +398,18 @@
           "electoral_days": 0
         },
         {
-          "id": "salf-alvise-perez",
-          "full_name": "Luis Alvise Pérez Fernández",
+          "id": "junts-miriam-nogueras",
+          "full_name": "Míriam Nogueras i Camero",
           "aliases": [
-            "Alvise Pérez",
-            "Alvise"
+            "Míriam Nogueras",
+            "Nogueras"
           ],
-          "org": "SALF",
-          "role": "Cabeza de lista por Madrid",
+          "org": "Junts",
+          "role": "Cabeza de lista por Barcelona",
           "role_type": "candidate",
           "candidate": true,
           "status": "verified",
-          "notes": "Cargo orgánico pendiente de fuente.",
+          "notes": "Carles Puigdemont es otra persona y otro cargo; no se agrupan.",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,
@@ -490,6 +470,26 @@
           "candidate": true,
           "status": "verified",
           "notes": "Arnaldo Otegi es otra persona y otro cargo; no se agrupan.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "erc-oriol-junqueras",
+          "full_name": "Oriol Junqueras i Vies",
+          "aliases": [
+            "Oriol Junqueras",
+            "Junqueras"
+          ],
+          "org": "ERC",
+          "role": "Presidente (pendiente de fuente)",
+          "role_type": "organic",
+          "candidate": false,
+          "status": "pending",
+          "notes": "No es cabeza de lista: Rufián encabeza Barcelona; Junqueras va en el nº 31.",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,
@@ -560,63 +560,43 @@
       ]
     },
     "7": {
-      "n_articles": 2975,
-      "n_electoral": 861,
+      "n_articles": 2952,
+      "n_electoral": 285,
       "sources": [
         {
           "name": "ABC",
-          "articles": 1060
-        },
-        {
-          "name": "20minutos",
-          "articles": 387
+          "articles": 1033
         },
         {
           "name": "El Mundo",
-          "articles": 362
+          "articles": 369
         },
         {
-          "name": "La Vanguardia",
-          "articles": 287
+          "name": "20minutos",
+          "articles": 361
         },
         {
           "name": "El País",
-          "articles": 277
+          "articles": 298
+        },
+        {
+          "name": "La Vanguardia",
+          "articles": 283
         },
         {
           "name": "elDiario.es",
-          "articles": 253
+          "articles": 235
         },
         {
           "name": "El Diario Cantabria",
-          "articles": 192
+          "articles": 214
         },
         {
           "name": "Europa Press",
-          "articles": 157
+          "articles": 159
         }
       ],
       "people": [
-        {
-          "id": "psoe-pedro-sanchez",
-          "full_name": "Pedro Sánchez Pérez-Castejón",
-          "aliases": [
-            "Pedro Sánchez",
-            "Sánchez"
-          ],
-          "org": "PSOE",
-          "role": "Candidato por Madrid",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "Cargo orgánico: secretario general, pendiente de fuente en este registro.",
-          "articles": 488,
-          "share_pct": 16.4,
-          "days": 8,
-          "electoral": 316,
-          "electoral_share_pct": 36.7,
-          "electoral_days": 8
-        },
         {
           "id": "pp-alberto-nunez-feijoo",
           "full_name": "Alberto Núñez Feijóo",
@@ -630,71 +610,31 @@
           "candidate": true,
           "status": "verified",
           "notes": "Cargo orgánico: presidente nacional, pendiente de fuente en este registro.",
-          "articles": 322,
-          "share_pct": 10.8,
+          "articles": 163,
+          "share_pct": 5.5,
           "days": 8,
-          "electoral": 252,
-          "electoral_share_pct": 29.3,
-          "electoral_days": 8
+          "electoral": 29,
+          "electoral_share_pct": 10.2,
+          "electoral_days": 6
         },
         {
-          "id": "vox-santiago-abascal",
-          "full_name": "Santiago Abascal Conde",
+          "id": "psoe-pedro-sanchez",
+          "full_name": "Pedro Sánchez Pérez-Castejón",
           "aliases": [
-            "Santiago Abascal",
-            "Abascal"
+            "Pedro Sánchez",
+            "Sánchez"
           ],
-          "org": "VOX",
+          "org": "PSOE",
           "role": "Candidato por Madrid",
           "role_type": "candidate",
           "candidate": true,
           "status": "verified",
-          "notes": "Cargo orgánico: presidente nacional, pendiente de fuente en este registro.",
-          "articles": 76,
-          "share_pct": 2.6,
+          "notes": "Cargo orgánico: secretario general, pendiente de fuente en este registro.",
+          "articles": 156,
+          "share_pct": 5.3,
           "days": 8,
-          "electoral": 56,
-          "electoral_share_pct": 6.5,
-          "electoral_days": 8
-        },
-        {
-          "id": "comuns-ada-colau",
-          "full_name": "Ada Colau Ballano",
-          "aliases": [
-            "Ada Colau",
-            "Colau"
-          ],
-          "org": "Frente Amplio / Comuns",
-          "role": "Cabeza de lista por Barcelona",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "Denominación oficial BOE: Comuns-Front Ampli. Cabeza de lista por Barcelona.",
-          "articles": 42,
-          "share_pct": 1.4,
-          "days": 8,
-          "electoral": 40,
-          "electoral_share_pct": 4.6,
-          "electoral_days": 8
-        },
-        {
-          "id": "erc-gabriel-rufian",
-          "full_name": "Gabriel Rufián Romero",
-          "aliases": [
-            "Gabriel Rufián",
-            "Rufián"
-          ],
-          "org": "ERC",
-          "role": "Cabeza de lista por Barcelona",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "Oriol Junqueras es otra persona y otro cargo; no se agrupan.",
-          "articles": 41,
-          "share_pct": 1.4,
-          "days": 8,
-          "electoral": 37,
-          "electoral_share_pct": 4.3,
+          "electoral": 31,
+          "electoral_share_pct": 10.9,
           "electoral_days": 8
         },
         {
@@ -710,90 +650,72 @@
           "candidate": false,
           "status": "pending",
           "notes": "No es cabeza de lista: Nogueras encabeza Barcelona.",
-          "articles": 29,
-          "share_pct": 1.0,
-          "days": 5,
+          "articles": 81,
+          "share_pct": 2.7,
+          "days": 8,
           "electoral": 14,
-          "electoral_share_pct": 1.6,
+          "electoral_share_pct": 4.9,
+          "electoral_days": 5
+        },
+        {
+          "id": "vox-santiago-abascal",
+          "full_name": "Santiago Abascal Conde",
+          "aliases": [
+            "Santiago Abascal",
+            "Abascal"
+          ],
+          "org": "VOX",
+          "role": "Candidato por Madrid",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "Cargo orgánico: presidente nacional, pendiente de fuente en este registro.",
+          "articles": 46,
+          "share_pct": 1.6,
+          "days": 8,
+          "electoral": 12,
+          "electoral_share_pct": 4.2,
           "electoral_days": 4
         },
         {
-          "id": "podemos-irene-montero",
-          "full_name": "Irene Montero Gil",
+          "id": "salf-alvise-perez",
+          "full_name": "Luis Alvise Pérez Fernández",
           "aliases": [
-            "Irene Montero"
+            "Alvise Pérez",
+            "Alvise"
           ],
-          "org": "Podemos",
+          "org": "SALF",
           "role": "Cabeza de lista por Madrid",
           "role_type": "candidate",
           "candidate": true,
           "status": "verified",
-          "notes": "No es la secretaria general; no se duplica con Ione Belarra.",
-          "articles": 19,
-          "share_pct": 0.6,
-          "days": 6,
-          "electoral": 17,
-          "electoral_share_pct": 2.0,
-          "electoral_days": 6
+          "notes": "Cargo orgánico pendiente de fuente.",
+          "articles": 7,
+          "share_pct": 0.2,
+          "days": 1,
+          "electoral": 2,
+          "electoral_share_pct": 0.7,
+          "electoral_days": 1
         },
         {
-          "id": "junts-miriam-nogueras",
-          "full_name": "Míriam Nogueras i Camero",
+          "id": "comuns-ada-colau",
+          "full_name": "Ada Colau Ballano",
           "aliases": [
-            "Míriam Nogueras",
-            "Nogueras"
+            "Ada Colau",
+            "Colau"
           ],
-          "org": "Junts",
+          "org": "Frente Amplio / Comuns",
           "role": "Cabeza de lista por Barcelona",
           "role_type": "candidate",
           "candidate": true,
           "status": "verified",
-          "notes": "Carles Puigdemont es otra persona y otro cargo; no se agrupan.",
-          "articles": 10,
-          "share_pct": 0.3,
-          "days": 6,
-          "electoral": 7,
-          "electoral_share_pct": 0.8,
-          "electoral_days": 4
-        },
-        {
-          "id": "frente-amplio-emilio-delgado",
-          "full_name": "Emilio Delgado Orgaz",
-          "aliases": [
-            "Emilio Delgado"
-          ],
-          "org": "Frente Amplio",
-          "role": "Cabeza de lista por Madrid",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "Cabeza distinta de Colau; no se suman.",
-          "articles": 5,
+          "notes": "Denominación oficial BOE: Comuns-Front Ampli. Cabeza de lista por Barcelona.",
+          "articles": 6,
           "share_pct": 0.2,
-          "days": 1,
-          "electoral": 2,
-          "electoral_share_pct": 0.2,
+          "days": 2,
+          "electoral": 3,
+          "electoral_share_pct": 1.1,
           "electoral_days": 1
-        },
-        {
-          "id": "erc-oriol-junqueras",
-          "full_name": "Oriol Junqueras i Vies",
-          "aliases": [
-            "Oriol Junqueras",
-            "Junqueras"
-          ],
-          "org": "ERC",
-          "role": "Presidente (pendiente de fuente)",
-          "role_type": "organic",
-          "candidate": false,
-          "status": "pending",
-          "notes": "No es cabeza de lista: Rufián encabeza Barcelona; Junqueras va en el nº 31.",
-          "articles": 4,
-          "share_pct": 0.1,
-          "days": 3,
-          "electoral": 4,
-          "electoral_share_pct": 0.5,
-          "electoral_days": 3
         },
         {
           "id": "ehbildu-arnaldo-otegi",
@@ -811,9 +733,9 @@
           "articles": 3,
           "share_pct": 0.1,
           "days": 3,
-          "electoral": 2,
-          "electoral_share_pct": 0.2,
-          "electoral_days": 2
+          "electoral": 1,
+          "electoral_share_pct": 0.4,
+          "electoral_days": 1
         },
         {
           "id": "bng-ana-ponton",
@@ -830,68 +752,29 @@
           "notes": "No es cabeza de lista: Rodil encabeza A Coruña.",
           "articles": 2,
           "share_pct": 0.1,
-          "days": 2,
-          "electoral": 2,
-          "electoral_share_pct": 0.2,
-          "electoral_days": 2
-        },
-        {
-          "id": "podemos-ione-belarra",
-          "full_name": "Ione Belarra Urteaga",
-          "aliases": [
-            "Ione Belarra"
-          ],
-          "org": "Podemos",
-          "role": "Secretaria general (pendiente de fuente)",
-          "role_type": "organic",
-          "candidate": false,
-          "status": "pending",
-          "notes": "No es candidata por Madrid: la cabeza de lista es Irene Montero.",
-          "articles": 2,
-          "share_pct": 0.1,
           "days": 1,
-          "electoral": 2,
-          "electoral_share_pct": 0.2,
-          "electoral_days": 1
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
         },
         {
-          "id": "adelanteandalucia-jose-garcia",
-          "full_name": "José Ignacio García",
+          "id": "frente-amplio-emilio-delgado",
+          "full_name": "Emilio Delgado Orgaz",
           "aliases": [
-            "José Ignacio García",
-            "Jose Ignacio Garcia"
+            "Emilio Delgado"
           ],
-          "org": "Adelante Andalucía",
-          "role": "Portavoz (cargo pendiente)",
-          "role_type": "organic",
-          "candidate": false,
-          "status": "pending",
-          "notes": "Cabeza de lista pendiente de confirmar.",
+          "org": "Frente Amplio",
+          "role": "Cabeza de lista por Madrid",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "Cabeza distinta de Colau; no se suman.",
           "articles": 2,
           "share_pct": 0.1,
           "days": 2,
-          "electoral": 1,
-          "electoral_share_pct": 0.1,
-          "electoral_days": 1
-        },
-        {
-          "id": "pnv-aitor-esteban",
-          "full_name": "Aitor Esteban Bravo",
-          "aliases": [
-            "Aitor Esteban"
-          ],
-          "org": "PNV",
-          "role": "Dirigente (cargo pendiente)",
-          "role_type": "organic",
-          "candidate": false,
-          "status": "pending",
-          "notes": "No consta como presidente del PNV/EBB; no se publica como presidente. La cabeza de lista por Bizkaia es Sagastizabal.",
-          "articles": 1,
-          "share_pct": 0.0,
-          "days": 1,
-          "electoral": 1,
-          "electoral_share_pct": 0.1,
-          "electoral_days": 1
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
         },
         {
           "id": "cc-fernando-clavijo",
@@ -913,18 +796,37 @@
           "electoral_days": 0
         },
         {
-          "id": "pnv-idoia-sagastizabal",
-          "full_name": "Idoia Sagastizabal Unzetabarrenetxea",
+          "id": "podemos-irene-montero",
+          "full_name": "Irene Montero Gil",
           "aliases": [
-            "Idoia Sagastizabal",
-            "Sagastizabal"
+            "Irene Montero"
           ],
-          "org": "PNV",
-          "role": "Cabeza de lista por Bizkaia",
+          "org": "Podemos",
+          "role": "Cabeza de lista por Madrid",
           "role_type": "candidate",
           "candidate": true,
           "status": "verified",
-          "notes": "Aitor Esteban y Andoni Ortuzar son otras personas; no se agrupan.",
+          "notes": "No es la secretaria general; no se duplica con Ione Belarra.",
+          "articles": 1,
+          "share_pct": 0.0,
+          "days": 1,
+          "electoral": 1,
+          "electoral_share_pct": 0.4,
+          "electoral_days": 1
+        },
+        {
+          "id": "masmadrid-monica-garcia",
+          "full_name": "Mónica García Gómez",
+          "aliases": [
+            "Mónica García",
+            "Monica Garcia"
+          ],
+          "org": "Más Madrid",
+          "role": "Dirigente (cargo pendiente)",
+          "role_type": "organic",
+          "candidate": false,
+          "status": "pending",
+          "notes": "Cabeza de lista pendiente de confirmar.",
           "articles": 1,
           "share_pct": 0.0,
           "days": 1,
@@ -933,64 +835,24 @@
           "electoral_days": 0
         },
         {
-          "id": "salf-alvise-perez",
-          "full_name": "Luis Alvise Pérez Fernández",
+          "id": "erc-oriol-junqueras",
+          "full_name": "Oriol Junqueras i Vies",
           "aliases": [
-            "Alvise Pérez",
-            "Alvise"
+            "Oriol Junqueras",
+            "Junqueras"
           ],
-          "org": "SALF",
-          "role": "Cabeza de lista por Madrid",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "Cargo orgánico pendiente de fuente.",
-          "articles": 1,
-          "share_pct": 0.0,
-          "days": 1,
-          "electoral": 1,
-          "electoral_share_pct": 0.1,
-          "electoral_days": 1
-        },
-        {
-          "id": "bng-nestor-rego",
-          "full_name": "Néstor Rego Candamil",
-          "aliases": [
-            "Néstor Rego",
-            "Rego"
-          ],
-          "org": "BNG",
-          "role": "Cabeza de lista por A Coruña",
-          "role_type": "candidate",
-          "candidate": true,
-          "status": "verified",
-          "notes": "Corrección BOE: era la ficha de Olalla Rodil; el nº1 por A Coruña es Néstor Rego.",
-          "articles": 1,
-          "share_pct": 0.0,
-          "days": 1,
-          "electoral": 1,
-          "electoral_share_pct": 0.1,
-          "electoral_days": 1
-        },
-        {
-          "id": "teruelexiste-tomas-guitarte",
-          "full_name": "Tomás Guitarte Gimeno",
-          "aliases": [
-            "Tomás Guitarte",
-            "Guitarte"
-          ],
-          "org": "Teruel Existe",
-          "role": "Referente (cargo pendiente)",
+          "org": "ERC",
+          "role": "Presidente (pendiente de fuente)",
           "role_type": "organic",
           "candidate": false,
           "status": "pending",
-          "notes": "Cabeza de lista pendiente de confirmar.",
+          "notes": "No es cabeza de lista: Rufián encabeza Barcelona; Junqueras va en el nº 31.",
           "articles": 1,
           "share_pct": 0.0,
           "days": 1,
-          "electoral": 1,
-          "electoral_share_pct": 0.1,
-          "electoral_days": 1
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
         },
         {
           "id": "compromis-agueda-mico",
@@ -1008,6 +870,104 @@
           "articles": 1,
           "share_pct": 0.0,
           "days": 1,
+          "electoral": 1,
+          "electoral_share_pct": 0.4,
+          "electoral_days": 1
+        },
+        {
+          "id": "pnv-aitor-esteban",
+          "full_name": "Aitor Esteban Bravo",
+          "aliases": [
+            "Aitor Esteban"
+          ],
+          "org": "PNV",
+          "role": "Dirigente (cargo pendiente)",
+          "role_type": "organic",
+          "candidate": false,
+          "status": "pending",
+          "notes": "No consta como presidente del PNV/EBB; no se publica como presidente. La cabeza de lista por Bizkaia es Sagastizabal.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "erc-gabriel-rufian",
+          "full_name": "Gabriel Rufián Romero",
+          "aliases": [
+            "Gabriel Rufián",
+            "Rufián"
+          ],
+          "org": "ERC",
+          "role": "Cabeza de lista por Barcelona",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "Oriol Junqueras es otra persona y otro cargo; no se agrupan.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "pnv-idoia-sagastizabal",
+          "full_name": "Idoia Sagastizabal Unzetabarrenetxea",
+          "aliases": [
+            "Idoia Sagastizabal",
+            "Sagastizabal"
+          ],
+          "org": "PNV",
+          "role": "Cabeza de lista por Bizkaia",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "Aitor Esteban y Andoni Ortuzar son otras personas; no se agrupan.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "podemos-ione-belarra",
+          "full_name": "Ione Belarra Urteaga",
+          "aliases": [
+            "Ione Belarra"
+          ],
+          "org": "Podemos",
+          "role": "Secretaria general (pendiente de fuente)",
+          "role_type": "organic",
+          "candidate": false,
+          "status": "pending",
+          "notes": "No es candidata por Madrid: la cabeza de lista es Irene Montero.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "adelanteandalucia-jose-garcia",
+          "full_name": "José Ignacio García",
+          "aliases": [
+            "José Ignacio García",
+            "Jose Ignacio Garcia"
+          ],
+          "org": "Adelante Andalucía",
+          "role": "Portavoz (cargo pendiente)",
+          "role_type": "organic",
+          "candidate": false,
+          "status": "pending",
+          "notes": "Cabeza de lista pendiente de confirmar.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
           "electoral": 0,
           "electoral_share_pct": 0.0,
           "electoral_days": 0
@@ -1052,18 +1012,38 @@
           "electoral_days": 0
         },
         {
-          "id": "masmadrid-monica-garcia",
-          "full_name": "Mónica García Gómez",
+          "id": "junts-miriam-nogueras",
+          "full_name": "Míriam Nogueras i Camero",
           "aliases": [
-            "Mónica García",
-            "Monica Garcia"
+            "Míriam Nogueras",
+            "Nogueras"
           ],
-          "org": "Más Madrid",
-          "role": "Dirigente (cargo pendiente)",
-          "role_type": "organic",
-          "candidate": false,
-          "status": "pending",
-          "notes": "Cabeza de lista pendiente de confirmar.",
+          "org": "Junts",
+          "role": "Cabeza de lista por Barcelona",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "Carles Puigdemont es otra persona y otro cargo; no se agrupan.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "bng-nestor-rego",
+          "full_name": "Néstor Rego Candamil",
+          "aliases": [
+            "Néstor Rego",
+            "Rego"
+          ],
+          "org": "BNG",
+          "role": "Cabeza de lista por A Coruña",
+          "role_type": "candidate",
+          "candidate": true,
+          "status": "verified",
+          "notes": "Corrección BOE: era la ficha de Olalla Rodil; el nº1 por A Coruña es Néstor Rego.",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,
@@ -1084,6 +1064,26 @@
           "candidate": true,
           "status": "verified",
           "notes": "Arnaldo Otegi es otra persona y otro cargo; no se agrupan.",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "teruelexiste-tomas-guitarte",
+          "full_name": "Tomás Guitarte Gimeno",
+          "aliases": [
+            "Tomás Guitarte",
+            "Guitarte"
+          ],
+          "org": "Teruel Existe",
+          "role": "Referente (cargo pendiente)",
+          "role_type": "organic",
+          "candidate": false,
+          "status": "pending",
+          "notes": "Cabeza de lista pendiente de confirmar.",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,

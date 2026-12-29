@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T14:49:38+00:00",
+  "generated_at": "2026-12-19T06:15:46+00:00",
   "source": "intelligence-hub/news.db",
   "source_label": "Titulares y sumarios de prensa española",
   "candidates_source": "BOE-A-2026-23103 · JEC · candidaturas proclamadas 3-nov-2026",
@@ -8,36 +8,36 @@
   "note": "Cabezas de lista proclamados en el BOE; no son necesariamente los líderes del partido. No se incluye Sumar como marca propia: aparece integrada en Frente Amplio/Comuns. Yolanda Díaz no figura como candidata.",
   "windows": {
     "1": {
-      "n_articles": 330,
-      "n_electoral": 104,
+      "n_articles": 417,
+      "n_electoral": 41,
       "sources": [
         {
           "name": "ABC",
-          "articles": 126
+          "articles": 143
         },
         {
           "name": "El Mundo",
-          "articles": 41
-        },
-        {
-          "name": "20minutos",
-          "articles": 40
-        },
-        {
-          "name": "elDiario.es",
-          "articles": 29
-        },
-        {
-          "name": "El País",
-          "articles": 28
+          "articles": 53
         },
         {
           "name": "La Vanguardia",
-          "articles": 27
+          "articles": 43
+        },
+        {
+          "name": "El País",
+          "articles": 43
+        },
+        {
+          "name": "20minutos",
+          "articles": 42
+        },
+        {
+          "name": "elDiario.es",
+          "articles": 37
         },
         {
           "name": "El Diario Cantabria",
-          "articles": 20
+          "articles": 37
         },
         {
           "name": "Europa Press",
@@ -50,90 +50,54 @@
           "name": "Pedro Sánchez",
           "party": "PSOE",
           "province": "Madrid",
-          "articles": 55,
-          "share_pct": 16.7,
-          "days": 2,
-          "electoral": 35,
-          "electoral_share_pct": 33.7,
-          "electoral_days": 2
-        },
-        {
-          "id": "pp-alberto-nunez-feijoo",
-          "name": "Feijóo",
-          "party": "PP",
-          "province": "Madrid",
-          "articles": 24,
-          "share_pct": 7.3,
-          "days": 2,
-          "electoral": 17,
-          "electoral_share_pct": 16.3,
-          "electoral_days": 2
-        },
-        {
-          "id": "vox-santiago-abascal",
-          "name": "Abascal",
-          "party": "VOX",
-          "province": "Madrid",
-          "articles": 12,
-          "share_pct": 3.6,
-          "days": 2,
-          "electoral": 9,
-          "electoral_share_pct": 8.7,
-          "electoral_days": 2
-        },
-        {
-          "id": "comuns-ada-colau",
-          "name": "Ada Colau",
-          "party": "Frente Amplio / Comuns",
-          "province": "Barcelona",
-          "articles": 4,
-          "share_pct": 1.2,
-          "days": 1,
-          "electoral": 4,
-          "electoral_share_pct": 3.8,
-          "electoral_days": 1
-        },
-        {
-          "id": "erc-gabriel-rufian",
-          "name": "Gabriel Rufián",
-          "party": "ERC",
-          "province": "Barcelona",
-          "articles": 4,
-          "share_pct": 1.2,
+          "articles": 14,
+          "share_pct": 3.4,
           "days": 2,
           "electoral": 4,
-          "electoral_share_pct": 3.8,
+          "electoral_share_pct": 9.8,
           "electoral_days": 2
-        },
-        {
-          "id": "podemos-irene-montero",
-          "name": "Irene Montero",
-          "party": "Podemos",
-          "province": "Madrid",
-          "articles": 3,
-          "share_pct": 0.9,
-          "days": 2,
-          "electoral": 3,
-          "electoral_share_pct": 2.9,
-          "electoral_days": 2
-        },
-        {
-          "id": "junts-miriam-nogueras",
-          "name": "Míriam Nogueras",
-          "party": "Junts",
-          "province": "Barcelona",
-          "articles": 1,
-          "share_pct": 0.3,
-          "days": 1,
-          "electoral": 1,
-          "electoral_share_pct": 1.0,
-          "electoral_days": 1
         },
         {
           "id": "salf-alvise-perez",
           "name": "Alvise Pérez",
           "party": "SALF",
           "province": "Madrid",
+          "articles": 7,
+          "share_pct": 1.7,
+          "days": 1,
+          "electoral": 2,
+          "electoral_share_pct": 4.9,
+          "electoral_days": 1
+        },
+        {
+          "id": "pp-alberto-nunez-feijoo",
+          "name": "Feijóo",
+          "party": "PP",
+          "province": "Madrid",
+          "articles": 6,
+          "share_pct": 1.4,
+          "days": 2,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "vox-santiago-abascal",
+          "name": "Abascal",
+          "party": "VOX",
+          "province": "Madrid",
+          "articles": 1,
+          "share_pct": 0.2,
+          "days": 1,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "comuns-ada-colau",
+          "name": "Ada Colau",
+          "party": "Frente Amplio / Comuns",
+          "province": "Barcelona",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,
@@ -154,6 +118,18 @@
           "electoral_days": 0
         },
         {
+          "id": "erc-gabriel-rufian",
+          "name": "Gabriel Rufián",
+          "party": "ERC",
+          "province": "Barcelona",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
           "id": "pnv-idoia-sagastizabal",
           "name": "Idoia Sagastizabal",
           "party": "PNV",
@@ -166,10 +142,34 @@
           "electoral_days": 0
         },
         {
+          "id": "podemos-irene-montero",
+          "name": "Irene Montero",
+          "party": "Podemos",
+          "province": "Madrid",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
           "id": "upn-leticia-san-martin",
           "name": "Leticia San Martín",
           "party": "UPN-PP",
           "province": "Navarra",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "junts-miriam-nogueras",
+          "name": "Míriam Nogueras",
+          "party": "Junts",
+          "province": "Barcelona",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,
@@ -204,40 +204,40 @@
       ]
     },
     "7": {
-      "n_articles": 2975,
-      "n_electoral": 861,
+      "n_articles": 2952,
+      "n_electoral": 285,
       "sources": [
         {
           "name": "ABC",
-          "articles": 1060
-        },
-        {
-          "name": "20minutos",
-          "articles": 387
+          "articles": 1033
         },
         {
           "name": "El Mundo",
-          "articles": 362
+          "articles": 369
         },
         {
-          "name": "La Vanguardia",
-          "articles": 287
+          "name": "20minutos",
+          "articles": 361
         },
         {
           "name": "El País",
-          "articles": 277
+          "articles": 298
+        },
+        {
+          "name": "La Vanguardia",
+          "articles": 283
         },
         {
           "name": "elDiario.es",
-          "articles": 253
+          "articles": 235
         },
         {
           "name": "El Diario Cantabria",
-          "articles": 192
+          "articles": 214
         },
         {
           "name": "Europa Press",
-          "articles": 157
+          "articles": 159
         }
       ],
       "leaders": [
@@ -246,11 +246,11 @@
           "name": "Pedro Sánchez",
           "party": "PSOE",
           "province": "Madrid",
-          "articles": 488,
-          "share_pct": 16.4,
+          "articles": 156,
+          "share_pct": 5.3,
           "days": 8,
-          "electoral": 316,
-          "electoral_share_pct": 36.7,
+          "electoral": 31,
+          "electoral_share_pct": 10.9,
           "electoral_days": 8
         },
         {
@@ -258,83 +258,35 @@
           "name": "Feijóo",
           "party": "PP",
           "province": "Madrid",
-          "articles": 322,
-          "share_pct": 10.8,
+          "articles": 163,
+          "share_pct": 5.5,
           "days": 8,
-          "electoral": 252,
-          "electoral_share_pct": 29.3,
-          "electoral_days": 8
+          "electoral": 29,
+          "electoral_share_pct": 10.2,
+          "electoral_days": 6
         },
         {
           "id": "vox-santiago-abascal",
           "name": "Abascal",
           "party": "VOX",
           "province": "Madrid",
-          "articles": 76,
-          "share_pct": 2.6,
+          "articles": 46,
+          "share_pct": 1.6,
           "days": 8,
-          "electoral": 56,
-          "electoral_share_pct": 6.5,
-          "electoral_days": 8
+          "electoral": 12,
+          "electoral_share_pct": 4.2,
+          "electoral_days": 4
         },
         {
           "id": "comuns-ada-colau",
           "name": "Ada Colau",
           "party": "Frente Amplio / Comuns",
           "province": "Barcelona",
-          "articles": 42,
-          "share_pct": 1.4,
-          "days": 8,
-          "electoral": 40,
-          "electoral_share_pct": 4.6,
-          "electoral_days": 8
-        },
-        {
-          "id": "erc-gabriel-rufian",
-          "name": "Gabriel Rufián",
-          "party": "ERC",
-          "province": "Barcelona",
-          "articles": 41,
-          "share_pct": 1.4,
-          "days": 8,
-          "electoral": 37,
-          "electoral_share_pct": 4.3,
-          "electoral_days": 8
-        },
-        {
-          "id": "podemos-irene-montero",
-          "name": "Irene Montero",
-          "party": "Podemos",
-          "province": "Madrid",
-          "articles": 19,
-          "share_pct": 0.6,
-          "days": 6,
-          "electoral": 17,
-          "electoral_share_pct": 2.0,
-          "electoral_days": 6
-        },
-        {
-          "id": "junts-miriam-nogueras",
-          "name": "Míriam Nogueras",
-          "party": "Junts",
-          "province": "Barcelona",
-          "articles": 10,
-          "share_pct": 0.3,
-          "days": 6,
-          "electoral": 7,
-          "electoral_share_pct": 0.8,
-          "electoral_days": 4
-        },
-        {
-          "id": "frente-amplio-emilio-delgado",
-          "name": "Emilio Delgado",
-          "party": "Frente Amplio",
-          "province": "Madrid",
-          "articles": 5,
+          "articles": 6,
           "share_pct": 0.2,
-          "days": 1,
-          "electoral": 2,
-          "electoral_share_pct": 0.2,
+          "days": 2,
+          "electoral": 3,
+          "electoral_share_pct": 1.1,
           "electoral_days": 1
         },
         {
@@ -342,33 +294,57 @@
           "name": "Alvise Pérez",
           "party": "SALF",
           "province": "Madrid",
-          "articles": 1,
-          "share_pct": 0.0,
+          "articles": 7,
+          "share_pct": 0.2,
           "days": 1,
-          "electoral": 1,
-          "electoral_share_pct": 0.1,
+          "electoral": 2,
+          "electoral_share_pct": 0.7,
           "electoral_days": 1
         },
         {
-          "id": "bng-nestor-rego",
-          "name": "Néstor Rego",
-          "party": "BNG",
-          "province": "A Coruña",
+          "id": "podemos-irene-montero",
+          "name": "Irene Montero",
+          "party": "Podemos",
+          "province": "Madrid",
           "articles": 1,
           "share_pct": 0.0,
           "days": 1,
           "electoral": 1,
-          "electoral_share_pct": 0.1,
+          "electoral_share_pct": 0.4,
           "electoral_days": 1
+        },
+        {
+          "id": "frente-amplio-emilio-delgado",
+          "name": "Emilio Delgado",
+          "party": "Frente Amplio",
+          "province": "Madrid",
+          "articles": 2,
+          "share_pct": 0.1,
+          "days": 2,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "erc-gabriel-rufian",
+          "name": "Gabriel Rufián",
+          "party": "ERC",
+          "province": "Barcelona",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
         },
         {
           "id": "pnv-idoia-sagastizabal",
           "name": "Idoia Sagastizabal",
           "party": "PNV",
           "province": "Bizkaia",
-          "articles": 1,
+          "articles": 0,
           "share_pct": 0.0,
-          "days": 1,
+          "days": 0,
           "electoral": 0,
           "electoral_share_pct": 0.0,
           "electoral_days": 0
@@ -378,6 +354,30 @@
           "name": "Leticia San Martín",
           "party": "UPN-PP",
           "province": "Navarra",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "junts-miriam-nogueras",
+          "name": "Míriam Nogueras",
+          "party": "Junts",
+          "province": "Barcelona",
+          "articles": 0,
+          "share_pct": 0.0,
+          "days": 0,
+          "electoral": 0,
+          "electoral_share_pct": 0.0,
+          "electoral_days": 0
+        },
+        {
+          "id": "bng-nestor-rego",
+          "name": "Néstor Rego",
+          "party": "BNG",
+          "province": "A Coruña",
           "articles": 0,
           "share_pct": 0.0,
           "days": 0,
@@ -405,12 +405,12 @@
     "pp-alberto-nunez-feijoo",
     "vox-santiago-abascal",
     "comuns-ada-colau",
-    "erc-gabriel-rufian",
-    "podemos-irene-montero",
-    "junts-miriam-nogueras",
-    "frente-amplio-emilio-delgado",
     "salf-alvise-perez",
-    "bng-nestor-rego"
+    "podemos-irene-montero",
+    "frente-amplio-emilio-delgado",
+    "erc-gabriel-rufian",
+    "pnv-idoia-sagastizabal",
+    "upn-leticia-san-martin"
   ],
   "top_note": "Top 10 por artículos con contexto electoral a 7 días; empates por total y nombre. El JSON conserva los 13 y ambos totales."
 }

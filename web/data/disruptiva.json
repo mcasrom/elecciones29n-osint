@@ -1,311 +1,431 @@
 {
   "method": "Kish, HHI, efecto de casa y leave-one-house-out aproximado",
-  "n_polls": 36,
-  "n_houses": 14,
+  "n_polls": 26,
+  "n_houses": 16,
   "last_poll_date": "2026-11-23",
-  "kish_effective_polls": 5.4,
+  "kish_effective_polls": 5.33,
   "effective_sources": 2.94,
-  "effective_houses": 4.75,
-  "source_hhi": 0.3403,
-  "house_hhi": 0.2104,
+  "effective_houses": 4.82,
+  "source_hhi": 0.3406,
+  "house_hhi": 0.2075,
   "top_source": {
     "name": "Onda Cero",
     "share_pct": 40.0
   },
   "top_house": {
     "name": "GAD3",
-    "share_pct": 31.3
+    "share_pct": 31.8
   },
   "house_effect": [
     {
       "pollster": "Target Point",
       "party": "PP",
       "value": 31.5,
-      "minus_main": 0.14
+      "minus_main": 0.02
     },
     {
       "pollster": "Target Point",
       "party": "PSOE",
       "value": 28.8,
-      "minus_main": 0.6
+      "minus_main": -0.02
     },
     {
       "pollster": "Sondaxe",
       "party": "PP",
       "value": 31.1,
-      "minus_main": -0.26
+      "minus_main": -0.38
     },
     {
       "pollster": "Sondaxe",
       "party": "PSOE",
       "value": 28.2,
-      "minus_main": 0.0
+      "minus_main": -0.62
+    },
+    {
+      "pollster": "Sociométrica",
+      "party": "PP",
+      "value": 32.4,
+      "minus_main": 0.92
+    },
+    {
+      "pollster": "Sociométrica",
+      "party": "PSOE",
+      "value": 29.0,
+      "minus_main": 0.18
+    },
+    {
+      "pollster": "Sigma Dos",
+      "party": "PP",
+      "value": 31.9,
+      "minus_main": 0.42
+    },
+    {
+      "pollster": "Sigma Dos",
+      "party": "PSOE",
+      "value": 28.6,
+      "minus_main": -0.22
     },
     {
       "pollster": "NC Report",
       "party": "PP",
       "value": 32.3,
-      "minus_main": 0.94
+      "minus_main": 0.82
     },
     {
       "pollster": "NC Report",
       "party": "PSOE",
       "value": 27.2,
-      "minus_main": -1.0
+      "minus_main": -1.62
+    },
+    {
+      "pollster": "Invymark",
+      "party": "PP",
+      "value": 31.5,
+      "minus_main": 0.02
+    },
+    {
+      "pollster": "Invymark",
+      "party": "PSOE",
+      "value": 28.7,
+      "minus_main": -0.12
     },
     {
       "pollster": "IMOP",
       "party": "PP",
       "value": 31.7,
-      "minus_main": 0.34
+      "minus_main": 0.22
     },
     {
       "pollster": "IMOP",
       "party": "PSOE",
       "value": 27.4,
-      "minus_main": -0.8
+      "minus_main": -1.42
     },
     {
       "pollster": "GESOP",
       "party": "PP",
       "value": 32.9,
-      "minus_main": 1.54
+      "minus_main": 1.42
     },
     {
       "pollster": "GESOP",
       "party": "PSOE",
       "value": 29.0,
-      "minus_main": 0.8
+      "minus_main": 0.18
+    },
+    {
+      "pollster": "Convergent Opinión",
+      "party": "PP",
+      "value": 31.5,
+      "minus_main": 0.02
+    },
+    {
+      "pollster": "Convergent Opinión",
+      "party": "PSOE",
+      "value": 29.3,
+      "minus_main": 0.48
+    },
+    {
+      "pollster": "Celeste-Tel",
+      "party": "PP",
+      "value": 32.2,
+      "minus_main": 0.72
+    },
+    {
+      "pollster": "Celeste-Tel",
+      "party": "PSOE",
+      "value": 28.1,
+      "minus_main": -0.72
+    },
+    {
+      "pollster": "AtlasIntel",
+      "party": "PP",
+      "value": 29.1,
+      "minus_main": -2.38
+    },
+    {
+      "pollster": "AtlasIntel",
+      "party": "PSOE",
+      "value": 29.8,
+      "minus_main": 0.98
+    },
+    {
+      "pollster": "Ateneo del Dato",
+      "party": "PP",
+      "value": 32.1,
+      "minus_main": 0.62
+    },
+    {
+      "pollster": "Ateneo del Dato",
+      "party": "PSOE",
+      "value": 30.8,
+      "minus_main": 1.98
     },
     {
       "pollster": "40dB",
       "party": "PP",
       "value": 31.8,
-      "minus_main": 0.44
+      "minus_main": 0.32
     },
     {
       "pollster": "40dB",
       "party": "PSOE",
       "value": 30.9,
-      "minus_main": 2.7
-    },
-    {
-      "pollster": "Sociométrica",
-      "party": "PP",
-      "value": 32.1,
-      "minus_main": 0.74
-    },
-    {
-      "pollster": "Sociométrica",
-      "party": "PSOE",
-      "value": 28.7,
-      "minus_main": 0.5
-    },
-    {
-      "pollster": "Sigma Dos",
-      "party": "PP",
-      "value": 31.7,
-      "minus_main": 0.34
-    },
-    {
-      "pollster": "Sigma Dos",
-      "party": "PSOE",
-      "value": 28.3,
-      "minus_main": 0.1
+      "minus_main": 2.08
     },
     {
       "pollster": "Ipsos",
       "party": "PP",
       "value": 30.3,
-      "minus_main": -1.06
+      "minus_main": -1.18
     },
     {
       "pollster": "Ipsos",
       "party": "PSOE",
       "value": 29.8,
-      "minus_main": 1.6
+      "minus_main": 0.98
     },
     {
       "pollster": "GAD3",
       "party": "PP",
       "value": 31.1,
-      "minus_main": -0.26
+      "minus_main": -0.38
     },
     {
       "pollster": "GAD3",
       "party": "PSOE",
       "value": 28.4,
-      "minus_main": 0.2
+      "minus_main": -0.42
     },
     {
       "pollster": "DYM",
       "party": "PP",
       "value": 33.0,
-      "minus_main": 1.64
+      "minus_main": 1.52
     },
     {
       "pollster": "DYM",
       "party": "PSOE",
       "value": 28.0,
-      "minus_main": -0.2
+      "minus_main": -0.82
     },
     {
       "pollster": "PF Global",
       "party": "PP",
       "value": 29.7,
-      "minus_main": -1.66
+      "minus_main": -1.78
     },
     {
       "pollster": "PF Global",
       "party": "PSOE",
       "value": 27.2,
-      "minus_main": -1.0
+      "minus_main": -1.62
     }
   ],
   "leave_one_house_out": [
     {
       "pollster": "Target Point",
       "party": "PP",
-      "delta": 0.25,
-      "without": 31.61
+      "delta": 0.21,
+      "without": 31.69
     },
     {
       "pollster": "Sondaxe",
       "party": "PP",
-      "delta": 0.29,
-      "without": 31.65
-    },
-    {
-      "pollster": "NC Report",
-      "party": "PP",
-      "delta": 0.23,
-      "without": 31.59
-    },
-    {
-      "pollster": "IMOP",
-      "party": "PP",
-      "delta": 0.24,
-      "without": 31.6
-    },
-    {
-      "pollster": "GESOP",
-      "party": "PP",
-      "delta": 0.23,
-      "without": 31.59
-    },
-    {
-      "pollster": "40dB",
-      "party": "PP",
-      "delta": 0.23,
-      "without": 31.59
+      "delta": 0.25,
+      "without": 31.73
     },
     {
       "pollster": "Sociométrica",
       "party": "PP",
-      "delta": 0.03,
-      "without": 31.39
+      "delta": -0.1,
+      "without": 31.38
     },
     {
       "pollster": "Sigma Dos",
       "party": "PP",
-      "delta": 0.24,
-      "without": 31.6
+      "delta": 0.19,
+      "without": 31.67
+    },
+    {
+      "pollster": "NC Report",
+      "party": "PP",
+      "delta": 0.2,
+      "without": 31.68
+    },
+    {
+      "pollster": "Invymark",
+      "party": "PP",
+      "delta": 0.21,
+      "without": 31.69
+    },
+    {
+      "pollster": "IMOP",
+      "party": "PP",
+      "delta": 0.21,
+      "without": 31.69
+    },
+    {
+      "pollster": "GESOP",
+      "party": "PP",
+      "delta": 0.19,
+      "without": 31.67
+    },
+    {
+      "pollster": "Convergent Opinión",
+      "party": "PP",
+      "delta": 0.21,
+      "without": 31.69
+    },
+    {
+      "pollster": "Celeste-Tel",
+      "party": "PP",
+      "delta": 0.2,
+      "without": 31.68
+    },
+    {
+      "pollster": "AtlasIntel",
+      "party": "PP",
+      "delta": 0.26,
+      "without": 31.74
+    },
+    {
+      "pollster": "Ateneo del Dato",
+      "party": "PP",
+      "delta": 0.2,
+      "without": 31.68
+    },
+    {
+      "pollster": "40dB",
+      "party": "PP",
+      "delta": 0.2,
+      "without": 31.68
     },
     {
       "pollster": "Ipsos",
       "party": "PP",
-      "delta": 0.27,
-      "without": 31.63
+      "delta": 0.23,
+      "without": 31.71
     },
     {
       "pollster": "GAD3",
       "party": "PP",
       "delta": 0.48,
-      "without": 31.84
+      "without": 31.96
     },
     {
       "pollster": "DYM",
       "party": "PP",
-      "delta": 0.22,
-      "without": 31.58
+      "delta": 0.19,
+      "without": 31.67
     },
     {
       "pollster": "PF Global",
       "party": "PP",
-      "delta": 0.27,
-      "without": 31.63
+      "delta": 0.21,
+      "without": 31.69
     },
     {
       "pollster": "Target Point",
       "party": "PSOE",
-      "delta": 0.41,
-      "without": 28.61
+      "delta": -0.04,
+      "without": 28.78
     },
     {
       "pollster": "Sondaxe",
       "party": "PSOE",
-      "delta": 0.45,
-      "without": 28.65
-    },
-    {
-      "pollster": "NC Report",
-      "party": "PSOE",
-      "delta": 0.45,
-      "without": 28.65
-    },
-    {
-      "pollster": "IMOP",
-      "party": "PSOE",
-      "delta": 0.44,
-      "without": 28.64
-    },
-    {
-      "pollster": "GESOP",
-      "party": "PSOE",
-      "delta": 0.41,
-      "without": 28.61
-    },
-    {
-      "pollster": "40dB",
-      "party": "PSOE",
-      "delta": 0.23,
-      "without": 28.43
+      "delta": 0.01,
+      "without": 28.83
     },
     {
       "pollster": "Sociométrica",
       "party": "PSOE",
-      "delta": 0.37,
-      "without": 28.57
+      "delta": -0.13,
+      "without": 28.69
     },
     {
       "pollster": "Sigma Dos",
       "party": "PSOE",
-      "delta": 0.44,
-      "without": 28.64
+      "delta": -0.02,
+      "without": 28.8
+    },
+    {
+      "pollster": "NC Report",
+      "party": "PSOE",
+      "delta": -0.01,
+      "without": 28.81
+    },
+    {
+      "pollster": "Invymark",
+      "party": "PSOE",
+      "delta": -0.03,
+      "without": 28.79
+    },
+    {
+      "pollster": "IMOP",
+      "party": "PSOE",
+      "delta": -0.01,
+      "without": 28.81
+    },
+    {
+      "pollster": "GESOP",
+      "party": "PSOE",
+      "delta": -0.04,
+      "without": 28.78
+    },
+    {
+      "pollster": "Convergent Opinión",
+      "party": "PSOE",
+      "delta": -0.04,
+      "without": 28.78
+    },
+    {
+      "pollster": "Celeste-Tel",
+      "party": "PSOE",
+      "delta": -0.02,
+      "without": 28.8
+    },
+    {
+      "pollster": "AtlasIntel",
+      "party": "PSOE",
+      "delta": -0.05,
+      "without": 28.77
+    },
+    {
+      "pollster": "Ateneo del Dato",
+      "party": "PSOE",
+      "delta": -0.07,
+      "without": 28.75
+    },
+    {
+      "pollster": "40dB",
+      "party": "PSOE",
+      "delta": -0.14,
+      "without": 28.68
     },
     {
       "pollster": "Ipsos",
       "party": "PSOE",
-      "delta": 0.4,
-      "without": 28.6
+      "delta": -0.05,
+      "without": 28.77
     },
     {
       "pollster": "GAD3",
       "party": "PSOE",
-      "delta": 0.51,
-      "without": 28.71
+      "delta": 0.14,
+      "without": 28.96
     },
     {
       "pollster": "DYM",
       "party": "PSOE",
-      "delta": 0.43,
-      "without": 28.63
+      "delta": -0.02,
+      "without": 28.8
     },
     {
       "pollster": "PF Global",
       "party": "PSOE",
-      "delta": 0.43,
-      "without": 28.63
+      "delta": -0.04,
+      "without": 28.78
     }
   ],
   "caveat": "Sensibilidad descriptiva con el último sondeo de cada casa; no es un intervalo de confianza ni un pronóstico."

@@ -20,16 +20,19 @@ class ParticipacionTest(unittest.TestCase):
             self.assertTrue(r["fuente_url"].startswith("https://www.juntaelectoralcentral.es/"))
 
     def test_2023(self):
-        last = self.rows[-1]
-        self.assertEqual(last["eleccion"], "2023")
-        self.assertAlmostEqual(last["participacion"], 66.59, places=2)
+        row = next(r for r in self.rows if r["year"] == 2023)
+        self.assertEqual(row["eleccion"], "2023")
+        self.assertAlmostEqual(row["participacion"], 66.59, places=2)
 
     def test_extremes(self):
         self.assertAlmostEqual(max(r["participacion"] for r in self.rows), 79.97, places=2)
         self.assertAlmostEqual(min(r["participacion"] for r in self.rows), 66.23, places=2)
 
-    def test_no_2026(self):
-        self.assertFalse(any(r["year"] == 2026 for r in self.rows))
+    def test_2026(self):
+        row = self.rows[-1]
+        self.assertEqual(row["year"], 2026)
+        self.assertAlmostEqual(row["participacion"], 79.52, places=2)
+        self.assertTrue(row["fuente_url"].startswith("https://www.juntaelectoralcentral.es/"))
 
 
 if __name__ == "__main__":

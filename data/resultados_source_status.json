@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-30T02:30:05.670080+00:00",
+  "sources": [
+    {
+      "ok": false,
+      "status": 403,
+      "error": "HTTPError",
+      "kind": "oficial",
+      "url": "https://resultados.29neleccionesgenerales.es/"
+    },
+    {
+      "ok": false,
+      "status": 401,
+      "error": "HTTPError",
+      "kind": "intermediario",
+      "url": "https://api.generales29n.com/v1/congreso-2026-11/manifest.json"
+    }
+  ]
+}

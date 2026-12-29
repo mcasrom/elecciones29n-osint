@@ -1,16 +1,20 @@
 {
-  "generado": "2026-11-23 15:49 CET",
-  "n_polls": 36,
-  "n_houses": 14,
-  "n_pollsters": 14,
-  "n_polls_sin_cis": 36,
+  "generado": "2026-12-29 19:49 CET",
+  "n_polls": 26,
+  "n_houses": 16,
+  "n_pollsters": 16,
+  "n_polls_sin_cis": 26,
   "health": {
-    "status": "ok",
-    "n_polls": 36,
-    "n_polls_sin_cis": 36,
-    "n_pollsters": 14,
+    "status": "bad",
+    "n_polls": 26,
+    "n_polls_sin_cis": 26,
+    "n_pollsters": 16,
     "pollsters": [
       "40dB",
+      "Ateneo del Dato",
+      "AtlasIntel",
+      "Celeste-Tel",
+      "Convergent Opinión",
       "DYM",
       "GAD3",
       "GESOP",
@@ -18,20 +22,20 @@
       "Invymark",
       "Ipsos",
       "NC Report",
-      "PF Global",
       "Sigma Dos",
       "Sociométrica",
       "Sondaxe",
-      "Target Point",
-      "YouGov"
+      "Target Point"
     ],
-    "days_since_last": 0,
-    "sample_pct": 3,
+    "days_since_last": 36,
+    "sample_pct": 4,
     "sample_polls": 1,
-    "dispersion_iqr": 1.53,
-    "candidates_pending": 107,
-    "last_candidate_date": "2026-11-23",
-    "reasons": []
+    "dispersion_iqr": 1.45,
+    "candidates_pending": 157,
+    "last_candidate_date": "2026-12-10",
+    "reasons": [
+      "último sondeo hace 36 días (insuficiente)"
+    ]
   },
   "excluded_trackings": [
     "40dB tracking",
@@ -156,308 +160,328 @@
   "parties": [
     {
       "party": "PP",
-      "mean": 31.36,
-      "mean_simple": 31.35,
-      "median": 31.5,
-      "min": 29.3,
-      "max": 33.1,
-      "n": 36,
-      "mean_sin_cis": 31.36,
-      "median_sin_cis": 31.5,
-      "min_sin_cis": 29.3,
-      "max_sin_cis": 33.1,
-      "n_sin_cis": 36,
-      "mean_sin_cis_45d": 31.36,
-      "n_sin_cis_45d": 62,
-      "n_houses": 17,
-      "iqr": 1.45
+      "mean": 31.48,
+      "mean_simple": 31.46,
+      "median": 31.7,
+      "min": 29.1,
+      "max": 33.0,
+      "n": 26,
+      "mean_sin_cis": 31.48,
+      "median_sin_cis": 31.7,
+      "min_sin_cis": 29.1,
+      "max_sin_cis": 33.0,
+      "n_sin_cis": 26,
+      "mean_sin_cis_45d": 31.37,
+      "n_sin_cis_45d": 42,
+      "n_houses": 18,
+      "iqr": 1.32
     },
     {
       "party": "PSOE",
-      "mean": 28.2,
-      "mean_simple": 28.07,
-      "median": 27.85,
-      "min": 25.6,
+      "mean": 28.82,
+      "mean_simple": 28.82,
+      "median": 28.55,
+      "min": 27.2,
       "max": 31.6,
-      "n": 36,
-      "mean_sin_cis": 28.2,
-      "median_sin_cis": 27.85,
-      "min_sin_cis": 25.6,
+      "n": 26,
+      "mean_sin_cis": 28.82,
+      "median_sin_cis": 28.55,
+      "min_sin_cis": 27.2,
       "max_sin_cis": 31.6,
-      "n_sin_cis": 36,
-      "mean_sin_cis_45d": 27.9,
-      "n_sin_cis_45d": 62,
-      "n_houses": 17,
-      "iqr": 1.6
+      "n_sin_cis": 26,
+      "mean_sin_cis_45d": 28.41,
+      "n_sin_cis_45d": 42,
+      "n_houses": 18,
+      "iqr": 1.57
     },
     {
       "party": "VOX",
-      "mean": 18.45,
-      "mean_simple": 18.54,
-      "median": 18.5,
+      "mean": 18.12,
+      "mean_simple": 18.14,
+      "median": 18.05,
       "min": 16.9,
-      "max": 20.3,
-      "n": 36,
-      "mean_sin_cis": 18.45,
-      "median_sin_cis": 18.5,
+      "max": 19.8,
+      "n": 26,
+      "mean_sin_cis": 18.12,
+      "median_sin_cis": 18.05,
       "min_sin_cis": 16.9,
-      "max_sin_cis": 20.3,
-      "n_sin_cis": 36,
-      "mean_sin_cis_45d": 18.57,
-      "n_sin_cis_45d": 62,
-      "n_houses": 17,
-      "iqr": 1.6
+      "max_sin_cis": 19.8,
+      "n_sin_cis": 26,
+      "mean_sin_cis_45d": 18.37,
+      "n_sin_cis_45d": 42,
+      "n_houses": 18,
+      "iqr": 1.2
     },
     {
       "party": "Otros",
-      "mean": 12.92,
-      "mean_simple": 13.09,
-      "median": 13.2,
+      "mean": 12.73,
+      "mean_simple": 12.85,
+      "median": 13.0,
       "min": 1.0,
       "max": 16.0,
-      "n": 36,
-      "mean_sin_cis": 12.92,
-      "median_sin_cis": 13.2,
+      "n": 26,
+      "mean_sin_cis": 12.73,
+      "median_sin_cis": 13.0,
       "min_sin_cis": 1.0,
       "max_sin_cis": 16.0,
-      "n_sin_cis": 36,
-      "mean_sin_cis_45d": 12.61,
-      "n_sin_cis_45d": 62,
-      "n_houses": 17,
-      "iqr": 1.6
+      "n_sin_cis": 26,
+      "mean_sin_cis_45d": 12.93,
+      "n_sin_cis_45d": 42,
+      "n_houses": 18,
+      "iqr": 1.72
     },
     {
       "party": "SUMAR",
-      "mean": 6.65,
+      "mean": 6.64,
       "mean_simple": 6.64,
       "median": 6.85,
       "min": 5.3,
-      "max": 9.2,
-      "n": 36,
-      "mean_sin_cis": 6.65,
+      "max": 8.1,
+      "n": 26,
+      "mean_sin_cis": 6.64,
       "median_sin_cis": 6.85,
       "min_sin_cis": 5.3,
-      "max_sin_cis": 9.2,
-      "n_sin_cis": 36,
-      "mean_sin_cis_45d": 6.65,
-      "n_sin_cis_45d": 62,
-      "n_houses": 17,
-      "iqr": 1.4
+      "max_sin_cis": 8.1,
+      "n_sin_cis": 26,
+      "mean_sin_cis_45d": 6.66,
+      "n_sin_cis_45d": 42,
+      "n_houses": 18,
+      "iqr": 1.42
     },
     {
       "party": "SAF",
-      "mean": 1.66,
-      "mean_simple": 1.66,
-      "median": 1.7,
+      "mean": 1.62,
+      "mean_simple": 1.61,
+      "median": 1.75,
       "min": 0.4,
-      "max": 3.0,
-      "n": 19,
-      "mean_sin_cis": 1.66,
-      "median_sin_cis": 1.7,
+      "max": 2.2,
+      "n": 14,
+      "mean_sin_cis": 1.62,
+      "median_sin_cis": 1.75,
       "min_sin_cis": 0.4,
-      "max_sin_cis": 3.0,
-      "n_sin_cis": 19,
-      "mean_sin_cis_45d": 1.69,
-      "n_sin_cis_45d": 29,
-      "n_houses": 10,
-      "iqr": 0.62
+      "max_sin_cis": 2.2,
+      "n_sin_cis": 14,
+      "mean_sin_cis_45d": 1.72,
+      "n_sin_cis_45d": 23,
+      "n_houses": 12,
+      "iqr": 0.68
     },
     {
       "party": "PODEMOS",
-      "mean": 1.18,
-      "mean_simple": 1.23,
-      "median": 1.1,
-      "min": 0.7,
-      "max": 2.2,
-      "n": 30,
-      "mean_sin_cis": 1.18,
-      "median_sin_cis": 1.1,
-      "min_sin_cis": 0.7,
-      "max_sin_cis": 2.2,
-      "n_sin_cis": 30,
-      "mean_sin_cis_45d": 1.33,
-      "n_sin_cis_45d": 56,
-      "n_houses": 14,
-      "iqr": 0.88
+      "mean": 0.93,
+      "mean_simple": 0.94,
+      "median": 0.95,
+      "min": 0.6,
+      "max": 1.5,
+      "n": 20,
+      "mean_sin_cis": 0.93,
+      "median_sin_cis": 0.95,
+      "min_sin_cis": 0.6,
+      "max_sin_cis": 1.5,
+      "n_sin_cis": 20,
+      "mean_sin_cis_45d": 1.1,
+      "n_sin_cis_45d": 35,
+      "n_houses": 15,
+      "iqr": 0.6
     }
   ],
   "fa_aggregate_visible": true,
   "weights": {
     "window_days": 14,
-    "extended": false,
-    "total_polls": 36,
-    "total_weight": 28.339,
+    "extended": true,
+    "total_polls": 26,
+    "total_weight": 2.0392,
     "top_source": "Onda Cero",
     "top_source_share_pct": 40.0,
     "sources": [
       {
         "source": "Onda Cero",
-        "weight": 11.3351,
-        "n_polls": 34,
-        "n_houses": 13,
+        "weight": 0.8155,
+        "n_polls": 24,
+        "n_houses": 14,
         "share_pct": 40.0
       },
       {
         "source": "Otras fuentes",
-        "weight": 8.8612,
+        "weight": 0.6494,
         "n_polls": 1,
         "n_houses": 1,
-        "share_pct": 31.3
+        "share_pct": 31.8
       },
       {
         "source": "Electomanía",
-        "weight": 8.1422,
+        "weight": 0.5741,
         "n_polls": 1,
-        "n_houses": 0,
-        "share_pct": 28.7
+        "n_houses": 1,
+        "share_pct": 28.2
       }
     ],
     "effective_sources": 2.94,
     "top_house": "GAD3",
-    "top_share_pct": 31.3,
+    "top_share_pct": 31.8,
     "houses": [
       {
         "pollster": "GAD3",
         "source": "Otras fuentes",
-        "weight": 8.8612,
+        "weight": 0.6494,
         "n_polls": 1,
         "last_date": "2026-11-22",
         "sample": 1501,
         "n_parties": 5,
-        "share_pct": 31.3
+        "share_pct": 31.8
       },
       {
         "pollster": "Sociométrica",
-        "source": "Onda Cero",
-        "weight": 8.5841,
+        "source": "Electomanía",
+        "weight": 0.6188,
         "n_polls": 3,
-        "last_date": "2026-11-22",
+        "last_date": "2026-11-23",
         "sample": null,
         "n_parties": 7,
         "share_pct": 30.3
       },
       {
-        "pollster": "Sigma Dos",
-        "source": "Onda Cero",
-        "weight": 2.3135,
-        "n_polls": 7,
-        "last_date": "2026-11-22",
-        "sample": null,
-        "n_parties": 6,
-        "share_pct": 8.2
-      },
-      {
         "pollster": "Sondaxe",
         "source": "Onda Cero",
-        "weight": 2.1287,
-        "n_polls": 6,
+        "weight": 0.1341,
+        "n_polls": 4,
         "last_date": "2026-11-23",
         "sample": null,
         "n_parties": 7,
-        "share_pct": 7.5
+        "share_pct": 6.6
+      },
+      {
+        "pollster": "Sigma Dos",
+        "source": "Onda Cero",
+        "weight": 0.1341,
+        "n_polls": 4,
+        "last_date": "2026-11-23",
+        "sample": null,
+        "n_parties": 6,
+        "share_pct": 6.6
       },
       {
         "pollster": "40dB",
         "source": "Onda Cero",
-        "weight": 2.0325,
-        "n_polls": 6,
+        "weight": 0.0995,
+        "n_polls": 3,
         "last_date": "2026-11-23",
         "sample": null,
         "n_parties": 7,
-        "share_pct": 7.2
+        "share_pct": 4.9
       },
       {
         "pollster": "Target Point",
         "source": "Onda Cero",
-        "weight": 0.7091,
-        "n_polls": 2,
+        "weight": 0.0371,
+        "n_polls": 1,
         "last_date": "2026-11-23",
         "sample": null,
         "n_parties": 7,
-        "share_pct": 2.5
+        "share_pct": 1.8
       },
       {
         "pollster": "NC Report",
         "source": "Onda Cero",
-        "weight": 0.7091,
-        "n_polls": 2,
+        "weight": 0.0371,
+        "n_polls": 1,
         "last_date": "2026-11-23",
         "sample": null,
         "n_parties": 6,
-        "share_pct": 2.5
+        "share_pct": 1.8
       },
       {
         "pollster": "IMOP",
         "source": "Onda Cero",
-        "weight": 0.7091,
-        "n_polls": 2,
+        "weight": 0.0371,
+        "n_polls": 1,
         "last_date": "2026-11-23",
         "sample": null,
         "n_parties": 7,
-        "share_pct": 2.5
-      },
-      {
-        "pollster": "DYM",
-        "source": "Onda Cero",
-        "weight": 0.5878,
-        "n_polls": 2,
-        "last_date": "2026-11-22",
-        "sample": null,
-        "n_parties": 7,
-        "share_pct": 2.1
+        "share_pct": 1.8
       },
       {
         "pollster": "GESOP",
         "source": "Onda Cero",
-        "weight": 0.4389,
+        "weight": 0.0371,
         "n_polls": 1,
         "last_date": "2026-11-23",
         "sample": null,
         "n_parties": 7,
-        "share_pct": 1.5
-      },
-      {
-        "pollster": "Ipsos",
-        "source": "Onda Cero",
-        "weight": 0.4095,
-        "n_polls": 1,
-        "last_date": "2026-11-22",
-        "sample": null,
-        "n_parties": 7,
-        "share_pct": 1.4
-      },
-      {
-        "pollster": "PF Global",
-        "source": "Onda Cero",
-        "weight": 0.3327,
-        "n_polls": 1,
-        "last_date": "2026-11-19",
-        "sample": null,
-        "n_parties": 7,
-        "share_pct": 1.2
+        "share_pct": 1.8
       },
       {
         "pollster": "Invymark",
         "source": "Onda Cero",
-        "weight": 0.2702,
+        "weight": 0.0371,
         "n_polls": 1,
-        "last_date": "2026-11-16",
+        "last_date": "2026-11-23",
         "sample": null,
         "n_parties": 5,
-        "share_pct": 1.0
+        "share_pct": 1.8
       },
       {
-        "pollster": "YouGov",
+        "pollster": "Convergent Opinión",
         "source": "Onda Cero",
-        "weight": 0.2521,
+        "weight": 0.0371,
         "n_polls": 1,
-        "last_date": "2026-11-15",
+        "last_date": "2026-11-23",
         "sample": null,
-        "n_parties": 6,
-        "share_pct": 0.9
+        "n_parties": 5,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "Celeste-Tel",
+        "source": "Onda Cero",
+        "weight": 0.0371,
+        "n_polls": 1,
+        "last_date": "2026-11-23",
+        "sample": null,
+        "n_parties": 7,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "AtlasIntel",
+        "source": "Onda Cero",
+        "weight": 0.0371,
+        "n_polls": 1,
+        "last_date": "2026-11-23",
+        "sample": null,
+        "n_parties": 7,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "Ateneo del Dato",
+        "source": "Onda Cero",
+        "weight": 0.0371,
+        "n_polls": 1,
+        "last_date": "2026-11-23",
+        "sample": null,
+        "n_parties": 7,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "Ipsos",
+        "source": "Onda Cero",
+        "weight": 0.0346,
+        "n_polls": 1,
+        "last_date": "2026-11-22",
+        "sample": null,
+        "n_parties": 7,
+        "share_pct": 1.7
+      },
+      {
+        "pollster": "DYM",
+        "source": "Onda Cero",
+        "weight": 0.0346,
+        "n_polls": 1,
+        "last_date": "2026-11-22",
+        "sample": null,
+        "n_parties": 7,
+        "share_pct": 1.7
       }
     ],
-    "effective_houses": 4.75,
+    "effective_houses": 4.82,
     "polls": [
       {
         "pollster": "GAD3",
@@ -465,9 +489,9 @@
         "date": "2026-11-22",
         "sample": 1501,
         "kind": "standard",
-        "weight": 8.8612,
+        "weight": 0.6494,
         "n_parties": 5,
-        "share_pct": 31.3
+        "share_pct": 31.8
       },
       {
         "pollster": "Sociométrica",
@@ -475,9 +499,9 @@
         "date": "2026-11-21",
         "sample": null,
         "kind": "tracking",
-        "weight": 8.1422,
+        "weight": 0.5741,
         "n_parties": 5,
-        "share_pct": 28.7
+        "share_pct": 28.2
       },
       {
         "pollster": "Target Point",
@@ -485,9 +509,9 @@
         "date": "2026-11-23",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4389,
+        "weight": 0.0371,
         "n_parties": 7,
-        "share_pct": 1.5
+        "share_pct": 1.8
       },
       {
         "pollster": "Sondaxe",
@@ -495,9 +519,9 @@
         "date": "2026-11-23",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4389,
+        "weight": 0.0371,
         "n_parties": 7,
-        "share_pct": 1.5
+        "share_pct": 1.8
       },
       {
         "pollster": "NC Report",
@@ -505,9 +529,9 @@
         "date": "2026-11-23",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4389,
+        "weight": 0.0371,
         "n_parties": 6,
-        "share_pct": 1.5
+        "share_pct": 1.8
       },
       {
         "pollster": "IMOP",
@@ -515,9 +539,9 @@
         "date": "2026-11-23",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4389,
-        "n_parties": 5,
-        "share_pct": 1.5
+        "weight": 0.0371,
+        "n_parties": 7,
+        "share_pct": 1.8
       },
       {
         "pollster": "GESOP",
@@ -525,9 +549,9 @@
         "date": "2026-11-23",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4389,
+        "weight": 0.0371,
         "n_parties": 7,
-        "share_pct": 1.5
+        "share_pct": 1.8
       },
       {
         "pollster": "40dB",
@@ -535,9 +559,69 @@
         "date": "2026-11-23",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4389,
+        "weight": 0.0371,
         "n_parties": 7,
-        "share_pct": 1.5
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "Sigma Dos",
+        "source": "Onda Cero",
+        "date": "2026-11-23",
+        "sample": null,
+        "kind": "tracking",
+        "weight": 0.0371,
+        "n_parties": 6,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "Invymark",
+        "source": "Onda Cero",
+        "date": "2026-11-23",
+        "sample": null,
+        "kind": "tracking",
+        "weight": 0.0371,
+        "n_parties": 5,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "Convergent Opinión",
+        "source": "Onda Cero",
+        "date": "2026-11-23",
+        "sample": null,
+        "kind": "tracking",
+        "weight": 0.0371,
+        "n_parties": 5,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "Celeste-Tel",
+        "source": "Onda Cero",
+        "date": "2026-11-23",
+        "sample": null,
+        "kind": "tracking",
+        "weight": 0.0371,
+        "n_parties": 7,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "AtlasIntel",
+        "source": "Onda Cero",
+        "date": "2026-11-23",
+        "sample": null,
+        "kind": "tracking",
+        "weight": 0.0371,
+        "n_parties": 7,
+        "share_pct": 1.8
+      },
+      {
+        "pollster": "Ateneo del Dato",
+        "source": "Onda Cero",
+        "date": "2026-11-23",
+        "sample": null,
+        "kind": "tracking",
+        "weight": 0.0371,
+        "n_parties": 7,
+        "share_pct": 1.8
       },
       {
         "pollster": "Sondaxe",
@@ -545,9 +629,9 @@
         "date": "2026-11-22",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4095,
+        "weight": 0.0346,
         "n_parties": 5,
-        "share_pct": 1.4
+        "share_pct": 1.7
       },
       {
         "pollster": "Sigma Dos",
@@ -555,9 +639,9 @@
         "date": "2026-11-22",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4095,
+        "weight": 0.0346,
         "n_parties": 6,
-        "share_pct": 1.4
+        "share_pct": 1.7
       },
       {
         "pollster": "Ipsos",
@@ -565,9 +649,9 @@
         "date": "2026-11-22",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4095,
+        "weight": 0.0346,
         "n_parties": 7,
-        "share_pct": 1.4
+        "share_pct": 1.7
       },
       {
         "pollster": "DYM",
@@ -575,9 +659,9 @@
         "date": "2026-11-22",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.4095,
+        "weight": 0.0346,
         "n_parties": 7,
-        "share_pct": 1.4
+        "share_pct": 1.7
       },
       {
         "pollster": "Sondaxe",
@@ -585,9 +669,9 @@
         "date": "2026-11-21",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.3821,
+        "weight": 0.0323,
         "n_parties": 5,
-        "share_pct": 1.3
+        "share_pct": 1.6
       },
       {
         "pollster": "Sigma Dos",
@@ -595,9 +679,9 @@
         "date": "2026-11-21",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.3821,
+        "weight": 0.0323,
         "n_parties": 6,
-        "share_pct": 1.3
+        "share_pct": 1.6
       },
       {
         "pollster": "40dB",
@@ -605,9 +689,9 @@
         "date": "2026-11-21",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.3821,
+        "weight": 0.0323,
         "n_parties": 7,
-        "share_pct": 1.3
+        "share_pct": 1.6
       },
       {
         "pollster": "Sondaxe",
@@ -615,9 +699,9 @@
         "date": "2026-11-20",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.3565,
+        "weight": 0.0301,
         "n_parties": 6,
-        "share_pct": 1.3
+        "share_pct": 1.5
       },
       {
         "pollster": "Sigma Dos",
@@ -625,9 +709,9 @@
         "date": "2026-11-20",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.3565,
+        "weight": 0.0301,
         "n_parties": 6,
-        "share_pct": 1.3
+        "share_pct": 1.5
       },
       {
         "pollster": "40dB",
@@ -635,189 +719,29 @@
         "date": "2026-11-20",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.3565,
+        "weight": 0.0301,
         "n_parties": 7,
-        "share_pct": 1.3
+        "share_pct": 1.5
       },
       {
-        "pollster": "Sigma Dos",
+        "pollster": "Sociométrica",
         "source": "Onda Cero",
-        "date": "2026-11-19",
+        "date": "2026-11-23",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.3327,
-        "n_parties": 6,
-        "share_pct": 1.2
-      },
-      {
-        "pollster": "PF Global",
-        "source": "Onda Cero",
-        "date": "2026-11-19",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.3327,
+        "weight": 0.0231,
         "n_parties": 7,
-        "share_pct": 1.2
-      },
-      {
-        "pollster": "40dB",
-        "source": "Onda Cero",
-        "date": "2026-11-19",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.3327,
-        "n_parties": 7,
-        "share_pct": 1.2
-      },
-      {
-        "pollster": "Sigma Dos",
-        "source": "Onda Cero",
-        "date": "2026-11-18",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.3104,
-        "n_parties": 6,
         "share_pct": 1.1
       },
       {
-        "pollster": "Sondaxe",
-        "source": "Onda Cero",
-        "date": "2026-11-17",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2896,
-        "n_parties": 7,
-        "share_pct": 1.0
-      },
-      {
         "pollster": "Sociométrica",
         "source": "Onda Cero",
         "date": "2026-11-22",
         "sample": null,
         "kind": "tracking",
-        "weight": 0.2735,
+        "weight": 0.0216,
         "n_parties": 7,
-        "share_pct": 1.0
-      },
-      {
-        "pollster": "Target Point",
-        "source": "Onda Cero",
-        "date": "2026-11-16",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2702,
-        "n_parties": 7,
-        "share_pct": 1.0
-      },
-      {
-        "pollster": "Sigma Dos",
-        "source": "Onda Cero",
-        "date": "2026-11-16",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2702,
-        "n_parties": 6,
-        "share_pct": 1.0
-      },
-      {
-        "pollster": "NC Report",
-        "source": "Onda Cero",
-        "date": "2026-11-16",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2702,
-        "n_parties": 6,
-        "share_pct": 1.0
-      },
-      {
-        "pollster": "Invymark",
-        "source": "Onda Cero",
-        "date": "2026-11-16",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2702,
-        "n_parties": 5,
-        "share_pct": 1.0
-      },
-      {
-        "pollster": "IMOP",
-        "source": "Onda Cero",
-        "date": "2026-11-16",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2702,
-        "n_parties": 7,
-        "share_pct": 1.0
-      },
-      {
-        "pollster": "40dB",
-        "source": "Onda Cero",
-        "date": "2026-11-16",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2702,
-        "n_parties": 7,
-        "share_pct": 1.0
-      },
-      {
-        "pollster": "YouGov",
-        "source": "Onda Cero",
-        "date": "2026-11-15",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2521,
-        "n_parties": 6,
-        "share_pct": 0.9
-      },
-      {
-        "pollster": "Sondaxe",
-        "source": "Onda Cero",
-        "date": "2026-11-15",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2521,
-        "n_parties": 7,
-        "share_pct": 0.9
-      },
-      {
-        "pollster": "Sigma Dos",
-        "source": "Onda Cero",
-        "date": "2026-11-15",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2521,
-        "n_parties": 6,
-        "share_pct": 0.9
-      },
-      {
-        "pollster": "40dB",
-        "source": "Onda Cero",
-        "date": "2026-11-15",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.2521,
-        "n_parties": 7,
-        "share_pct": 0.9
-      },
-      {
-        "pollster": "DYM",
-        "source": "Onda Cero",
-        "date": "2026-11-10",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.1783,
-        "n_parties": 7,
-        "share_pct": 0.6
-      },
-      {
-        "pollster": "Sociométrica",
-        "source": "Onda Cero",
-        "date": "2026-11-15",
-        "sample": null,
-        "kind": "tracking",
-        "weight": 0.1684,
-        "n_parties": 7,
-        "share_pct": 0.6
+        "share_pct": 1.1
       }
     ],
     "caps": {
@@ -845,10 +769,37 @@
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
+      "pollster": "Sociométrica",
+      "date": "2026-11-23",
+      "pp": 32.4,
+      "psoe": 29.0,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
+      "pollster": "Sigma Dos",
+      "date": "2026-11-23",
+      "pp": 31.9,
+      "psoe": 28.6,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
       "pollster": "NC Report",
       "date": "2026-11-23",
       "pp": 32.3,
       "psoe": 27.2,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
+      "pollster": "Invymark",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 28.7,
       "sample": null,
       "nota": null,
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
@@ -872,28 +823,46 @@
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
+      "pollster": "Convergent Opinión",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 29.3,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
+      "pollster": "Celeste-Tel",
+      "date": "2026-11-23",
+      "pp": 32.2,
+      "psoe": 28.1,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
+      "pollster": "AtlasIntel",
+      "date": "2026-11-23",
+      "pp": 29.1,
+      "psoe": 29.8,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
+      "pollster": "Ateneo del Dato",
+      "date": "2026-11-23",
+      "pp": 32.1,
+      "psoe": 30.8,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
       "pollster": "40dB",
       "date": "2026-11-23",
       "pp": 31.8,
       "psoe": 30.9,
-      "sample": null,
-      "nota": null,
-      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
-    },
-    {
-      "pollster": "Sociométrica",
-      "date": "2026-11-22",
-      "pp": 32.1,
-      "psoe": 28.7,
-      "sample": null,
-      "nota": null,
-      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
-    },
-    {
-      "pollster": "Sigma Dos",
-      "date": "2026-11-22",
-      "pp": 31.7,
-      "psoe": 28.3,
       "sample": null,
       "nota": null,
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
@@ -935,15 +904,6 @@
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
-      "pollster": "Invymark",
-      "date": "2026-11-16",
-      "pp": 32.2,
-      "psoe": 28.2,
-      "sample": null,
-      "nota": null,
-      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
-    },
-    {
       "pollster": "YouGov",
       "date": "2026-11-15",
       "pp": 29.6,
@@ -951,33 +911,6 @@
       "sample": null,
       "nota": null,
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
-    },
-    {
-      "pollster": "Ateneo del Dato",
-      "date": "2026-11-08",
-      "pp": 31.5,
-      "psoe": 28.6,
-      "sample": null,
-      "nota": null,
-      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
-    },
-    {
-      "pollster": "Celeste-Tel",
-      "date": "2026-11-06",
-      "pp": 31.4,
-      "psoe": 25.7,
-      "sample": null,
-      "nota": null,
-      "url": "https://electomania.es/encuesta-celeste-tel-6-nov-pp-y-vox-lograrian-la-absolutisima/"
-    },
-    {
-      "pollster": "CIS",
-      "date": "2026-10-14",
-      "pp": 22.2,
-      "psoe": 34.0,
-      "sample": 5025,
-      "nota": "estimación de voto",
-      "url": "https://www.cis.es/documents/d/guest/3582_estimacion-pdf"
     }
   ],
   "house_latest_sorted": [
@@ -1000,6 +933,15 @@
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
+      "pollster": "Sociométrica",
+      "date": "2026-11-23",
+      "pp": 32.4,
+      "psoe": 29.0,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
       "pollster": "NC Report",
       "date": "2026-11-23",
       "pp": 32.3,
@@ -1009,19 +951,28 @@
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
-      "pollster": "Invymark",
-      "date": "2026-11-16",
+      "pollster": "Celeste-Tel",
+      "date": "2026-11-23",
       "pp": 32.2,
-      "psoe": 28.2,
+      "psoe": 28.1,
       "sample": null,
       "nota": null,
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
-      "pollster": "Sociométrica",
-      "date": "2026-11-22",
+      "pollster": "Ateneo del Dato",
+      "date": "2026-11-23",
       "pp": 32.1,
-      "psoe": 28.7,
+      "psoe": 30.8,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
+    },
+    {
+      "pollster": "Sigma Dos",
+      "date": "2026-11-23",
+      "pp": 31.9,
+      "psoe": 28.6,
       "sample": null,
       "nota": null,
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
@@ -1045,15 +996,6 @@
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
-      "pollster": "Sigma Dos",
-      "date": "2026-11-22",
-      "pp": 31.7,
-      "psoe": 28.3,
-      "sample": null,
-      "nota": null,
-      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
-    },
-    {
       "pollster": "Target Point",
       "date": "2026-11-23",
       "pp": 31.5,
@@ -1063,22 +1005,22 @@
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
-      "pollster": "Ateneo del Dato",
-      "date": "2026-11-08",
+      "pollster": "Invymark",
+      "date": "2026-11-23",
       "pp": 31.5,
-      "psoe": 28.6,
+      "psoe": 28.7,
       "sample": null,
       "nota": null,
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
-      "pollster": "Celeste-Tel",
-      "date": "2026-11-06",
-      "pp": 31.4,
-      "psoe": 25.7,
+      "pollster": "Convergent Opinión",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 29.3,
       "sample": null,
       "nota": null,
-      "url": "https://electomania.es/encuesta-celeste-tel-6-nov-pp-y-vox-lograrian-la-absolutisima/"
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
       "pollster": "Sondaxe",
@@ -1126,13 +1068,13 @@
       "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     },
     {
-      "pollster": "CIS",
-      "date": "2026-10-14",
-      "pp": 22.2,
-      "psoe": 34.0,
-      "sample": 5025,
-      "nota": "estimación de voto",
-      "url": "https://www.cis.es/documents/d/guest/3582_estimacion-pdf"
+      "pollster": "AtlasIntel",
+      "date": "2026-11-23",
+      "pp": 29.1,
+      "psoe": 29.8,
+      "sample": null,
+      "nota": null,
+      "url": "https://www.ondacero.es/elecciones/generales/encuestas/"
     }
   ],
   "nota": "Sensibilidad y dispersion del dato; no es una puntuacion ni un pronostico."

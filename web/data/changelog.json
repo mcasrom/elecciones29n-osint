@@ -1,569 +1,5 @@
 [
   {
-    "build": "202611050715",
-    "date": "2026-11-05",
-    "commit": "0976bf0",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "376ca7342121483a6124bf79708e27e1161570507c4a3d8f4ea57bf8180365ec"
-  },
-  {
-    "build": "202611051640",
-    "date": "2026-11-05",
-    "commit": "9aabf59",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "c7490a8c5a10c480ff6ed2a471576a10c56b7b6634e6b0f7481b620feaded3e5"
-  },
-  {
-    "build": "202611051655",
-    "date": "2026-11-05",
-    "commit": "a41d810",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "fcdae4f1344853e4cdb1dbff3c15b4a40859dfd4665f12c765746e877bcf2377"
-  },
-  {
-    "build": "202611051700",
-    "date": "2026-11-05",
-    "commit": "c1c818f",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "df03e810cd9e7ae0bd2e19f84597112aa736d3de8021220bd9d1b5affe608961"
-  },
-  {
-    "build": "202611051851",
-    "date": "2026-11-05",
-    "commit": "f86b173",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "300fddd8f37c0e1c3681c96170a5cff610a9b9315b20f78c10e8a82cf51d3085"
-  },
-  {
-    "build": "202611051907",
-    "date": "2026-11-05",
-    "commit": "149eaee",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "d30a19b224e0dfd9e644c8bf97ab66f4cafea7753f7d0be23aab7cfcf731f66d"
-  },
-  {
-    "build": "202611051914",
-    "date": "2026-11-05",
-    "commit": "5cc4cfa",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "a3b65c7afa47fa99b7c6c53c00f216a5f93d88114f1b5a52469c88f9aca4a8b8"
-  },
-  {
-    "build": "202611051924",
-    "date": "2026-11-05",
-    "commit": "ae014e9",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "63c97cb8528475316d955cc99d2614a4079e719a510750c367f530c3658836d1"
-  },
-  {
-    "build": "202611051949",
-    "date": "2026-11-05",
-    "commit": "d181e26",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "a9c9776c904d31ad04db36ad0587f1e552ce6f045c1123824a4e31e13cb8eddf"
-  },
-  {
-    "build": "202611052006",
-    "date": "2026-11-05",
-    "commit": "93bd03a",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "f8737e1b2b5163baffaf8a403a7d5479b50ac61c5bd2b84866498821c28596e8"
-  },
-  {
-    "build": "202611052041",
-    "date": "2026-11-05",
-    "commit": "36fd126",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "d9b41f7b8d885530269279f020323bb142dd9080afff4835d9511b25ec6eda60"
-  },
-  {
-    "build": "202611052042",
-    "date": "2026-11-05",
-    "commit": "2f3da38",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "877ff1b86f6249663fc210f6783fb74872643ecc45110be98b75987140c2f79f"
-  },
-  {
-    "build": "202611052046",
-    "date": "2026-11-05",
-    "commit": "c092c90",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "caa42fbef3c133d9164a051f614c72d3409ed2f9d3ebc64bb9854a34d1a91d62"
-  },
-  {
-    "build": "202611052048",
-    "date": "2026-11-05",
-    "commit": "7343b85",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "ad7a450d9133547660e63dfb33195d90b8075ba3708e9492a8d8085e4e2de2b3"
-  },
-  {
-    "build": "202611052049",
-    "date": "2026-11-05",
-    "commit": "9569440",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "4ba8c035cf8b9a6343715762bd96945f9749b96f07efcd1b3e6ff6b39c0d7e4e",
-      "data/robustez.json": "ae234b72b17d0ec33d812add56c855a194cda88bc0eadbc3e4d8a88851152fd4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "80751ee65036f0f9ca2cfe72c13228bd6c043f12a9b812fb074bb086e2b1f9c0"
-  },
-  {
-    "build": "202611060715",
-    "date": "2026-11-06",
-    "commit": "0063526",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "e1850a1ab867d089eece328bcd383923e82f04e5e716141afc031a9607126ea2",
-      "data/robustez.json": "4cc74f0d06882fd64a5a39f21a28476f13edc10dd5546635fdd043c7b198fb06",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "0d4fafeec7e9ac775526b0679449bed7fc07300d458f96b98931dafb1e5b9b62"
-  },
-  {
-    "build": "202611060959",
-    "date": "2026-11-06",
-    "commit": "0063526",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "5ca234a65c0810d0cfdc64faf3e5d0140c3d10b9f081b835b7e9fc540fd88372",
-      "data/robustez.json": "a03e0b88688f75881114ddc584464680a5fd8b9df8511377f413969afc3ac932",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "6bb81a0c94cd8d29c64f1cbf1267e6c89fa8cdd90cac42cd86c71b78fc40c644"
-  },
-  {
-    "build": "202611061000",
-    "date": "2026-11-06",
-    "commit": "0063526",
-    "n_polls": 12,
-    "files": {
-      "data/latest.json": "71a96a8caa14d103b325e69523e06a25af11156bf61e0709cf5a272585f519e8",
-      "data/robustez.json": "973283890bd9cf25b46db93410fe4157158d324226b71c5d051d56716cbfae23",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "7acd898fa3ef7e32f9dbaefca1480525bac13e2b6cda548cca09c9f12707eae1"
-  },
-  {
-    "build": "202611061017",
-    "date": "2026-11-06",
-    "commit": "468561b",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "48408b0edc50602b75676aa1d631caf875ab40f0272c553a5b7568a5f00eb274",
-      "data/robustez.json": "e72b53ac029d2d30e2259478f77a5ef162ed3aceabbf94db61b53a6d628b8629",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "978e61cfa70e87580c9f8acf408ff7193e01a6f4ff54b972824a9ff2ce6e7b9e"
-  },
-  {
-    "build": "202611061019",
-    "date": "2026-11-06",
-    "commit": "468561b",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "789e34f6759d246141ed8e07eb55358ac4219db9383459ddb0ec062c1c7ce2d6",
-      "data/robustez.json": "19565dcf9c8e5e9c79e97f0f74d509202c16571b5345a505b5e5f68a92cb5714",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "5d201841a114c614c94cc7611fa012020be2ea50d957893a5832a48b89849807"
-  },
-  {
-    "build": "202611061020",
-    "date": "2026-11-06",
-    "commit": "468561b",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "6b5b643b37d2b800623579a88901431e44bb4df974e3109218bf3f922bb09ab1",
-      "data/robustez.json": "cf1831e10812f3d9819ca691be46ac60c29d10a7f960440d4d916b2eb83510c4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "5a201655068faf9498611350fb54ed2eb3a7719a9dcce7d79307aee30c7f8a94"
-  },
-  {
-    "build": "202611070715",
-    "date": "2026-11-07",
-    "commit": "f08f716",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "ced6ed5423341249036bffa6788df44581f72f135baca119be18b39e5d20d5d2",
-      "data/robustez.json": "06b14a00aaa30955f4050c2c4aa1cc44a986e4eeeceb0d1e1afd0151f4600521",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "dbfead1ae7a71d86068b5c157c265a01b4f9b54385c810b9eee04e5df6935aae"
-  },
-  {
-    "build": "202611071516",
-    "date": "2026-11-07",
-    "commit": "f08f716",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "0373e0af760d9dd3df49f999ebf5cd114f1322f287442bab0f0f74a8516031fa",
-      "data/robustez.json": "74105e72cebfc0eddc8d909bb6a7bb2ffc09743fa1a7c0c8d90eaa6c9136fde3",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "016a0af45c9675a271474613dac0b6fa2fc0838672b07f295d1c51cacc090487"
-  },
-  {
-    "build": "202611080715",
-    "date": "2026-11-08",
-    "commit": "5c802d1",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "3aa5fdf6814967dc1a83e01dcc6aec8afc8b25bec5b4083e87a56d69fb3e43fd",
-      "data/robustez.json": "a385d23723a50ed9354c2eec0d706ece4a05a550ca9eb895e7ac2999b5d52689",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "73a891456bb0e5db74bb25cd5cb3df2650d45b5dfa4989adb3fff7d14225234a"
-  },
-  {
-    "build": "202611081515",
-    "date": "2026-11-08",
-    "commit": "5c802d1",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "97592c3cad785ee598fbe4275f0496f9acdf6fa9aee6b673a8183ae5b8990b8f",
-      "data/robustez.json": "6e862e4c6c1ca3dbabf0d085eb17a437f9e992da9118c588ce54cc50f580922a",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "9d8c61c98e7998b48dd2cc8a8b51f163c947972f327df5c6181e026db4296c74"
-  },
-  {
-    "build": "202611081532",
-    "date": "2026-11-08",
-    "commit": "5c802d1",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "fb7e9ed060192e07fe5e2f2ed7a7ec7e37516fd216048d2b2f2bb8856e8ee77c",
-      "data/robustez.json": "19b1e104a04d1b4f106b19c83285559623329d40da993110dd5b8812195e2a72",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "fc076dd14716e7e8e2d65def2744df126882fd35ba162267349702066f729be2"
-  },
-  {
-    "build": "202611081534",
-    "date": "2026-11-08",
-    "commit": "5c802d1",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "20f69347f8ac7af7a019e48662e7abfef5dca100cd2c1dd6b57a1178908eab63",
-      "data/robustez.json": "25a08eb7434a5a2bc2fac16dc75d13680a499319e20dfb8dd8faa1f6cacb28a9",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "2e6e8bf8143415da1ce4eeec4b896031d4dc2d9692049d69ce555de9609845db"
-  },
-  {
-    "build": "202611081536",
-    "date": "2026-11-08",
-    "commit": "5c802d1",
-    "n_polls": 9,
-    "files": {
-      "data/latest.json": "9c92c3d46e126e82c18f640979a6de2dfc3940dabf50ebe1fc07002ac87c0a52",
-      "data/robustez.json": "0a716f35ef0a3f4cf7dafa77aeb6585b31cd32420f54abd39fae6c95acec5ec3",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "3155d86b1c237b459fca8fcf76a2b4a11c3b583215088561f093a76fabb5c6ad"
-  },
-  {
-    "build": "202611081603",
-    "date": "2026-11-08",
-    "commit": "e7bd8db",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "1d5af6610c6a60d2a9218fbbc3e37b409cc57244bd06902992c18b7bb2046417",
-      "data/robustez.json": "df540a8bb9eb80b2f7de06435a0bd61336a306d0ce637d7738ff62b1e74648de",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "a12c70e66e0ef2def5faf213520508d85f976c799e47b859a3a96f4c47b97385"
-  },
-  {
-    "build": "202611081605",
-    "date": "2026-11-08",
-    "commit": "e7bd8db",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "c9578d9e293b6cf2769e1850cd993c62191bd0251451dc2f42b8327e3fe2c900",
-      "data/robustez.json": "bfccd83df02cf373b14290c4e401c82482356b7074df9bb4967f6d5c73e5ee0c",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "b92a377d4b181dcf896f9af6b1f20451918d34bffda99ce8e01fe5128ca9e23d"
-  },
-  {
-    "build": "202611081606",
-    "date": "2026-11-08",
-    "commit": "e7bd8db",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "7db5afc658ee405d49eef17d900c1e08a64e0cc180bf1e2a8a4afce134e1599c",
-      "data/robustez.json": "376189b5e68bcb83cf4ef5452aeb94b1e390bf9708117f85c62b77afd3e33c99",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "36b9b786b7fb1450a5fbebe89b34775d0784d392971ef5e6d16c7b7a973eebb4"
-  },
-  {
-    "build": "202611081652",
-    "date": "2026-11-08",
-    "commit": "e8b9d3e",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "e2ea5eb48f45220229206f2d30365c221408c8c826753bd808e61527135226ca",
-      "data/robustez.json": "a86579f603f8cb4f02732522cdb6ef8e941058cde35dea05b3c0531f299c2a02",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "7ccbffa2cae4a0b0e2e990fdd50fd9545c108c459305b9ecae74f4b6afd028ea"
-  },
-  {
-    "build": "202611081653",
-    "date": "2026-11-08",
-    "commit": "e8b9d3e",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "2d3b6f8310eecfc817468eb86a69e0bf4ba53df6d055d1a7b48b3c73033c31ea",
-      "data/robustez.json": "d851d9cf190d47950df653a4f46259a3f447a1d8a8ab1f9527572f31e4464da4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "5369fe66b73381b72f0c522135bc552f6507bcb47c0f1e321277a2fb20707278"
-  },
-  {
-    "build": "202611081801",
-    "date": "2026-11-08",
-    "commit": "a1d07a7",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "2d3b6f8310eecfc817468eb86a69e0bf4ba53df6d055d1a7b48b3c73033c31ea",
-      "data/robustez.json": "d851d9cf190d47950df653a4f46259a3f447a1d8a8ab1f9527572f31e4464da4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "5744119ba1b6bf4e30ddae232835084b1ca58881b6b60d8df8af14fff0c0cbb4"
-  },
-  {
-    "build": "202611081814",
-    "date": "2026-11-08",
-    "commit": "91ba93e",
-    "n_polls": 11,
-    "files": {
-      "data/latest.json": "2d3b6f8310eecfc817468eb86a69e0bf4ba53df6d055d1a7b48b3c73033c31ea",
-      "data/robustez.json": "d851d9cf190d47950df653a4f46259a3f447a1d8a8ab1f9527572f31e4464da4",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "585ddf8586b1de90f93201e4f94babba293dff69c8e2a42f909fa3c292d5d1d4"
-  },
-  {
-    "build": "202611090715",
-    "date": "2026-11-09",
-    "commit": "9be2838",
-    "n_polls": 8,
-    "files": {
-      "data/latest.json": "a69a9acfc0fa84519ba6617eff2f7f7c27dad5b0866496bd76fdff9c629bf4ce",
-      "data/robustez.json": "e3313f4b27b8c52ece1eb5604d4473f5b4b3ac2e3d77914941ac7229c0b599f9",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "1f7f01d44630bc0d412a0f9f56c375bd6feabd0416ed632ca05fd4577a080aad"
-  },
-  {
-    "build": "202611091015",
-    "date": "2026-11-09",
-    "commit": "9be2838",
-    "n_polls": 13,
-    "files": {
-      "data/latest.json": "66e4392dad79a5b9003b3115f7dab8b57be409c2d0bf24e2bf60068092b85b9c",
-      "data/robustez.json": "4512ea7404ee2481ac71ac99b86e7bf6c9d6ad587653b28c5af3daf6ee8e10bc",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "94db5e325cc3747956618fe1b61e0ad07390bab5f52880ff8fcb2a218a79b67b"
-  },
-  {
-    "build": "202611091936",
-    "date": "2026-11-09",
-    "commit": "5ce319c",
-    "n_polls": 13,
-    "files": {
-      "data/latest.json": "66e4392dad79a5b9003b3115f7dab8b57be409c2d0bf24e2bf60068092b85b9c",
-      "data/robustez.json": "4512ea7404ee2481ac71ac99b86e7bf6c9d6ad587653b28c5af3daf6ee8e10bc",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "99d46afc1b5edcc21fa37e54647718b136794bd65e0fb009b21d882bb9dd2ae8"
-  },
-  {
-    "build": "202611091945",
-    "date": "2026-11-09",
-    "commit": "ea32edf",
-    "n_polls": 13,
-    "files": {
-      "data/latest.json": "66e4392dad79a5b9003b3115f7dab8b57be409c2d0bf24e2bf60068092b85b9c",
-      "data/robustez.json": "4512ea7404ee2481ac71ac99b86e7bf6c9d6ad587653b28c5af3daf6ee8e10bc",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "0f59f8730c1cc6660be45f7f488f78843e0bf3697768ec025aa4d3f05419be3a"
-  },
-  {
-    "build": "202611091951",
-    "date": "2026-11-09",
-    "commit": "2f0de82",
-    "n_polls": 13,
-    "files": {
-      "data/latest.json": "66e4392dad79a5b9003b3115f7dab8b57be409c2d0bf24e2bf60068092b85b9c",
-      "data/robustez.json": "4512ea7404ee2481ac71ac99b86e7bf6c9d6ad587653b28c5af3daf6ee8e10bc",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "0ee1ddaaed3aa3dc62b1ed35626d67f782b67ec95fa44aaf73526b4c9d7c9e77"
-  },
-  {
-    "build": "202611091958",
-    "date": "2026-11-09",
-    "commit": "4099624",
-    "n_polls": 13,
-    "files": {
-      "data/latest.json": "66e4392dad79a5b9003b3115f7dab8b57be409c2d0bf24e2bf60068092b85b9c",
-      "data/robustez.json": "4512ea7404ee2481ac71ac99b86e7bf6c9d6ad587653b28c5af3daf6ee8e10bc",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "6fd0448095fe4f73527cfd820c83c672568025d4474db511a3b0212350193be4"
-  },
-  {
-    "build": "202611100715",
-    "date": "2026-11-10",
-    "commit": "9b2c8f2",
-    "n_polls": 13,
-    "files": {
-      "data/latest.json": "c5bcc372276c43124d9a1bad19f717788c73abb0747f30e3fb7c3c8c11679fd3",
-      "data/robustez.json": "c6dd67f8dfba7d94508bdd458a9ea283823ea471053b3c8b00934848c0d0d3fd",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "d3628dc1d0be0cf952f4ab72b21ce8c22ae38dd90e6ca5d544b15058138a5e50"
-  },
-  {
-    "build": "202611101515",
-    "date": "2026-11-10",
-    "commit": "9b2c8f2",
-    "n_polls": 17,
-    "files": {
-      "data/latest.json": "81ce7fa212ec91135b52e4fe433a1da7163e4539f31e878f087ffa249548b3fa",
-      "data/robustez.json": "bfdaad6f15e1786925fcfe826894c3d3ea152afc46182dcb99c366156371728a",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "87bdb72a32d67d92f84a4d59c0cf63624a9a682afe1e2a9f753b2999c0590af9"
-  },
-  {
-    "build": "202611110715",
-    "date": "2026-11-11",
-    "commit": "85dbb9a",
-    "n_polls": 17,
-    "files": {
-      "data/latest.json": "093df13ef4f8e510906e1980bc818d92f5c36b919239ad7cab301371e50d3878",
-      "data/robustez.json": "cd80afedb595591e188554efd506a24db01529e01d88c6ac3e7e8bd72224935c",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "81c6a667b8c19fdb2ae2f7f140a33ffd780a8d9ea5bdb686ea96d6380544eb27"
-  },
-  {
-    "build": "202611111338",
-    "date": "2026-11-11",
-    "commit": "2933544",
-    "n_polls": 17,
-    "files": {
-      "data/latest.json": "093df13ef4f8e510906e1980bc818d92f5c36b919239ad7cab301371e50d3878",
-      "data/robustez.json": "cd80afedb595591e188554efd506a24db01529e01d88c6ac3e7e8bd72224935c",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "9acdf2667ab62dbf8ec450e8f1ef56a194ea2049d1bed13a8e04636f1cd30c22"
-  },
-  {
-    "build": "202611111345",
-    "date": "2026-11-11",
-    "commit": "dd61103",
-    "n_polls": 17,
-    "files": {
-      "data/latest.json": "093df13ef4f8e510906e1980bc818d92f5c36b919239ad7cab301371e50d3878",
-      "data/robustez.json": "cd80afedb595591e188554efd506a24db01529e01d88c6ac3e7e8bd72224935c",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "277fc75b85d57fcc48e220007ee6d3342b6e5cea781e34e847134a581939e264"
-  },
-  {
-    "build": "202611111351",
-    "date": "2026-11-11",
-    "commit": "3d33635",
-    "n_polls": 17,
-    "files": {
-      "data/latest.json": "093df13ef4f8e510906e1980bc818d92f5c36b919239ad7cab301371e50d3878",
-      "data/robustez.json": "cd80afedb595591e188554efd506a24db01529e01d88c6ac3e7e8bd72224935c",
-      "data/polls_history.csv": null
-    },
-    "snapshot_hash": "07a73ec88475f7cbdf5e49115e4371594aac48b4bdcee4314c839af911d1cb9b"
-  },
-  {
     "build": "202611112035",
     "date": "2026-11-11",
     "commit": "4452c17",
@@ -1198,5 +634,569 @@
       "data/polls_history.csv": null
     },
     "snapshot_hash": "cad7af72bd4629f1c8762572106aff4b18a70b9cf0abf8a2c7c5405126fa903a"
+  },
+  {
+    "build": "202611292100",
+    "date": "2026-11-29",
+    "commit": "276b420",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "ce9821bd3410846e0bec9df608ca3258c9b61d40c1132fc20421a3feea69e764",
+      "data/robustez.json": "6b7d37801595db10ad361c1966693810db0c9c39d15bf9762de832d7277f378f",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "5b638a63a960c77a9cce0b67415a50cb7d7bc47a296d2f33b982b04106ab8e2c"
+  },
+  {
+    "build": "202611292102",
+    "date": "2026-11-29",
+    "commit": "276b420",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "a7e1556183e85eb5243ae782e6dd1948fd21d070cfbf1210f2e199d4658a1d64",
+      "data/robustez.json": "0ac41737b5231f38ef5896dfda009025b08ce831d81c86788026e76c589b1b63",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "ee2beeb4ca3b3b2efcf21240060cb23a485e9085eeb1d7348da17c5403cbdf2c"
+  },
+  {
+    "build": "202611292117",
+    "date": "2026-11-29",
+    "commit": "276b420",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "23d1f1f99bce5c71d67bd0032bdfaf6b56ad1d40d61ed59a0ae07e0262398685",
+      "data/robustez.json": "69c16e6fae63ce24f506c9b8ff5cfecab817f1c2f171ba05e89525aeb41e2103",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "210dda6f310c8e1c55f6e330f98c47d1b637372a23a07bdb605d6f7d654d84ba"
+  },
+  {
+    "build": "202611292118",
+    "date": "2026-11-29",
+    "commit": "276b420",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "09890f6047582f03a1f144dd018e9f0322fce5c057a1b28723cef98603b34ec2",
+      "data/robustez.json": "13983edd3f5286ee9c173172a786b7d8699b3f3d12c482e9198f3f2294055ab8",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "801009b916afc6224b8b9233abb40f7c7632590966bc7663bf76cd5a5b4ef558"
+  },
+  {
+    "build": "202611292120",
+    "date": "2026-11-29",
+    "commit": "276b420",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "79a1ab13102e3db2148c2820026ded41217c2a118be9c2559c93c7a844cc08f6",
+      "data/robustez.json": "6c396962ce7dae9fdafde4bf6fa72981f3cb22b92297dd06977fced8f8958b62",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "90694537ade12f7b836fdaf8df0cca8208a3cb42e2e115176e52fe9b9dd69683"
+  },
+  {
+    "build": "202611292124",
+    "date": "2026-11-29",
+    "commit": "276b420",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "d806c90e3319d843203b0a3ffa34714294db32ed5c152087fc40e580ecb4a04c",
+      "data/robustez.json": "31ad860e2126e1ada7d2eeb743508263e9234748d55b2f63ee83b5915a430538",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "9ca97672377c8f65b387d65a83d90a88e097ca8add1f7799d405f641ec996c1c"
+  },
+  {
+    "build": "202611292144",
+    "date": "2026-11-29",
+    "commit": "9cf6b84",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "73ed4ba0d9eee09677c1df3950331301b89f37e58bba70d9859c4c0d8574635c",
+      "data/robustez.json": "852ab1075fa75381875bf61a0efaf52b3e586c16c4c21f96abfde6b23dc0e2ef",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "dab3702948d080341cd0c53ccadfa24edee010e4000e4e734c7a5d9594f35733"
+  },
+  {
+    "build": "202611292148",
+    "date": "2026-11-29",
+    "commit": "e0b480a",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "6f4e4430254f30cb7f197f7c0460eec2743f31432d93a6c218b3bee62c4de14d",
+      "data/robustez.json": "de3ab9e55f8c74c3e2810b01a8bd9fc099a6ccdaf8c5de6d666690c31712e4ed",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "754a494b6359148c4bc345870aa1654ac871b291edddc68c3c852a534b8fe762"
+  },
+  {
+    "build": "202611292159",
+    "date": "2026-11-29",
+    "commit": "573ec15",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "9533f7038f3206581001be507dc42f92f2f5851e2caaf39ba424d634370eee07",
+      "data/robustez.json": "e8243189a11be091f1ab236e115e0fb8cd989e84e51d4239da3f6529470f69a4",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "424e7c67434e7446eb539f18c35aeab8f5296cd8a5b8f106520c0513ca8fcdae"
+  },
+  {
+    "build": "202611292204",
+    "date": "2026-11-29",
+    "commit": "12a849d",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "8d526f57fbc4a9837db0b156dc1b466b8e117e596621b28b15fd1ecc133b02f9",
+      "data/robustez.json": "5be8535bd88fd518743e5130bd818be2712f1dfaa76385bf8d1b3546272645f2",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "3bbca440e632b71b8b99cb1a8e5c9d8a3771b784d1998c028b2940c007e6a067"
+  },
+  {
+    "build": "202611292206",
+    "date": "2026-11-29",
+    "commit": "12a849d",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "c9261652616098b09e5a8155bcb4e1e5bbc7e1a7f69a7c2cd520a4ea257e0d46",
+      "data/robustez.json": "f66cafbb2418ffb9759caedb21751caf593f56f82cc0b1ad687e33a46a21ce82",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "c0012b1134c23f4902cd20d1a7e1411aa40f01b045f3e916dfad8f748c3e4d78"
+  },
+  {
+    "build": "202611292208",
+    "date": "2026-11-29",
+    "commit": "12a849d",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "a3240692635d89d1e3156663d8414846ead3d20fc49189a32b057cfa1d8b1510",
+      "data/robustez.json": "c6e425c8454bd0a0bfb7d4f171420d93db82c8f5f7025527fbcdd73a01b6f0bc",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "b5bcc267b353a53fb76f540cbbf7d26c75426b9ec765f5b2222f44a36a7f172b"
+  },
+  {
+    "build": "202611292210",
+    "date": "2026-11-29",
+    "commit": "12a849d",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "7d7a2e78edc6ff1885d2fccad85ad07b1068a4e9261ce40b13d9a8a431f01962",
+      "data/robustez.json": "3cd215866f8443995177a2334886b34239c2f7e602d1020ba8834d755ff58aaf",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "425b5746d4c009d4fd72f03ad6ea208159a75049a2589f1d7f177d97c8d9215c"
+  },
+  {
+    "build": "202611292214",
+    "date": "2026-11-29",
+    "commit": "07ca458",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "ff6b6ca901ca8f73ebeb97632b4e3ad8dfd9954cd6a2166271f4cdff30b6d14c",
+      "data/robustez.json": "06b47605c22cc574285299b0ed1db1fbcdd247d7bc14911d48189ba339f4d508",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "3fcdf448f376ade3c059b3dd350075542a84cdcfb5f206db4cf479c61f29d81e"
+  },
+  {
+    "build": "202611292224",
+    "date": "2026-11-29",
+    "commit": "825cd2b",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "8c11bd447911124dec4732bb0db1f5627f0abbf281adaa4e6a046cb8b4d44d76",
+      "data/robustez.json": "cd1279069f6af2b2823cf5434aa8405b41bc71da09179761f3060d4739f20b8e",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "bedebbf85e5eb15203571150f6e6a39dc89b49ba1e35668d7509b9ef818b95a3"
+  },
+  {
+    "build": "202611292229",
+    "date": "2026-11-29",
+    "commit": "f1a61bc",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "b2e4942bbc947e52c6849bf5f1d9f6c1215b75bc6dd754f27e9702b00484b8f7",
+      "data/robustez.json": "e2d8ee32acb9f4bb4a28a3c6593e2b8e08acd794ad2599b4ce94b292b580ec22",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "e1b1566f10c7655a4fb7015b8b1ff5d6a11bb7702bacb7ce358fdd01a39b3e9e"
+  },
+  {
+    "build": "202611292242",
+    "date": "2026-11-29",
+    "commit": "ffbccbf",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "a19c70a36b0daa37816fa8215751c8ec8b88b820553f6c81a6817c769a1d4ef6",
+      "data/robustez.json": "5bf8fbd7374b3b352383e1c701a3c8d2cd5d5449b6428d161d99701914cbdcd0",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "db77ea96273faa69e8bb6c2cb2ab118d9544b9a1a9955eb746fc0d622c8233b3"
+  },
+  {
+    "build": "202611292302",
+    "date": "2026-11-29",
+    "commit": "93fe6ca",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "64547bd2135b851271daf5c8d15f92a8325fca93680ee525d8ca603de1c8e28a",
+      "data/robustez.json": "40cf495b56a96f9b7aab639b20ed85fccef408c3510a3ec7f991a5d2022307d1",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "666d46b579a33f512d21ed8139bf799b3e317c153e2ba4032611ef26eab236e7"
+  },
+  {
+    "build": "202611292309",
+    "date": "2026-11-29",
+    "commit": "73a8dd4",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "69c705963b533ae90500031f07531a6ca95a4b184c0b98cfee8b3802fbbbd36e",
+      "data/robustez.json": "9df4e83938d41681077d46b1778e613eb0a9f95f04490a0f5db653044e340634",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "509d9d2f0ff59e8c5ec6a69df2d076b9917040f12354b7eda2fa252f00a3c3b4"
+  },
+  {
+    "build": "202611292326",
+    "date": "2026-11-29",
+    "commit": "3e0cdd6",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "d4c0f276c2a20e33cb388b69741f59dcd10099b73f040ceb8462786a1d25022d",
+      "data/robustez.json": "c39e3873468185779e69cb5eb8cf0d5a6a4611c07cfe9b26783a87455c262b4f",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "48591ff1c24f6b92b7603e04fd619fb1227eefeef9eda0f41a086b909c2c267f"
+  },
+  {
+    "build": "202611292339",
+    "date": "2026-11-29",
+    "commit": "ccbffae",
+    "n_polls": 37,
+    "files": {
+      "data/latest.json": "8951d0ba971a24879d25a4e3b3a0fc4b78cad3165ad7a88913c6361d176738ea",
+      "data/robustez.json": "be89e7ff8cbe89ab6eec65c337aaa063a046e9c4d3f65700f72ffa543b0c0a52",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "511826b9d9fadcf693121ce29627ff1ceb62157756a8f108a8e8bec9b0a14e8b"
+  },
+  {
+    "build": "202611300715",
+    "date": "2026-11-30",
+    "commit": "cadb2db",
+    "n_polls": 31,
+    "files": {
+      "data/latest.json": "8a4c5abd9b1416af9642f01c61f0afd821b33cb4119c5e03a1480c480a63f83b",
+      "data/robustez.json": "ae7f437ab48b6242ac96e3b4a1d06e6322f0d2c45bc2c1987afc594867f7bc6c",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "cc468a2c2441f13c11b6cec7eed6998551e11236fe41d284bc83191b853998ad"
+  },
+  {
+    "build": "202611300932",
+    "date": "2026-11-30",
+    "commit": "cadb2db",
+    "n_polls": 31,
+    "files": {
+      "data/latest.json": "c740f6390ab2e30e3ad3a624cbbf7b3d4963de389574800f5a039e32a263df41",
+      "data/robustez.json": "81fbb966539a3e588aead0a448de6cd72c992732365d087e709da8446e7ba414",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "f2849cd307c09ad0531757d7343aeadc60e0fac921cbccdd136dfa162c4b29c0"
+  },
+  {
+    "build": "202611301005",
+    "date": "2026-11-30",
+    "commit": "0b26787",
+    "n_polls": 31,
+    "files": {
+      "data/latest.json": "e5f848c511dfafe2f5ae409c06486d797db968ee98956ef8979ae2ea3a0a3d8e",
+      "data/robustez.json": "432d35279583be286d58cde9dbffec1366ef424bbe7c3239ba6012f3d81f536a",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "b4c554bfbf8ff807ebb223eed2541c19ac80dc2f0c3048e50bc7e124f08e4145"
+  },
+  {
+    "build": "202612010715",
+    "date": "2026-12-01",
+    "commit": "6bf2f31",
+    "n_polls": 30,
+    "files": {
+      "data/latest.json": "df774940626674f7ccc5fe629493345e814241fa6b3a046eff8c11504c8cde36",
+      "data/robustez.json": "18e1b896fb00cc36e9be7da2c57ce3cccf677d3c26bea0e08769746df0954571",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "a560a934812a7b657aae9524eee179501c328f16fb975b65b9c36bd9cc2691e2"
+  },
+  {
+    "build": "202612020715",
+    "date": "2026-12-02",
+    "commit": "b60f569",
+    "n_polls": 29,
+    "files": {
+      "data/latest.json": "787a17e13b42da1a666f4b274ae38e625ac0dbcb4cb52def4abd02958933ac99",
+      "data/robustez.json": "fdfb57e1e64123b70572239a8e661d080c3cc486f5a6a4d4b9baa8dbe97e9e45",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "0a24766a7a7fb6098893855dedb32d6b6f325f60babbedfc7ba0795ed0e6c3e6"
+  },
+  {
+    "build": "202612030715",
+    "date": "2026-12-03",
+    "commit": "611cb8a",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "040cf232b9a9ca29e6a0df5d587b317a09057ac1f8c84086b55f84ed639620a0",
+      "data/robustez.json": "4a127a8b77640b711d633bd3ff2e0d89ac2dfd24b5389ba754d4ad6edb4edd8c",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "9508c8ac8ac400dda2f104f4b0a7b446ca3c7e48a7ea9298195095950c46cf54"
+  },
+  {
+    "build": "202612031436",
+    "date": "2026-12-03",
+    "commit": "611cb8a",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "e89a2f719d7f3a33a02fbb325ca2a7abd18b806c8d0b9a7e30b7a92f3e4ea892",
+      "data/robustez.json": "569fd2f4e8d803f2a70f50dffe94ab639e35b7babdc2eeaca479196499d6ba85",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "0d4b3f59c2a40c3d070c30efd8529f0e8c39385b175a437447302ef7bac5b1f5"
+  },
+  {
+    "build": "202612040715",
+    "date": "2026-12-04",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "a6214f263a78173e930325e4de09b0ec08605a445d51c9028c94db5aefa6b617",
+      "data/robustez.json": "6556bde257a4385161ad0a33bd46bfdd1505a29c869a2770524ffdddb4c5e5b6",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "0ac1929a03c95b0a99d93764413546cca8d8d15f8e279b268b371463304b9ed5"
+  },
+  {
+    "build": "202612050715",
+    "date": "2026-12-05",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "52643dbd90e2ed060f85bb4daea49b0bb285faca078e99ccdd00d97a333d7a1a",
+      "data/robustez.json": "5285cce4a4e18853182a01b8ead283590cf49dbe91d133148d83c8117b24ff37",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "b6429e2c32edcde7451e1d00232519d5b7f040a217ee4622bf2fe2659806cfbf"
+  },
+  {
+    "build": "202612060715",
+    "date": "2026-12-06",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "e9c71d5a20d7723765815330eac1fbcce510f1b68faa370901e24968a5f61cd5",
+      "data/robustez.json": "bacd66f1f53e5dddbe7933b4c0b49552c47ee02312531adf6fe806fe91740630",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "729f51d1c71a85259cc6e06eb75fcb9801d4107623e6ece440ca8818d0df7972"
+  },
+  {
+    "build": "202612061515",
+    "date": "2026-12-06",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "3f8716d9baabdaa5a60199d6a4eb9fba0176076b432500b15fbd8039f6ffce16",
+      "data/robustez.json": "165df4cdff69942a5f23bfd51023c0c3ebd52f00ea933f302d69b75a973f657f",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "8db271d37991216fd3258cf3405810a05d8346104894c6870ef5abe6f1c89721"
+  },
+  {
+    "build": "202612070715",
+    "date": "2026-12-07",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "f9b719b3efe26729f86ef9f18433f3f4b310bd22026ac880766d565ed91b7228",
+      "data/robustez.json": "c08ae6905bb2eb4af1b822e40d50f7a1e157cd751cde0085caa2c9b42f9bf17d",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "dbaa868ad0ded54d8e9212324d4c219984e4b59591449b0f0b8d4e769bd4dcc4"
+  },
+  {
+    "build": "202612080715",
+    "date": "2026-12-08",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "bebecc1b288074a607fae1889b79a1ac46b03280b3486e22ef3a980cbbcae0c9",
+      "data/robustez.json": "2d1d97fcf4f7f8ba8ab34a25ace2a5f0d8c70842e41dcd40b942986ee1a33f7f",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "4cd4626d9d0b5ddfbd560982756bfb29131073e944f42e5178790e40c8088469"
+  },
+  {
+    "build": "202612090715",
+    "date": "2026-12-09",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "5a109cd7658f5e39f2513d6294276f8b179eff8c4c2246775733da61c5be179f",
+      "data/robustez.json": "bf582878aaa72da953414197796e6e23bed1f7f30c81933589a555c70bf89a82",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "00d4166394d605e807c0e455a3e01bb53d6e9803a71d491aeb786b0d6bfc76b8"
+  },
+  {
+    "build": "202612100715",
+    "date": "2026-12-10",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "53885d030a9685b51680f50dff8e43c102e899742770947fd0f68f5f81df2faf",
+      "data/robustez.json": "418b3ac3d049394b96d6c520fc432fe5f68ebb14e8754d18152b74fc38dcdbab",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "2da49a051a16804cdff76aa7ab4f3cb63d9a8a48a54c6d279f75ae397d86f547"
+  },
+  {
+    "build": "202612110715",
+    "date": "2026-12-11",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "58ba35510ae0d1815b7a25b8ce9e91e6f8b0a5f26dcaec424911fa739c1f8920",
+      "data/robustez.json": "04d521d164fcc139c17f358d1e85d5b4381e5640ea3e6a58b03e56e153c5d18e",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "cecb0821bd530e58dd409d2fcd517a86dcb1a4e29a924e742fccc2e6cdea9861"
+  },
+  {
+    "build": "202612120715",
+    "date": "2026-12-12",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "b228ce56f3b430a6e56bc82922a6c880ba6d273c69c76454375008c4cbe3c38d",
+      "data/robustez.json": "e309bcc7908fe150bfa8c5b60dcaff588555275973160d9ddd9dc5a260affa85",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "147b4d55d77713a724a587bc0e1380ef7a3ab941b92a1f90c756d1d8f54d86a3"
+  },
+  {
+    "build": "202612130715",
+    "date": "2026-12-13",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "1d6f8cb13b833e76353a72dba87dcb62be0e2456fcc3d3b70795000ca0e3c5c2",
+      "data/robustez.json": "c25256b02b9f7516440bcd69b0595ccdc82aa46097fa9716cc625437e917f36f",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "9f4bdcaaaf989636ad4f4510bc779b3da748747bd9831c161cc3ec6814742457"
+  },
+  {
+    "build": "202612131515",
+    "date": "2026-12-13",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "715574fe84e1693c10eed22dabcf46d825d14a2dcfb1d962391c420b6a42c889",
+      "data/robustez.json": "080c9e573e363f2b3c2b45e62c664fd921d3190c535910bbb052ba6ec34c4280",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "82a31927a0fd30d2474a673c92756d31fbbcd2d110a389ee0c977b6f1f43a6f1"
+  },
+  {
+    "build": "202612140715",
+    "date": "2026-12-14",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "0edb065f7c135317680bb16dc3fe7220d3ce4043143b871721f80e0113cda843",
+      "data/robustez.json": "5ee6d2c6eb7bea99c4476cff2ef4d890fd218d2090f038a17546edd1557e21b0",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "78ee974426ab6c52f082fe313907b9a5d86c9b2af625789aeeeb8d3fcfd92e4f"
+  },
+  {
+    "build": "202612150715",
+    "date": "2026-12-15",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "f9dcc5756b2eaf7c6cc50171080a11d99cc95e674fe8ae8487be982aacad7e7d",
+      "data/robustez.json": "20ccbc7ad07a649ce781592e35fe40047212d1f94c59046d26ffc71123674b5b",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "444ec4b78caa339de564c9e1a7ae13b8e93fc02aa4cd6f3a0e1319d5300508e2"
+  },
+  {
+    "build": "202612160715",
+    "date": "2026-12-16",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "c7cc2d6549cf79e509548d1a4837be7d00f5135394a154eeb181bd91278dfba5",
+      "data/robustez.json": "a1f5669db8517b910f2078245a6ccbb4ac8c71c10bdd8944ef273bf024c0805b",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "10ee4d794e9f6cdb13ac35319a710de122525619f0bc8f96f11f1053b073e959"
+  },
+  {
+    "build": "202612170715",
+    "date": "2026-12-17",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "6520c45f272f8561eeed21d79d050ec543b071363fa3ece35dcbc3a4056a251e",
+      "data/robustez.json": "224e827363a8e4713e8ed4def6859b659ec168127644eebd795b167fb26a8208",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "6a1070bfb20d21d469b406ab54ef36e6a1e187c77c3ce27a9ebb888fcb04ac9d"
+  },
+  {
+    "build": "202612180715",
+    "date": "2026-12-18",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "62e9da35fac1d042641be27920a81b8a67f89c77e280dd4fd9e7a48b122b93f9",
+      "data/robustez.json": "1c39295c33e39f800d0fbba5bc8f2b2adc8e40011aeec31b2731cf5ee1e1f0d6",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "8af1c54d2bedf0be537d86f7cfad89344b183e7def7f333770aa9e95c2b64f6c"
+  },
+  {
+    "build": "202612190715",
+    "date": "2026-12-19",
+    "commit": "c97bfd5",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "99dcc77f09d1b48789c6a1772ab661e3c061adbca622f3d86aac4e9831ea8cda",
+      "data/robustez.json": "161bd4f9832250ba62dc9b22753b466c837f67490bc2289e4e74188cdede2419",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "2040b451635c2eaf2d46b7f5e4c532745ec6e6a42218f3b575f471c1d60428ce"
+  },
+  {
+    "build": "202612291949",
+    "date": "2026-12-29",
+    "commit": "9349c81",
+    "n_polls": 26,
+    "files": {
+      "data/latest.json": "77d84bfde36991322eb192adac6f58994ccc54cd4f2c129b5a4e858187262423",
+      "data/robustez.json": "d36390948a737fc1f8623b6f7933e42a0e3814490e4d42c9b9403b03909f3c8a",
+      "data/polls_history.csv": null
+    },
+    "snapshot_hash": "259dcef5cf4376d849a605548986b1e29fff879a819d17bd8c08c9a67a42e5c3"
   }
 ]
