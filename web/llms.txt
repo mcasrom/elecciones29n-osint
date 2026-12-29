@@ -37,6 +37,8 @@
 - https://elecciones29n.pruebapublica.com/data/gobernabilidad.json
 - https://elecciones29n.pruebapublica.com/mayorias.html
 - https://elecciones29n.pruebapublica.com/postelectoral.html
+- https://elecciones29n.pruebapublica.com/contexto-cis-3586.html
+- https://elecciones29n.pruebapublica.com/data/cis-3586-2026.json
 - https://elecciones29n.pruebapublica.com/embed/medias.html
 - https://elecciones29n.pruebapublica.com/en.html
 - https://elecciones29n.pruebapublica.com/en/method.html

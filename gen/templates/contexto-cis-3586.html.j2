@@ -1,0 +1,89 @@
+{% set page_title = "CIS 3586 · contexto preelectoral del 29N" %}
+{% set page_desc = "Ficha del estudio CIS 3586: campo 30-oct a 11-nov-2026, 8.044 entrevistas, intención de voto nacional y límites. No es resultado oficial ni forma parte de la media congelada." %}
+{% set canonical = site_url ~ "/contexto-cis-3586.html" %}
+{% set jsonld = webpages['contexto-cis-3586.html'] %}
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+{% include "_head.html.j2" %}
+</head>
+<body>
+{% include "_nav.html.j2" %}
+<main class="container">
+  <p class="eyebrow">Contexto CIS · no es escrutinio</p>
+  <h1 style="margin:8px 0 4px;font-size:30px;letter-spacing:-0.02em">CIS 3586 · contexto preelectoral del 29N</h1>
+  <p class="muted" style="margin:0 0 14px">Encuesta nacional de tendencias sociales con un módulo de intención de voto. Se publica como contexto, no como resultado ni como parte de la media congelada.</p>
+
+  <div class="alert warn">
+    <strong>No es un resultado oficial.</strong> El campo es anterior al 29N, pero el estudio se publicó el <strong>3-dic-2026</strong>, después de la elección. No se usó en la media congelada y no sirve para cerrar el postelectoral.
+  </div>
+
+  {% if cis3586 %}
+  <div class="card">
+    <div class="cardhead"><h2>Ficha técnica</h2><span class="hint">CIS · estudio 3586</span></div>
+    <div class="tablewrap">
+      <table>
+        <tbody>
+          <tr><th>Estudio</th><td>{{ cis3586.study }}</td></tr>
+          <tr><th>Título</th><td>{{ cis3586.title }}</td></tr>
+          <tr><th>Ámbito</th><td>{{ cis3586.scope }}</td></tr>
+          <tr><th>Universo</th><td>{{ cis3586.universe }}</td></tr>
+          <tr><th>Campo</th><td>{{ cis3586.fieldwork_start }} → {{ cis3586.fieldwork_end }}</td></tr>
+          <tr><th>Publicación</th><td>{{ cis3586.published }}</td></tr>
+          <tr><th>Muestra realizada</th><td>{{ fmt_miles(cis3586.sample) }} entrevistas</td></tr>
+          <tr><th>Puntos de muestreo</th><td>{{ fmt_miles(cis3586.municipalities) }} municipios · {{ cis3586.provinces }} provincias</td></tr>
+          <tr><th>Método</th><td>{{ cis3586.method }}</td></tr>
+          <tr><th>Error muestral</th><td>±{{ cis3586.margin_error }} %</td></tr>
+          <tr><th>Uso en este sitio</th><td>Contexto. <strong>No</strong> entra en la media congelada. <strong>No</strong> es resultado oficial.</td></tr>
+          <tr><th>Microdatos</th><td>No disponibles en esta página. El avance publica frecuencias y cruces en PDF/Excel.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">Fuente: <a href="{{ cis3586.source_url }}" rel="noopener" target="_blank">CIS · estudio 3586</a> · <a href="{{ cis3586.pdf_url }}" rel="noopener" target="_blank">PDF de resultados</a> · <a href="{{ cis3586.xlsx_url }}" rel="noopener" target="_blank">Excel de cruces</a>. SHA-256 del PDF: <code>{{ cis3586.pdf_sha256[:16] }}…</code></p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Intención de voto · 29N</h2><span class="hint">C2R · respuesta espontánea recodificada · n={{ fmt_miles(cis3586.sample) }}</span></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Respuesta</th><th class="num">%</th><th>Tipo</th></tr></thead>
+        <tbody>
+        {% for v in cis3586.vote_intention %}
+          <tr><td>{{ v.label }}</td><td class="num">{{ v.pct|string|replace(".", ",") }} %</td><td class="muted">{{ v.type }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">No se convierten estos porcentajes en escaños ni en estimaciones provinciales. La pregunta es espontánea y recodificada; no es un modelo de participación.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Cómo se puede usar</h2></div>
+    <ul class="muted small">
+      <li>Como contexto de opinión nacional antes del 29N.</li>
+      <li>Como una pieza más para comparar después con el resultado oficial.</li>
+      <li>Como evidencia de que el CIS publicó un módulo político con campo anterior a la elección.</li>
+    </ul>
+    <h3>Qué no se puede hacer</h3>
+    <ul class="muted small">
+      <li>Usarlo para cerrar el escrutinio o sustituir al Interior/JEC.</li>
+      <li>Meterlo en la media congelada o recalcular la foto preelectoral.</li>
+      <li>Estimar provincias, escaños o gobiernos.</li>
+      <li>Presentarlo como microdata o como resultado oficial.</li>
+      <li>Ocultar que se publicó después del 29N.</li>
+    </ul>
+    <p class="muted small">Consulta el <a href="/postelectoral.html">postelectoral</a>, que sigue pendiente del escrutinio oficial, y la <a href="/comportamiento.html">ficha CIS 3582</a> para el recuerdo de voto de 2023.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Descargar</h2></div>
+    <p><a class="btn" href="/data/cis-3586-2026.json">JSON de esta ficha</a> <a class="btn ghost" href="{{ cis3586.pdf_url }}" rel="noopener" target="_blank">PDF del CIS</a></p>
+    <p class="muted small">El JSON contiene metadatos, valores publicados y la marca explícita <code>used_in_frozen_average: false</code>.</p>
+  </div>
+  {% else %}
+  <div class="alert">Ficha no disponible: falta el JSON del estudio 3586.</div>
+  {% endif %}
+</main>
+{% include "_footer.html.j2" %}
+</body>
+</html>

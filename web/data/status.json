@@ -1,15 +1,15 @@
 {
-  "version": "0.12.0",
-  "build": "202612291949",
+  "version": "0.12.1",
+  "build": "202612291950",
   "date": "2026-12-29",
-  "commit": "9349c81",
-  "generated_at": "2026-12-29T19:49:07.692130+01:00",
+  "commit": "5b9afee",
+  "generated_at": "2026-12-29T19:50:51.642991+01:00",
   "n_polls": 26,
   "n_pollsters": 16,
   "window_days": 14,
   "files": {
-    "data/latest.json": "77d84bfde36991322eb192adac6f58994ccc54cd4f2c129b5a4e858187262423",
-    "data/robustez.json": "d36390948a737fc1f8623b6f7933e42a0e3814490e4d42c9b9403b03909f3c8a",
+    "data/latest.json": "3c710f3f66fe435eadf971022205a1749f734871bb7833faf93c2e228b955955",
+    "data/robustez.json": "cb9ad4a7c5c416746cec6b240a834b41d0b62d4cc3bd9d396de6bad825b0bbb6",
     "data/polls_history.csv": null
   },
   "sources": [
@@ -31,8 +31,8 @@
   ],
   "snapshot": {
     "date": "2026-12-29",
-    "hash": "259dcef5cf4376d849a605548986b1e29fff879a819d17bd8c08c9a67a42e5c3",
-    "prev_hash": "2040b451635c2eaf2d46b7f5e4c532745ec6e6a42218f3b575f471c1d60428ce"
+    "hash": "2b7592a60e303469894b6034f37b0092504af3d2e685cb750933ad3b55c33799",
+    "prev_hash": "f6c7cd01b1e4fff75945b3eba69e875b96797b9edc652438c6cc64e9fd5f4048"
   },
   "pre_registro": {
     "sha256": "e2fc1caa4510627ec412d983cbe22e7d3925f8f8c4535f3f70ea6e3dbf5ff83f",
