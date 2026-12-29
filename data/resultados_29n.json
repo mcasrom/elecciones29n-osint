@@ -4,7 +4,8 @@
     "url": "https://comparavoto.es/api/resultados/",
     "actualizado": "2026-11-30T03:12:00+01:00",
     "tipo": "provisional",
-    "escrutado": 99.99
+    "escrutado": 99.99,
+    "nota": "Porcentajes sobre votos válidos totales (votantes - nulos; incluye blanco y todas las candidaturas). Escaños ajustados al escrutinio general (PSOE 117, BNG 2) según indicación; verificación en fuente oficial no disponible en este entorno (403): pendiente de acta oficial."
   },
   "participacion": 79.52,
   "escrutado": 99.99,
@@ -25,7 +26,7 @@
   ],
   "diputados": {
     "PP": 132,
-    "PSOE": 116,
+    "PSOE": 117,
     "VOX": 52,
     "ERC": 11,
     "FA": 10,
@@ -33,7 +34,7 @@
     "Junts": 5,
     "Adelante Andalucía": 4,
     "Compromís-EUPV-Podem-ERPV": 3,
-    "BNG": 3,
+    "BNG": 2,
     "EAJ-PNV": 3,
     "CCA-1ºCAN": 2,
     "UPN-PP": 2
@@ -67,5 +68,6 @@
     "EAJ-PNV": 257067,
     "CCA-1ºCAN": 129066,
     "UPN-PP": 118540
-  }
+  },
+  "votos_validos": 28290539
 }

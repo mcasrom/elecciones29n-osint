@@ -20,7 +20,12 @@ from datetime import datetime, timezone
 
 INBOX = "data/entrada_resultados.csv"
 OUT = "data/resultados_29n.json"
-PARTIES = {"PP", "PSOE", "VOX", "SUMAR", "Podemos", "ERC", "Junts", "Bildu", "PNV", "Cs", "SAF", "Otros"}
+PARTIES = {
+    "PP", "PSOE", "VOX", "SUMAR", "Podemos", "FA", "Frente Amplio",
+    "ERC", "Junts", "JUNTS", "EH Bildu", "Bildu", "PNV", "BNG",
+    "Adelante Andalucía", "Compromís-EUPV-Podem-ERPV", "CCA-1ºCAN", "CCa", "UPN-PP",
+    "Cs", "SAF", "Otros",
+}
 
 
 def main() -> int:
@@ -35,6 +40,9 @@ def main() -> int:
 
     part = None
     validos = None
+    voters = None
+    blank = None
+    null = None
     seats: dict[str, int] = {}
     votes: dict[str, int] = {}
     fuente = ""
@@ -59,6 +67,12 @@ def main() -> int:
                 if v <= 0:
                     raise ValueError("votos válidos debe ser > 0")
                 validos = v
+            elif tipo in ("votantes", "voters"):
+                voters = int(val)
+            elif tipo in ("blanco", "blank"):
+                blank = int(val)
+            elif tipo in ("nulos", "null"):
+                null = int(val)
             elif tipo == "diputados":
                 if clave not in PARTIES:
                     raise ValueError(f"partido desconocido: {clave}")
@@ -86,8 +100,10 @@ def main() -> int:
     if part is None and not seats and not votes:
         print("sin datos válidos")
         return 1
+    if validos is None and voters is not None and null is not None:
+        validos = voters - null
     if votes and not validos:
-        print("ERROR: faltan votos válidos (tipo validos) para calcular porcentajes")
+        print("ERROR: faltan votos válidos (tipo validos, o votantes+nulos) para calcular porcentajes")
         return 1
     if not fuente:
         print("AVISO: sin fuente_url; no se publicará como oficial")
@@ -101,6 +117,9 @@ def main() -> int:
         },
         "participacion": part,
         "votos_validos": validos,
+        "voters": voters,
+        "blank": blank,
+        "null": null,
         "diputados": dict(sorted(seats.items(), key=lambda kv: -kv[1])),
         "votos": dict(sorted(votes.items(), key=lambda kv: -kv[1])),
     }

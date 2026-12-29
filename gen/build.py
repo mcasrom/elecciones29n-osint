@@ -1248,7 +1248,7 @@ def build_calibration(resultados: dict, snapshot: dict) -> dict:
         return {"status": "pending"}
     votes = resultados.get("votos") or {}
     validos = int(resultados.get("votos_validos") or 0)
-    denominator_source = "votos válidos oficiales"
+    denominator_source = "votos válidos totales (votantes - nulos; incluye blanco y candidaturas)"
     if not validos:
         validos = sum(int(v) for v in votes.values())
         denominator_source = "suma de votos importados"
@@ -1260,16 +1260,38 @@ def build_calibration(resultados: dict, snapshot: dict) -> dict:
 
     snap = {p.get("party"): p for p in snapshot.get("parties", [])}
     rows = []
+
+    def comparable(party):
+        official = vote_value(party)
+        snap_key = party
+        label = party
+        if party == "FA":
+            if official is None:
+                official = vote_value("SUMAR")
+                label = "SUMAR" if official is not None else "FA"
+            if "FA" not in snap and "SUMAR" in snap:
+                snap_key = "SUMAR"
+        elif party == "SUMAR":
+            if official is None:
+                official = vote_value("FA")
+                if official is not None:
+                    label = "FA"
+                    snap_key = "FA" if "FA" in snap else "SUMAR"
+        if official is None or snap_key not in snap:
+            return None
+        return label, official, snap_key
+
     # Partidos fijados en el pre-registro 1.0. Podemos queda para el bloque.
     if validos:
-        for party in ("PP", "PSOE", "VOX", "SUMAR", "ERC", "JUNTS", "PNV"):
-            value = vote_value(party)
-            if value is None or party not in snap:
+        for party in ("PP", "PSOE", "VOX", "FA", "ERC", "JUNTS", "PNV"):
+            item = comparable(party)
+            if not item:
                 continue
-            poll = float(snap[party].get("mean") or 0)
+            label, value, snap_key = item
+            poll = float(snap[snap_key].get("mean") or 0)
             official = 100.0 * value / validos
             rows.append({
-                "party": party,
+                "party": label,
                 "poll": round(poll, 2),
                 "official": round(official, 2),
                 "error": round(poll - official, 2),
@@ -2676,9 +2698,15 @@ def main(out: str = "web") -> None:
         with open("data/resultados_29n.json", encoding="utf-8") as f:
             resultados = json.load(f)
     snapshot = {}
-    if os.path.exists("data/pre_election_snapshot.json"):
-        with open("data/pre_election_snapshot.json", encoding="utf-8") as f:
-            snapshot = json.load(f)
+    for candidate_path in (
+        "data/pre_election_snapshot_closure.json",
+        "data/pre_election_snapshot_working.json",
+        "data/pre_election_snapshot.json",
+    ):
+        if os.path.exists(candidate_path):
+            with open(candidate_path, encoding="utf-8") as f:
+                snapshot = json.load(f)
+            break
     calibration = build_calibration(resultados, snapshot)
 
     escanos = {"provincias": [], "total_escanos": 0}

@@ -13,7 +13,8 @@
 <main class="container">
   <h1 style="margin:18px 0 4px;font-size:30px;letter-spacing:-0.02em">Calibración post-electoral</h1>
   <p class="muted" style="margin:0 0 12px">Qué tal se comportó la media frente al recuento provisional 99,99 %, no frente al escrutinio oficial. Es una evaluación retrospectiva, no una excusa ni una predicción: mide error, no acierto de titular.</p>
-  <div class="alert warn"><strong>Provisional, no oficial.</strong> Esta página usa el recuento provisional del 99,99 % publicado por comparaVoto, un intermediario que declara leer del Ministerio del Interior. No es el acta oficial. Los resultados oficiales se publican entre el 4 y el 7 de diciembre; hasta entonces estas cifras pueden cambiar y no deben citarse como escrutinio oficial.</div>
+  <div class="alert warn"><strong>Provisional, no oficial.</strong> Esta página usa el recuento provisional del 99,99 % publicado por comparaVoto, un intermediario que declara leer del Ministerio del Interior. No es el acta oficial. El escrutinio oficial aún no está incorporado a esta web; hasta que exista acta o fuente oficial, estas cifras no deben citarse como escrutinio oficial.</div>
+  <p class="muted small">Foto de referencia usada en esta calibración: <strong>{{ calibration.snapshot_updated or "—" }}</strong> · <strong>{{ calibration.snapshot_n_polls or "—" }} sondeos</strong> · partidos incluidos: <strong>{{ calibration.rows|map(attribute='party')|join(', ') }}</strong> ({{ calibration.n }}). La portada puede mostrar una reagregación posterior de 26 sondeos/16 casas con otra ventana y filtros; no se usa para calcular estos errores.</p>
 
 
   {% if calibration.status == 'pending' %}

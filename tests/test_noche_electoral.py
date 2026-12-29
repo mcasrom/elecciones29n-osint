@@ -40,6 +40,27 @@ votos,PP,300,https://example.invalid/oficial
         self.assertEqual(out["diputados"]["PP"], 3)
         self.assertEqual(out["votos"]["PP"], 300)
 
+    def test_import_fa_brands_and_denominator(self):
+        csv_text = """tipo,clave,valor,fuente_url
+participacion,,79.52,https://example.invalid/oficial
+votantes,,28593848,https://example.invalid/oficial
+nulos,,303309,https://example.invalid/oficial
+blanco,,359232,https://example.invalid/oficial
+diputados,PSOE,117,https://example.invalid/oficial
+diputados,BNG,2,https://example.invalid/oficial
+votos,PP,9203551,https://example.invalid/oficial
+votos,FA,1434767,https://example.invalid/oficial
+votos,Compromís-EUPV-Podem-ERPV,395727,https://example.invalid/oficial
+"""
+        r = self._run(csv_text)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        out = json.loads((self.tmp / "data" / "resultados_29n.json").read_text())
+        self.assertEqual(out["votos_validos"], 28290539)
+        self.assertEqual(out["votos"]["FA"], 1434767)
+        self.assertEqual(out["votos"]["Compromís-EUPV-Podem-ERPV"], 395727)
+        self.assertEqual(out["diputados"]["PSOE"], 117)
+        self.assertEqual(out["diputados"]["BNG"], 2)
+
     def test_import_rejects_missing_source(self):
         r = self._run("tipo,clave,valor,fuente_url\nparticipacion,,66.5,\n")
         self.assertNotEqual(r.returncode, 0)

@@ -1,0 +1,169 @@
+{
+  "updated_at": "2026-11-23 (cierre; auditoría 2026-11-30)",
+  "n_polls": 31,
+  "n_houses": 17,
+  "parties": [
+    {
+      "party": "PP",
+      "mean": 31.39
+    },
+    {
+      "party": "PSOE",
+      "mean": 28.66
+    },
+    {
+      "party": "VOX",
+      "mean": 18.22
+    },
+    {
+      "party": "SUMAR",
+      "mean": 6.63
+    }
+  ],
+  "house_latest": [
+    {
+      "pollster": "Target Point",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 28.8,
+      "pp_error": 1.03,
+      "psoe_error": 0.07
+    },
+    {
+      "pollster": "Sondaxe",
+      "date": "2026-11-23",
+      "pp": 31.1,
+      "psoe": 28.2,
+      "pp_error": 1.43,
+      "psoe_error": 0.67
+    },
+    {
+      "pollster": "Sociométrica",
+      "date": "2026-11-23",
+      "pp": 32.4,
+      "psoe": 29.0,
+      "pp_error": 0.13,
+      "psoe_error": -0.13
+    },
+    {
+      "pollster": "Sigma Dos",
+      "date": "2026-11-23",
+      "pp": 31.9,
+      "psoe": 28.6,
+      "pp_error": 0.63,
+      "psoe_error": 0.27
+    },
+    {
+      "pollster": "NC Report",
+      "date": "2026-11-23",
+      "pp": 32.3,
+      "psoe": 27.2,
+      "pp_error": 0.23,
+      "psoe_error": 1.67
+    },
+    {
+      "pollster": "Invymark",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 28.7,
+      "pp_error": 1.03,
+      "psoe_error": 0.17
+    },
+    {
+      "pollster": "IMOP",
+      "date": "2026-11-23",
+      "pp": 31.7,
+      "psoe": 27.4,
+      "pp_error": 0.83,
+      "psoe_error": 1.47
+    },
+    {
+      "pollster": "GESOP",
+      "date": "2026-11-23",
+      "pp": 32.9,
+      "psoe": 29.0,
+      "pp_error": -0.37,
+      "psoe_error": -0.13
+    },
+    {
+      "pollster": "Convergent Opinión",
+      "date": "2026-11-23",
+      "pp": 31.5,
+      "psoe": 29.3,
+      "pp_error": 1.03,
+      "psoe_error": -0.43
+    },
+    {
+      "pollster": "Celeste-Tel",
+      "date": "2026-11-23",
+      "pp": 32.2,
+      "psoe": 28.1,
+      "pp_error": 0.33,
+      "psoe_error": 0.77
+    },
+    {
+      "pollster": "AtlasIntel",
+      "date": "2026-11-23",
+      "pp": 29.1,
+      "psoe": 29.8,
+      "pp_error": 3.43,
+      "psoe_error": -0.93
+    },
+    {
+      "pollster": "Ateneo del Dato",
+      "date": "2026-11-23",
+      "pp": 32.1,
+      "psoe": 30.8,
+      "pp_error": 0.43,
+      "psoe_error": -1.93
+    },
+    {
+      "pollster": "40dB",
+      "date": "2026-11-23",
+      "pp": 31.8,
+      "psoe": 30.9,
+      "pp_error": 0.73,
+      "psoe_error": -2.03
+    },
+    {
+      "pollster": "Ipsos",
+      "date": "2026-11-22",
+      "pp": 30.3,
+      "psoe": 29.8,
+      "pp_error": 2.23,
+      "psoe_error": -0.93
+    },
+    {
+      "pollster": "GAD3",
+      "date": "2026-11-22",
+      "pp": 31.1,
+      "psoe": 28.4,
+      "pp_error": 1.43,
+      "psoe_error": 0.47
+    },
+    {
+      "pollster": "DYM",
+      "date": "2026-11-22",
+      "pp": 33.0,
+      "psoe": 28.0,
+      "pp_error": -0.47,
+      "psoe_error": 0.87
+    },
+    {
+      "pollster": "PF Global",
+      "date": "2026-11-19",
+      "pp": 29.7,
+      "psoe": 27.2,
+      "pp_error": 2.83,
+      "psoe_error": 1.67
+    },
+    {
+      "pollster": "YouGov",
+      "date": "2026-11-15",
+      "pp": 29.6,
+      "psoe": 25.9,
+      "pp_error": 2.93,
+      "psoe_error": 2.97
+    }
+  ]
+}

@@ -53,7 +53,7 @@
       <div class="alert warn" role="status"><strong>Veda electoral (24–28 nov).</strong> Los sondeos están congelados: no se publican ni actualizan encuestas hasta el 29-N. La web sigue operativa y conserva el archivo anterior.{% if last_poll_date %} Último sondeo: {{ last_poll_date[8:10] }}/{{ last_poll_date[5:7] }}.{% endif %}</div>
       {% endif %}
       {% if days_to_election == 0 %}
-      <div class="alert warn" role="status"><strong>Ciclo electoral cerrado.</strong> La media queda congelada. Estamos pendientes del escrutinio oficial (4–7 dic) y de los microdatos postelectorales; no se publican conclusiones por edad, sexo o trasvase de voto hasta tenerlos.</div>
+      <div class="alert warn" role="status"><strong>Ciclo electoral cerrado.</strong> La media queda congelada.{% if resultados and resultados.pct %} Hay un recuento provisional del {{ "%.2f"|format(resultados.escrutado) }} %{% if resultados.meta %} ({{ resultados.meta.get('fuente', 'fuente provisional') }}){% endif %}; no es el acta oficial y el escrutinio oficial sigue pendiente de incorporar.{% else %} El escrutinio oficial sigue pendiente de incorporar.{% endif %} No se publican conclusiones por edad, sexo o trasvase de voto hasta tener los microdatos postelectorales.</div>
       {% endif %}
 
       <div class="viewswitch" role="group" aria-label="Vista de la página">
@@ -62,7 +62,11 @@
       </div>
 
       <div class="hero-kpis">
+        {% if days_to_election == 0 %}
+        <div class="hk"><b>29N</b><span>elecciones celebradas</span></div>
+        {% else %}
         <div class="hk"><b>{{ days_to_election }}</b><span>días para el 29N</span></div>
+        {% endif %}
         <div class="hk"><b>{{ n_polls }}</b><span>sondeos en la media</span></div>
         <div class="hk accent"><b>{% if gap_pp_psoe is not none %}+{{ "%.1f"|format(gap_pp_psoe) }}{% else %}—{% endif %}</b><span>puntos PP–PSOE{% if gap_pp_psoe_sin_cis is not none %}<br>sin CIS 45 d: +{{ "%.1f"|format(gap_pp_psoe_sin_cis) }}{% endif %}</span></div>
         <div class="hk"><b>176</b><span>mayoría absoluta</span></div>
@@ -72,10 +76,29 @@
 
       <p class="stamp">
         {% if last_poll_date %}Último sondeo: <strong>{{ last_poll_date }}</strong> · {% endif %}
-        {% if in_blackout %}Blackout activo: <strong>24–28 nov</strong>{% else %}Próximo blackout en <strong>{{ days_to_blackout }} días</strong> (24–28 nov){% endif %} ·
+        {% if in_blackout %}Blackout activo: <strong>24–28 nov</strong>{% elif days_to_blackout and days_to_blackout > 0 %}Próximo blackout en <strong>{{ days_to_blackout }} días</strong> (24–28 nov){% else %}Ciclo electoral cerrado · 29N celebrado el 29 de noviembre de 2026{% endif %} ·
         <a href="/data/latest.json">datos abiertos</a> · <a href="/robustez.html">robustez del dato</a> · <a href="/hemiciclo.html">simulación nacional</a> · <a href="/gobernabilidad.html">gobernabilidad 2023</a> · <a href="/caveat.html">qué no dice</a>
       </p>
     </div>
+
+    {% if resultados and resultados.pct %}
+    <div class="card" id="resultado-provisional">
+      <div class="cardhead"><h2>Resultado provisional del 29N</h2><span class="hint">{{ "%.2f"|format(resultados.escrutado) }} % escrutado · no oficial</span></div>
+      <p class="muted small"><strong>Provisional, no oficial.</strong> Recuento de {{ resultados.meta.get('fuente', 'fuente provisional') if resultados.meta else 'fuente provisional' }}{% if resultados.meta and resultados.meta.get('actualizado') %} · actualizado {{ resultados.meta.get('actualizado') }}{% endif %}. No es el acta oficial; el escrutinio oficial sigue pendiente de incorporar.</p>
+      <div class="kpis">
+        {% for party in ["PP", "PSOE", "VOX", "FA"] %}
+        {% if resultados.pct.get(party) is not none %}
+        <div class="kpi">
+          <span class="kpi-name">{{ party }}</span>
+          <b>{{ "%.2f"|format(resultados.pct.get(party)) }}%</b>
+          <span class="kpi-range">{{ resultados.diputados.get(party, "—") }} diputados</span>
+        </div>
+        {% endif %}
+        {% endfor %}
+      </div>
+      <p class="muted small">Participación: {{ "%.2f"|format(resultados.participacion) if resultados.participacion is not none else "—" }}%. <a href="/postelectoral.html">Ver calibración provisional →</a> · <a href="/metodologia.html">Método</a></p>
+    </div>
+    {% endif %}
 
     <nav class="tabs" role="tablist" aria-label="Secciones">
       <button class="tab active" data-tab="agregado" role="tab" aria-selected="true">Agregado</button>
